@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: okular\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-13 00:55+0000\n"
-"PO-Revision-Date: 2026-11-10 22:39+0100\n"
+"PO-Revision-Date: 2026-11-29 12:23+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 "X-Poedit-Bookmarks: -1,-1,-1,-1,-1,-1,74,-1,-1,-1\n"
 
 #, kde-format
@@ -1759,7 +1759,7 @@ msgstr "&Отваряне на „%1“…"
 #, kde-format
 msgctxt "%1 is the name of the file to save"
 msgid "&Save '%1'…"
-msgstr "&Запис на „%1“…"
+msgstr "&Запазване на „%1“…"
 
 #: part/annotationpopup.cpp:256 part/pageview.cpp:4852
 #, kde-format
@@ -4054,7 +4054,7 @@ msgstr "Изображение (%1 × %2 пиксела)"
 #: part/pageview.cpp:3166
 #, kde-format
 msgid "Save to File…"
-msgstr "Запис във файл…"
+msgstr "Запазване във файл…"
 
 #: part/pageview.cpp:3186
 #, kde-format

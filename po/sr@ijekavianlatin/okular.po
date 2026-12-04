@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: okular\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-13 00:55+0000\n"
+"POT-Creation-Date: 2026-12-04 00:59+0000\n"
 "PO-Revision-Date: 2026-11-15 17:30+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -397,7 +397,7 @@ msgstr ""
 msgid "The page print size is invalid"
 msgstr "Veličina stranice nije dobra."
 
-#: core/document.cpp:5459 part/part.cpp:1139
+#: core/document.cpp:5459 part/part.cpp:1141
 #, kde-format
 msgid "Could not open '%1'. File does not exist"
 msgstr "Ne mogu da otvorim „%1“. Fajl ne postoji."
@@ -1716,7 +1716,7 @@ msgctxt "Page label (number)"
 msgid "Page %1 (%2)"
 msgstr "Stranica %1 (%2)"
 
-#: part/annotationmodel.cpp:324 part/part.cpp:3218
+#: part/annotationmodel.cpp:324 part/part.cpp:3220
 #, kde-format
 msgid "Page %1"
 msgstr "Stranica %1"
@@ -1737,12 +1737,12 @@ msgid "&Open Pop-up Note"
 msgstr "&Otvori iskačuću bilješku"
 
 #: part/annotationpopup.cpp:138 part/annotationpopup.cpp:207
-#: part/bookmarklist.cpp:263 part/part.cpp:2299 part/part.cpp:3224
+#: part/bookmarklist.cpp:263 part/part.cpp:2301 part/part.cpp:3226
 #, kde-format
 msgid "Remove Bookmark"
 msgstr "Ukloni obilježivač"
 
-#: part/annotationpopup.cpp:142 part/annotationpopup.cpp:210 part/part.cpp:3226
+#: part/annotationpopup.cpp:142 part/annotationpopup.cpp:210 part/part.cpp:3228
 #, kde-format
 msgid "Add Bookmark"
 msgstr "Dodaj obilježivač"
@@ -2412,12 +2412,12 @@ msgstr "Prikaži za sve dokumente"
 msgid "Search…"
 msgstr "Traži…"
 
-#: part/bookmarklist.cpp:259 part/bookmarklist.cpp:293 part/part.cpp:3206
+#: part/bookmarklist.cpp:259 part/bookmarklist.cpp:293 part/part.cpp:3208
 #, kde-format
 msgid "Expand All"
 msgstr "Raširi sve"
 
-#: part/bookmarklist.cpp:260 part/bookmarklist.cpp:294 part/part.cpp:3207
+#: part/bookmarklist.cpp:260 part/bookmarklist.cpp:294 part/part.cpp:3209
 #, kde-format
 msgid "Collapse All"
 msgstr "Sažmi sve"
@@ -2428,7 +2428,7 @@ msgid "Go to This Bookmark"
 msgstr "Idi na ovaj obilježivač"
 
 #: part/bookmarklist.cpp:262 part/bookmarklist.cpp:299 part/part.cpp:689
-#: part/part.cpp:2494
+#: part/part.cpp:2496
 #, kde-format
 msgid "Rename Bookmark"
 msgstr "Preimenuj obilježivač"
@@ -3881,7 +3881,7 @@ msgctxt "Enable regular expression search in the side navigation panels"
 msgid "Regular Expression"
 msgstr "Regularni izraz"
 
-#: part/layers.cpp:33 part/part.cpp:2342
+#: part/layers.cpp:33 part/part.cpp:2344
 #, kde-format
 msgid "Layers"
 msgstr "Slojevi"
@@ -4123,7 +4123,7 @@ msgstr[3] "Tekst (1 znak)"
 msgid "Copy to Clipboard"
 msgstr "Kopiraj u klipbord"
 
-#: part/pageview.cpp:3145 part/pageview.cpp:3364 part/part.cpp:840
+#: part/pageview.cpp:3145 part/pageview.cpp:3364 part/part.cpp:842
 #, kde-format
 msgid "Copy Text (Without line breaks)"
 msgstr "Kopiraj tekst (bez preloma redova)"
@@ -4180,7 +4180,7 @@ msgstr "Kopiraj tekst"
 msgid "Go to '%1'"
 msgstr "Idi na „%1“"
 
-#: part/pageview.cpp:4433 part/part.cpp:3229
+#: part/pageview.cpp:4433 part/part.cpp:3231
 #, kde-format
 msgid "Fit Width"
 msgstr "uklopljena širina"
@@ -4663,82 +4663,82 @@ msgctxt "@action"
 msgid "Configure Color Modes…"
 msgstr "Podesi režime boje…"
 
-#: part/part.cpp:832 part/part.cpp:3234
+#: part/part.cpp:834 part/part.cpp:3236
 #, kde-format
 msgid "Paste Annotation"
 msgstr "Nalijepi tumačenje"
 
-#: part/part.cpp:850
+#: part/part.cpp:852
 #, kde-format
 msgid "Select All Text on Current Page"
 msgstr "Izaberi sav tekst na tekućoj stranici"
 
-#: part/part.cpp:863
+#: part/part.cpp:865
 #, kde-format
 msgid "Show S&idebar"
 msgstr "Prikaži &bočnu traku"
 
-#: part/part.cpp:872
+#: part/part.cpp:874
 #, kde-format
 msgid "Show &Page Bar"
 msgstr "Prikaži &traku stranica"
 
-#: part/part.cpp:878
+#: part/part.cpp:880
 #, kde-format
 msgid "Show &Signatures Panel"
 msgstr "Prikaži panel &potpisa"
 
-#: part/part.cpp:889
+#: part/part.cpp:891
 #, kde-format
 msgid "&Embedded Files"
 msgstr "&Ugniježđeni fajlovi"
 
-#: part/part.cpp:895
+#: part/part.cpp:897
 #, kde-format
 msgid "E&xport As"
 msgstr "I&zvezi kao"
 
-#: part/part.cpp:912
+#: part/part.cpp:914
 #, kde-format
 msgid "S&hare"
 msgstr "Po&dijeli"
 
-#: part/part.cpp:921
+#: part/part.cpp:923
 #, kde-format
 msgid "P&resentation"
 msgstr "&Prezentacija"
 
-#: part/part.cpp:928
+#: part/part.cpp:930
 #, kde-format
 msgid "Open Con&taining Folder"
 msgstr "Otvori obuhvatajuću &fasciklu"
 
-#: part/part.cpp:942
+#: part/part.cpp:944
 #, kde-format
 msgid "&Import PostScript as PDF…"
 msgstr "&Uvezi PostScript kao PDF…"
 
-#: part/part.cpp:946
+#: part/part.cpp:948
 #, kde-format
 msgid "Switch Blackscreen Mode"
 msgstr "Režim crnog ekrana"
 
-#: part/part.cpp:954
+#: part/part.cpp:956
 #, kde-format
 msgid "Erase Drawing"
 msgstr "Izbriši crtež"
 
-#: part/part.cpp:959
+#: part/part.cpp:961
 #, kde-format
 msgid "Configure Annotations…"
 msgstr "Podesi tumačenja…"
 
-#: part/part.cpp:964
+#: part/part.cpp:966
 #, kde-format
 msgid "Play/Pause Presentation"
 msgstr "Pusti/pauziraj prezentaciju"
 
-#: part/part.cpp:1116
+#: part/part.cpp:1118
 #, kde-format
 msgid ""
 "You have just modified the open document, but this kind of document can not "
@@ -4749,27 +4749,27 @@ msgstr ""
 "se sačuva.\n"
 "Sve izmjene biće izgubljene kada se Okular zatvori."
 
-#: part/part.cpp:1117
+#: part/part.cpp:1119
 #, kde-format
 msgid "Document can't be saved"
 msgstr "Dokument ne može da se sačuva"
 
-#: part/part.cpp:1146
+#: part/part.cpp:1148
 #, kde-format
 msgid "Could not open '%1' (%2) "
 msgstr "Ne mogu da otvorim „%1“ (%2)"
 
-#: part/part.cpp:1199
+#: part/part.cpp:1201
 #, kde-format
 msgid "The loading of %1 has been canceled."
 msgstr "Učitavanje %1 je otkazano."
 
-#: part/part.cpp:1215
+#: part/part.cpp:1217
 #, kde-format
 msgid "Could not open %1. Reason: %2"
 msgstr "Ne mogu da otvorim „%1“. Razlog: %2"
 
-#: part/part.cpp:1309
+#: part/part.cpp:1311
 #, kde-format
 msgid ""
 "The program \"ps2pdf\" was not found, so Okular can not import PS files "
@@ -4778,44 +4778,44 @@ msgstr ""
 "Naredba ‘ps2pdf’ nije nađena, pa Okular ne može da uveze PS fajlove pomoću "
 "nje."
 
-#: part/part.cpp:1309
+#: part/part.cpp:1311
 #, kde-format
 msgid "ps2pdf not found"
 msgstr "‘ps2pdf’ nije nađena"
 
-#: part/part.cpp:1314
+#: part/part.cpp:1316
 #, kde-format
 msgid "PostScript files (%1)"
 msgstr "PostScript fajlovi (%1)"
 
-#: part/part.cpp:1329
+#: part/part.cpp:1331
 #, kde-format
 msgid "Importing PS file as PDF (this may take a while)…"
 msgstr "Uvozim PS fajl kao PDF (može da potraje)…"
 
-#: part/part.cpp:1461
+#: part/part.cpp:1463
 #, kde-format
 msgctxt "%1 is filename of the file to open"
 msgid "Please enter the password to read the document: %1"
 msgstr "Unesite lozinku za čitanje dokumenta: %1"
 
-#: part/part.cpp:1463
+#: part/part.cpp:1465
 #, kde-format
 msgctxt "%1 is filename of the file to open"
 msgid "Incorrect password. Try again: %1"
 msgstr "Pogrešna lozinka. Pokušajte ponovo: %1"
 
-#: part/part.cpp:1474
+#: part/part.cpp:1476
 #, kde-format
 msgid "Document Password"
 msgstr "Lozinka dokumenta"
 
-#: part/part.cpp:1597
+#: part/part.cpp:1599
 #, kde-format
 msgid "This document has XFA forms, which are currently <b>unsupported</b>."
 msgstr "Ovaj dokument ima XFA formulare, koji trenutno <b>nisu</b> podržani."
 
-#: part/part.cpp:1604
+#: part/part.cpp:1606
 #, kde-format
 msgid ""
 "This document has forms. Click on the button to interact with them, or use "
@@ -4824,7 +4824,7 @@ msgstr ""
 "Ovaj dokument sadrži formulare. Kliknite na dugme da interagujete sa njima "
 "ili koristite „Prikaz→Prikaži formulare“."
 
-#: part/part.cpp:1621
+#: part/part.cpp:1623
 #, kde-format
 msgid ""
 "All editing and interactive features for this document are disabled. Please "
@@ -4833,7 +4833,7 @@ msgstr ""
 "Sve mogućnosti uređivanja i interakcije za ovaj dokument su isključene. "
 "Sačuvajte kopiju i ponovo je otvorite da biste uređivali dokument."
 
-#: part/part.cpp:1753
+#: part/part.cpp:1755
 #, kde-format
 msgid ""
 "This document wants to be shown full screen.\n"
@@ -4842,27 +4842,27 @@ msgstr ""
 "Ovaj dokument želi da bude prikazan preko cijelog ekrana.\n"
 "Napustiti običan režim i ući u režim prezentacije?"
 
-#: part/part.cpp:1755
+#: part/part.cpp:1757
 #, kde-format
 msgid "Request to Change Viewing Mode"
 msgstr "Zahtjev za promjenu režima prikaza"
 
-#: part/part.cpp:1756
+#: part/part.cpp:1758
 #, kde-format
 msgid "Enter Presentation Mode"
 msgstr "Uđi u režim prezentacije"
 
-#: part/part.cpp:1757
+#: part/part.cpp:1759
 #, kde-format
 msgid "Deny Request"
 msgstr "Odbij zahtjev"
 
-#: part/part.cpp:1847
+#: part/part.cpp:1849
 #, kde-format
 msgid "Could not open %1. %2"
 msgstr "Ne mogu da otvorim „%1“. %2"
 
-#: part/part.cpp:1877
+#: part/part.cpp:1879
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4876,22 +4876,22 @@ msgstr ""
 "drugog programa.<nl/><nl/>Želite li da nastavite sa ponovnim učitavanjem "
 "fajla?"
 
-#: part/part.cpp:1881 part/part.cpp:1891
+#: part/part.cpp:1883 part/part.cpp:1893
 #, kde-format
 msgid "File Changed"
 msgstr "Fajl izmijenjen"
 
-#: part/part.cpp:1882
+#: part/part.cpp:1884
 #, kde-format
 msgid "Continue Reloading"
 msgstr "Nastavi učitavanje"
 
-#: part/part.cpp:1883
+#: part/part.cpp:1885
 #, kde-format
 msgid "Abort Reloading"
 msgstr "Obustavi učitavanje"
 
-#: part/part.cpp:1887
+#: part/part.cpp:1889
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4904,28 +4904,28 @@ msgstr ""
 "drugi program. Zatvaranje će zamijeniti nesačuvane izmjene izmjenama iz "
 "drugog programa.<nl/><nl/>Želite li da nastavite sa zatvaranjem fajla?"
 
-#: part/part.cpp:1892
+#: part/part.cpp:1894
 #, kde-format
 msgid "Continue Closing"
 msgstr "Nastavi zatvaranje"
 
-#: part/part.cpp:1893
+#: part/part.cpp:1895
 #, kde-format
 msgid "Abort Closing"
 msgstr "Obustavi zatvaranje"
 
-#: part/part.cpp:1900
+#: part/part.cpp:1902
 #, kde-format
 msgid "Do you want to save your changes to \"%1\" or discard them?"
 msgstr "Želite li da sačuvate izmjene u „%1“ ili da ih odbacite?"
 
 # >> @title:window
-#: part/part.cpp:1900
+#: part/part.cpp:1902
 #, kde-format
 msgid "Close Document"
 msgstr "Zatvaranje dokumenta"
 
-#: part/part.cpp:2035
+#: part/part.cpp:2037
 #, kde-format
 msgid ""
 "This link points to a close document action that does not work when using "
@@ -4934,7 +4934,7 @@ msgstr ""
 "Ova veza pokazuje na radnju zatvaranja dokumenta koja ne radi kada se "
 "koristi ugniježđeni prikazivač."
 
-#: part/part.cpp:2041
+#: part/part.cpp:2043
 #, kde-format
 msgid ""
 "This link points to a quit application action that does not work when using "
@@ -4943,47 +4943,47 @@ msgstr ""
 "Ova veza pokazuje na radnju napuštanja programa koja ne radi kada se koristi "
 "ugniježđeni prikazivač."
 
-#: part/part.cpp:2133 part/part.cpp:2153
+#: part/part.cpp:2135 part/part.cpp:2155
 #, kde-format
 msgid "Reloading the document…"
 msgstr "Ponovo učitavam dokument…"
 
-#: part/part.cpp:2322 part/toc.cpp:36
+#: part/part.cpp:2324 part/toc.cpp:36
 #, kde-format
 msgid "Contents"
 msgstr "Sadržaj"
 
-#: part/part.cpp:2351 part/signaturepanel.cpp:45
+#: part/part.cpp:2353 part/signaturepanel.cpp:45
 #, kde-format
 msgid "Signatures"
 msgstr "Potpisi"
 
-#: part/part.cpp:2378
+#: part/part.cpp:2380
 #, kde-format
 msgid "Go to Page"
 msgstr "Idi na stranicu"
 
-#: part/part.cpp:2401
+#: part/part.cpp:2403
 #, kde-format
 msgid "&Page:"
 msgstr "S&tranica:"
 
-#: part/part.cpp:2494
+#: part/part.cpp:2496
 #, kde-format
 msgid "Enter the new name of the bookmark:"
 msgstr "Unesite ime novog obilježivač:"
 
-#: part/part.cpp:2540
+#: part/part.cpp:2542
 #, kde-format
 msgid "Rename this Bookmark"
 msgstr "Preimenuj ovaj obilježivač"
 
-#: part/part.cpp:2543
+#: part/part.cpp:2545
 #, kde-format
 msgid "Remove this Bookmark"
 msgstr "Ukloni ovaj obilježivač"
 
-#: part/part.cpp:2629 part/part.cpp:2630 part/part.cpp:3584
+#: part/part.cpp:2631 part/part.cpp:2632 part/part.cpp:3586
 #: part/signaturepartutils.cpp:321
 #, kde-format
 msgctxt "File type name and pattern"
@@ -4991,12 +4991,12 @@ msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
 # >> @title:window
-#: part/part.cpp:2637 part/revisionviewer.cpp:44
+#: part/part.cpp:2639 part/revisionviewer.cpp:44
 #, kde-format
 msgid "Save As"
 msgstr "Upisivanje kao"
 
-#: part/part.cpp:2654
+#: part/part.cpp:2656
 #, kde-format
 msgid ""
 "You have chosen to save an Okular Archive without the file name ending with "
@@ -5005,18 +5005,18 @@ msgstr ""
 "Izabrali ste da sačuvate Okularovu arhivu sa imenom fajla koje se ne "
 "završava nastavkom ‘%1’. To nije dozvoljeno, želite li da izaberete novo ime?"
 
-#: part/part.cpp:2655
+#: part/part.cpp:2657
 #, kde-format
 msgid "Unsupported extension"
 msgstr "Nepodržan nastavak"
 
-#: part/part.cpp:2656
+#: part/part.cpp:2658
 #, kde-format
 msgctxt "@action:button"
 msgid "Choose New Name"
 msgstr "Izaberi novo ime"
 
-#: part/part.cpp:2699
+#: part/part.cpp:2701
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -5028,17 +5028,17 @@ msgstr ""
 "sve izmjene načinjene u drugom programu biće izgubljene. Želite li zaista da "
 "nastavite?"
 
-#: part/part.cpp:2702 part/part.cpp:2721 part/part.cpp:2773
+#: part/part.cpp:2704 part/part.cpp:2723 part/part.cpp:2775
 #, kde-format
 msgid "Save - Warning"
 msgstr "Upozorenje o upisivanju"
 
-#: part/part.cpp:2704
+#: part/part.cpp:2706
 #, kde-format
 msgid "Save a Copy Elsewhere"
 msgstr "Sačuvaj kopiju na drugom mjestu"
 
-#: part/part.cpp:2720
+#: part/part.cpp:2722
 #, kde-format
 msgid ""
 "The current document is protected with a password.<br />In order to save, "
@@ -5050,12 +5050,12 @@ msgstr ""
 "izgubićete istorijate opoziva i ponavljanja.<br />Želite li da nastavite?</"
 "html>"
 
-#: part/part.cpp:2747
+#: part/part.cpp:2749
 #, kde-format
 msgid "Could not open the temporary file for saving."
 msgstr "Ne mogu da otvorim privremeni fajl za upisivanje."
 
-#: part/part.cpp:2760
+#: part/part.cpp:2762
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -5066,7 +5066,7 @@ msgstr ""
 "čitanje. Pokušajte da sačuvate na drugo mjesto ili da promijenite dozvole "
 "fajla."
 
-#: part/part.cpp:2772
+#: part/part.cpp:2774
 #, kde-format
 msgid ""
 "After saving, the current document format requires the file to be reloaded. "
@@ -5076,7 +5076,7 @@ msgstr ""
 "ponovo učita. Izgubićete istorijat opoziva i ponavljanja.<br />Želite li da "
 "nastavite?</html>"
 
-#: part/part.cpp:2787 part/part.cpp:2856 part/part.cpp:2877 part/part.cpp:3632
+#: part/part.cpp:2789 part/part.cpp:2858 part/part.cpp:2879 part/part.cpp:3634
 #, kde-format
 msgid "File could not be saved in '%1'. Try to save it to another location."
 msgstr ""
@@ -5084,19 +5084,19 @@ msgstr ""
 "mjestu."
 
 # >> @item
-#: part/part.cpp:2800
+#: part/part.cpp:2802
 #, kde-format
 msgid "Filled form contents"
 msgstr "sadržaj popunjenih formulara"
 
 # >> @item
-#: part/part.cpp:2803
+#: part/part.cpp:2805
 #, kde-format
 msgid "User annotations"
 msgstr "korisnička tumačenja"
 
 # ! За трапнакрон, МИМЕ-типови: Okular document archive
-#: part/part.cpp:2808
+#: part/part.cpp:2810
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -5107,19 +5107,19 @@ msgstr ""
 "upisivanje narednih elemenata. Upotrijebite format <i>Okularova arhiva "
 "dokumenata</i> da ih ne izgubite."
 
-#: part/part.cpp:2812 part/part.cpp:2834
+#: part/part.cpp:2814 part/part.cpp:2836
 #, kde-format
 msgid "Warning"
 msgstr "Upozorenje"
 
 # ! За трапнакрон, МИМЕ-типови: Okular document archive
-#: part/part.cpp:2813 part/part.cpp:2835
+#: part/part.cpp:2815 part/part.cpp:2837
 #, kde-format
 msgid "Save as Okular document archive…"
 msgstr "Sačuvaj kao Okularovu arhivu dokumenata…"
 
 # ! За трапнакрон, МИМЕ-типови: Okular document archive
-#: part/part.cpp:2825
+#: part/part.cpp:2827
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -5133,7 +5133,7 @@ msgstr ""
 "dokument i odbacite ove elemente."
 
 # ! За трапнакрон, МИМЕ-типови: Okular document archive
-#: part/part.cpp:2828
+#: part/part.cpp:2830
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -5147,22 +5147,22 @@ msgstr ""
 "izmijena</i> da sačuvate svejedno, ali ćete izgubiti ove elemente kao i "
 "istorijat opoziva i ponavljanja."
 
-#: part/part.cpp:2830
+#: part/part.cpp:2832
 #, kde-format
 msgid "Continue"
 msgstr "Nastavi"
 
-#: part/part.cpp:2830
+#: part/part.cpp:2832
 #, kde-format
 msgid "Continue losing changes"
 msgstr "Nastavi uz gubljenje izmijena"
 
-#: part/part.cpp:2858
+#: part/part.cpp:2860
 #, kde-format
 msgid "File could not be saved in '%1'. %2"
 msgstr "Fajl ne može da se sačuva u '%1'. %2"
 
-#: part/part.cpp:2897
+#: part/part.cpp:2899
 #, kde-format
 msgid ""
 "Okular cannot copy %1 to the specified location.\n"
@@ -5173,7 +5173,7 @@ msgstr ""
 "\n"
 "Dokument više ne postoji."
 
-#: part/part.cpp:2933
+#: part/part.cpp:2935
 #, kde-format
 msgid ""
 "File could not be saved in '%1'. Error: '%2'. Try to save it to another "
@@ -5182,49 +5182,49 @@ msgstr ""
 "Fajl nije mogao biti sačuvan u ‘%1’. Greška: ‘%2’. Pokušajte da ga sačuvate "
 "na drugom mjestu."
 
-#: part/part.cpp:3204
+#: part/part.cpp:3206
 #, kde-format
 msgid "Expand Whole Section"
 msgstr "Raširi cio odjeljak"
 
-#: part/part.cpp:3205
+#: part/part.cpp:3207
 #, kde-format
 msgid "Collapse Whole Section"
 msgstr "Sažmi cio odjeljak"
 
-#: part/part.cpp:3221
+#: part/part.cpp:3223
 #, kde-format
 msgid "Sync Thumbnail with Page"
 msgstr "Uskladi sličicu sa stranicom"
 
-#: part/part.cpp:3253
+#: part/part.cpp:3255
 #, kde-format
 msgid "Tools"
 msgstr "Alatke"
 
-#: part/part.cpp:3441
+#: part/part.cpp:3443
 #, kde-format
 msgctxt "@action:inmenu menu that contains actions to control text to speach"
 msgid "Speak"
 msgstr "Izgovori"
 
-#: part/part.cpp:3596
+#: part/part.cpp:3598
 #, kde-format
 msgid "Invalid options have been received."
 msgstr "Primljene su loše opcije."
 
-#: part/part.cpp:3670
+#: part/part.cpp:3672
 #, kde-format
 msgctxt "@title:window"
 msgid "Print"
 msgstr "Štampanje"
 
-#: part/part.cpp:3727
+#: part/part.cpp:3729
 #, kde-format
 msgid "Printing this document is not allowed."
 msgstr "Štampanje ovog dokumenta nije dozvoljeno."
 
-#: part/part.cpp:3740
+#: part/part.cpp:3742
 #, kde-format
 msgid ""
 "Could not print the document. Unknown error. Please report to bugs.kde.org"
@@ -5232,7 +5232,7 @@ msgstr ""
 "Ne mogu da odštampam dokument. Nepoznata greška. Prijavite ovo na bugs.kde."
 "org."
 
-#: part/part.cpp:3742
+#: part/part.cpp:3744
 #, kde-format
 msgid ""
 "Could not print the document. Detailed error is \"%1\". Please report to "
@@ -5241,18 +5241,18 @@ msgstr ""
 "Ne mogu da odštampam dokument. Greška je „%1“. Prijavite ovo na bugs.kde.org."
 
 # >> @info:whatsthis
-#: part/part.cpp:3832
+#: part/part.cpp:3834
 #, kde-format
 msgid "Go to the place you were before"
 msgstr "Idite na mjesto na kome ste bili prije."
 
 # >> @info:whatsthis
-#: part/part.cpp:3836
+#: part/part.cpp:3838
 #, kde-format
 msgid "Go to the place you were after"
 msgstr "Idite na mjesto na kome ste bili poslije."
 
-#: part/part.cpp:3861
+#: part/part.cpp:3863
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not create temporary file "
@@ -5261,7 +5261,7 @@ msgstr ""
 "<qt><strong>Greška fajla!</strong> Ne mogu da napravim privremeni fajl "
 "<nobr><strong>%1</strong></nobr>.</qt>"
 
-#: part/part.cpp:3873
+#: part/part.cpp:3875
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not open the file <nobr><strong>%1</"
@@ -5270,7 +5270,7 @@ msgstr ""
 "<qt><strong>Greška fajla!</strong> Ne mogu da otvorim fajl <nobr><strong>%1</"
 "strong></nobr> zarad raspakivanja. Fajl neće biti učitan.</qt>"
 
-#: part/part.cpp:3877
+#: part/part.cpp:3879
 #, kde-format
 msgid ""
 "<qt>This error typically occurs if you do not have enough permissions to "
@@ -5283,7 +5283,7 @@ msgstr ""
 "u menadžeru fajlova Dolphinu, izaberete stavku „Svojstva“ i u otvorenom "
 "prozoru izaberete jezičak „Dozvole“.</qt>"
 
-#: part/part.cpp:3899
+#: part/part.cpp:3901
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not uncompress the file <nobr><strong>"
@@ -5292,7 +5292,7 @@ msgstr ""
 "<qt><strong>Greška fajla!</strong> Ne mogu da raspakujem <nobr><strong>%1</"
 "strong></nobr>. Fajl neće biti učitan.</qt>"
 
-#: part/part.cpp:3903
+#: part/part.cpp:3905
 #, kde-format
 msgid ""
 "<qt>This error typically occurs if the file is corrupt. If you want to be "
@@ -5302,28 +5302,28 @@ msgstr ""
 "sigurni, pokušajte da ga raspakujete ručno pomoću naredbi iz komandne linije."
 "</qt>"
 
-#: part/part.cpp:3929
+#: part/part.cpp:3931
 #, kde-format
 msgid "No Bookmarks"
 msgstr "Nema obilježivača"
 
-#: part/part.cpp:4000
+#: part/part.cpp:4002
 #, kde-format
 msgid "There was a problem sharing the document: %1"
 msgstr "Problem pri dijeljenju dokumenta: %1"
 
 # >> @title:window
-#: part/part.cpp:4000 part/part.cpp:4006
+#: part/part.cpp:4002 part/part.cpp:4008
 #, kde-format
 msgid "Share"
 msgstr "Dijeljenje"
 
-#: part/part.cpp:4004
+#: part/part.cpp:4006
 #, kde-format
 msgid "Document shared successfully"
 msgstr "Dokument uspješno podijeljen."
 
-#: part/part.cpp:4006
+#: part/part.cpp:4008
 #, kde-format
 msgid "You can find the shared document at: <a href=\"%1\">%1</a>"
 msgstr "Podijeljeni dokument možete naći na: <a href=\"%1\">%1</a>"

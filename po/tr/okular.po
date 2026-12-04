@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdegraphics-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-13 00:55+0000\n"
+"POT-Creation-Date: 2026-12-04 00:59+0000\n"
 "PO-Revision-Date: 2026-11-26 19:10+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -402,7 +402,7 @@ msgstr ""
 msgid "The page print size is invalid"
 msgstr "Sayfa yazdırma boyutu geçersiz"
 
-#: core/document.cpp:5459 part/part.cpp:1139
+#: core/document.cpp:5459 part/part.cpp:1141
 #, kde-format
 msgid "Could not open '%1'. File does not exist"
 msgstr "“%1” açılamadı. Dosya yok."
@@ -1699,7 +1699,7 @@ msgctxt "Page label (number)"
 msgid "Page %1 (%2)"
 msgstr "Sayfa %1 (%2)"
 
-#: part/annotationmodel.cpp:324 part/part.cpp:3218
+#: part/annotationmodel.cpp:324 part/part.cpp:3220
 #, kde-format
 msgid "Page %1"
 msgstr "Sayfa %1"
@@ -1718,12 +1718,12 @@ msgid "&Open Pop-up Note"
 msgstr "Açılır &Not Aç"
 
 #: part/annotationpopup.cpp:138 part/annotationpopup.cpp:207
-#: part/bookmarklist.cpp:263 part/part.cpp:2299 part/part.cpp:3224
+#: part/bookmarklist.cpp:263 part/part.cpp:2301 part/part.cpp:3226
 #, kde-format
 msgid "Remove Bookmark"
 msgstr "Yer İmini Kaldır"
 
-#: part/annotationpopup.cpp:142 part/annotationpopup.cpp:210 part/part.cpp:3226
+#: part/annotationpopup.cpp:142 part/annotationpopup.cpp:210 part/part.cpp:3228
 #, kde-format
 msgid "Add Bookmark"
 msgstr "Yer İmi Koy"
@@ -2354,12 +2354,12 @@ msgstr "Tüm belgeler için göster"
 msgid "Search…"
 msgstr "Ara…"
 
-#: part/bookmarklist.cpp:259 part/bookmarklist.cpp:293 part/part.cpp:3206
+#: part/bookmarklist.cpp:259 part/bookmarklist.cpp:293 part/part.cpp:3208
 #, kde-format
 msgid "Expand All"
 msgstr "Tümünü Genişlet"
 
-#: part/bookmarklist.cpp:260 part/bookmarklist.cpp:294 part/part.cpp:3207
+#: part/bookmarklist.cpp:260 part/bookmarklist.cpp:294 part/part.cpp:3209
 #, kde-format
 msgid "Collapse All"
 msgstr "Tümünü Daralt"
@@ -2370,7 +2370,7 @@ msgid "Go to This Bookmark"
 msgstr "Bu Yer İmine Git"
 
 #: part/bookmarklist.cpp:262 part/bookmarklist.cpp:299 part/part.cpp:689
-#: part/part.cpp:2494
+#: part/part.cpp:2496
 #, kde-format
 msgid "Rename Bookmark"
 msgstr "Yer İmini Yeniden Adlandır"
@@ -3805,7 +3805,7 @@ msgctxt "Enable regular expression search in the side navigation panels"
 msgid "Regular Expression"
 msgstr "Düzenli İfade"
 
-#: part/layers.cpp:33 part/part.cpp:2342
+#: part/layers.cpp:33 part/part.cpp:2344
 #, kde-format
 msgid "Layers"
 msgstr "Katmanlar"
@@ -4043,7 +4043,7 @@ msgstr[1] "Metin (%1 karakter)"
 msgid "Copy to Clipboard"
 msgstr "Panoya Kopyala"
 
-#: part/pageview.cpp:3145 part/pageview.cpp:3364 part/part.cpp:840
+#: part/pageview.cpp:3145 part/pageview.cpp:3364 part/part.cpp:842
 #, kde-format
 msgid "Copy Text (Without line breaks)"
 msgstr "Metni Kopyala (Satır Sonu Olmadan)"
@@ -4098,7 +4098,7 @@ msgstr "Metni Kopyala"
 msgid "Go to '%1'"
 msgstr "Git: “%1”"
 
-#: part/pageview.cpp:4433 part/part.cpp:3229
+#: part/pageview.cpp:4433 part/part.cpp:3231
 #, kde-format
 msgid "Fit Width"
 msgstr "Genişliğe sığdır"
@@ -4580,82 +4580,82 @@ msgctxt "@action"
 msgid "Configure Color Modes…"
 msgstr "Renk Kiplerini Yapılandır…"
 
-#: part/part.cpp:832 part/part.cpp:3234
+#: part/part.cpp:834 part/part.cpp:3236
 #, kde-format
 msgid "Paste Annotation"
 msgstr "Ek Açıklamayı Yapıştır"
 
-#: part/part.cpp:850
+#: part/part.cpp:852
 #, kde-format
 msgid "Select All Text on Current Page"
 msgstr "Geçerli Sayfadaki Tüm Metni Seç"
 
-#: part/part.cpp:863
+#: part/part.cpp:865
 #, kde-format
 msgid "Show S&idebar"
 msgstr "&Kenar Çubuğunu Göster"
 
-#: part/part.cpp:872
+#: part/part.cpp:874
 #, kde-format
 msgid "Show &Page Bar"
 msgstr "&Sayfa Çubuğunu Göster"
 
-#: part/part.cpp:878
+#: part/part.cpp:880
 #, kde-format
 msgid "Show &Signatures Panel"
 msgstr "İ&mza Panelini Göster"
 
-#: part/part.cpp:889
+#: part/part.cpp:891
 #, kde-format
 msgid "&Embedded Files"
 msgstr "Gö&mülü Dosyalar"
 
-#: part/part.cpp:895
+#: part/part.cpp:897
 #, kde-format
 msgid "E&xport As"
 msgstr "Farklı Dışa A&ktar"
 
-#: part/part.cpp:912
+#: part/part.cpp:914
 #, kde-format
 msgid "S&hare"
 msgstr "P&aylaş"
 
-#: part/part.cpp:921
+#: part/part.cpp:923
 #, kde-format
 msgid "P&resentation"
 msgstr "&Sunum"
 
-#: part/part.cpp:928
+#: part/part.cpp:930
 #, kde-format
 msgid "Open Con&taining Folder"
 msgstr "İçeren K&lasörü Aç"
 
-#: part/part.cpp:942
+#: part/part.cpp:944
 #, kde-format
 msgid "&Import PostScript as PDF…"
 msgstr "&PostScript’i PDF Olarak İçe Aktar…"
 
-#: part/part.cpp:946
+#: part/part.cpp:948
 #, kde-format
 msgid "Switch Blackscreen Mode"
 msgstr "Siyah Ekran Kipine Geç"
 
-#: part/part.cpp:954
+#: part/part.cpp:956
 #, kde-format
 msgid "Erase Drawing"
 msgstr "Çizimi Sil"
 
-#: part/part.cpp:959
+#: part/part.cpp:961
 #, kde-format
 msgid "Configure Annotations…"
 msgstr "Ek Açıklamaları Yapılandır…"
 
-#: part/part.cpp:964
+#: part/part.cpp:966
 #, kde-format
 msgid "Play/Pause Presentation"
 msgstr "Sunumu Oynat/Duraklat"
 
-#: part/part.cpp:1116
+#: part/part.cpp:1118
 #, kde-format
 msgid ""
 "You have just modified the open document, but this kind of document can not "
@@ -4665,27 +4665,27 @@ msgstr ""
 "Açık belgeyi düzenlediniz; ancak bu tür belgeler kaydedilemez.\n"
 "Okular kapatıldığında değişiklikler kaybolacak."
 
-#: part/part.cpp:1117
+#: part/part.cpp:1119
 #, kde-format
 msgid "Document can't be saved"
 msgstr "Belge kaydedilemiyor"
 
-#: part/part.cpp:1146
+#: part/part.cpp:1148
 #, kde-format
 msgid "Could not open '%1' (%2) "
 msgstr "“%1” (%2) açılamadı "
 
-#: part/part.cpp:1199
+#: part/part.cpp:1201
 #, kde-format
 msgid "The loading of %1 has been canceled."
 msgstr "%1 belgesini yükleme işlemi iptal edildi."
 
-#: part/part.cpp:1215
+#: part/part.cpp:1217
 #, kde-format
 msgid "Could not open %1. Reason: %2"
 msgstr "%1 açılamadı. Gerekçe: %2"
 
-#: part/part.cpp:1309
+#: part/part.cpp:1311
 #, kde-format
 msgid ""
 "The program \"ps2pdf\" was not found, so Okular can not import PS files "
@@ -4694,44 +4694,44 @@ msgstr ""
 "“ps2pdf” uygulaması bulunamadı. Bu nedenle Okular PS dosyalarını içe "
 "aktaramayacak."
 
-#: part/part.cpp:1309
+#: part/part.cpp:1311
 #, kde-format
 msgid "ps2pdf not found"
 msgstr "ps2pdf bulunamadı"
 
-#: part/part.cpp:1314
+#: part/part.cpp:1316
 #, kde-format
 msgid "PostScript files (%1)"
 msgstr "PostScript dosyaları (%1)"
 
-#: part/part.cpp:1329
+#: part/part.cpp:1331
 #, kde-format
 msgid "Importing PS file as PDF (this may take a while)…"
 msgstr "PS dosyası PDF olarak içe aktarılıyor (biraz zaman alabilir)…"
 
-#: part/part.cpp:1461
+#: part/part.cpp:1463
 #, kde-format
 msgctxt "%1 is filename of the file to open"
 msgid "Please enter the password to read the document: %1"
 msgstr "Belgeyi okumak için lütfen parolayı girin: %1"
 
-#: part/part.cpp:1463
+#: part/part.cpp:1465
 #, kde-format
 msgctxt "%1 is filename of the file to open"
 msgid "Incorrect password. Try again: %1"
 msgstr "Yanlış parola. Yeniden deneyin: %1"
 
-#: part/part.cpp:1474
+#: part/part.cpp:1476
 #, kde-format
 msgid "Document Password"
 msgstr "Belge Parolası"
 
-#: part/part.cpp:1597
+#: part/part.cpp:1599
 #, kde-format
 msgid "This document has XFA forms, which are currently <b>unsupported</b>."
 msgstr "Bu belgede şu anda <b>desteklenmeyen</b> XFA formları bulunmaktadır."
 
-#: part/part.cpp:1604
+#: part/part.cpp:1606
 #, kde-format
 msgid ""
 "This document has forms. Click on the button to interact with them, or use "
@@ -4740,7 +4740,7 @@ msgstr ""
 "Bu belgenin formları var. Bu formlarla etkileşmek için düğmelere tıklayın ya "
 "da “Görünüm → Formları Göster” menüsünü kullanın."
 
-#: part/part.cpp:1621
+#: part/part.cpp:1623
 #, kde-format
 msgid ""
 "All editing and interactive features for this document are disabled. Please "
@@ -4749,7 +4749,7 @@ msgstr ""
 "Bu belgenin tüm düzenleme ve etkileşim özellikleri devre dışı. Düzenlemek "
 "için yeni bir kopya kaydedin ve öyle açın."
 
-#: part/part.cpp:1753
+#: part/part.cpp:1755
 #, kde-format
 msgid ""
 "This document wants to be shown full screen.\n"
@@ -4758,27 +4758,27 @@ msgstr ""
 "Bu belge tam ekran görüntülenmek istiyor.\n"
 "Normal kipten ayrılıp sunum kipine geçilsin mi?"
 
-#: part/part.cpp:1755
+#: part/part.cpp:1757
 #, kde-format
 msgid "Request to Change Viewing Mode"
 msgstr "Görüntülenme Kipini Değiştir İsteği"
 
-#: part/part.cpp:1756
+#: part/part.cpp:1758
 #, kde-format
 msgid "Enter Presentation Mode"
 msgstr "Sunum Kipine Gir"
 
-#: part/part.cpp:1757
+#: part/part.cpp:1759
 #, kde-format
 msgid "Deny Request"
 msgstr "İsteği Reddet"
 
-#: part/part.cpp:1847
+#: part/part.cpp:1849
 #, kde-format
 msgid "Could not open %1. %2"
 msgstr "%1 açılamadı. %2"
 
-#: part/part.cpp:1877
+#: part/part.cpp:1879
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4793,22 +4793,22 @@ msgstr ""
 "değişikliklerle değiştirir.<nl/><nl/>Dosyayı yeniden yüklemeyi sürdürmek "
 "istiyor musunuz?"
 
-#: part/part.cpp:1881 part/part.cpp:1891
+#: part/part.cpp:1883 part/part.cpp:1893
 #, kde-format
 msgid "File Changed"
 msgstr "Dosya Değiştirildi"
 
-#: part/part.cpp:1882
+#: part/part.cpp:1884
 #, kde-format
 msgid "Continue Reloading"
 msgstr "Yeniden Yüklemeyi Sürdür"
 
-#: part/part.cpp:1883
+#: part/part.cpp:1885
 #, kde-format
 msgid "Abort Reloading"
 msgstr "Yeniden Yüklemeyi İptal Et"
 
-#: part/part.cpp:1887
+#: part/part.cpp:1889
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4822,28 +4822,28 @@ msgstr ""
 "değişiklikleri diğer program tarafından yapılan değişikliklerle değiştirir."
 "<nl/><nl/>Dosyayı kapatmayı sürdürmek istiyor musunuz?"
 
-#: part/part.cpp:1892
+#: part/part.cpp:1894
 #, kde-format
 msgid "Continue Closing"
 msgstr "Kapatmayı Sürdür"
 
-#: part/part.cpp:1893
+#: part/part.cpp:1895
 #, kde-format
 msgid "Abort Closing"
 msgstr "Kapatmayı İptal Et"
 
-#: part/part.cpp:1900
+#: part/part.cpp:1902
 #, kde-format
 msgid "Do you want to save your changes to \"%1\" or discard them?"
 msgstr ""
 "“%1” dosyasına yaptığınız değişiklikler kaydedilsin mi yoksa atılsın mı?"
 
-#: part/part.cpp:1900
+#: part/part.cpp:1902
 #, kde-format
 msgid "Close Document"
 msgstr "Belgeyi Kapat"
 
-#: part/part.cpp:2035
+#: part/part.cpp:2037
 #, kde-format
 msgid ""
 "This link points to a close document action that does not work when using "
@@ -4852,7 +4852,7 @@ msgstr ""
 "Bu bağlantı, gömülü görüntüleyicide çalışmayan bir belgeyi kapat eylemine "
 "işaret ediyor."
 
-#: part/part.cpp:2041
+#: part/part.cpp:2043
 #, kde-format
 msgid ""
 "This link points to a quit application action that does not work when using "
@@ -4861,59 +4861,59 @@ msgstr ""
 "Bu bağlantı, gömülü görüntüleyicide çalışmayan bir uygulamadan çık eylemine "
 "işaret ediyor."
 
-#: part/part.cpp:2133 part/part.cpp:2153
+#: part/part.cpp:2135 part/part.cpp:2155
 #, kde-format
 msgid "Reloading the document…"
 msgstr "Belge yeniden yükleniyor…"
 
-#: part/part.cpp:2322 part/toc.cpp:36
+#: part/part.cpp:2324 part/toc.cpp:36
 #, kde-format
 msgid "Contents"
 msgstr "İçerik"
 
-#: part/part.cpp:2351 part/signaturepanel.cpp:45
+#: part/part.cpp:2353 part/signaturepanel.cpp:45
 #, kde-format
 msgid "Signatures"
 msgstr "İmzalar"
 
-#: part/part.cpp:2378
+#: part/part.cpp:2380
 #, kde-format
 msgid "Go to Page"
 msgstr "Sayfaya Git"
 
-#: part/part.cpp:2401
+#: part/part.cpp:2403
 #, kde-format
 msgid "&Page:"
 msgstr "Sa&yfa:"
 
-#: part/part.cpp:2494
+#: part/part.cpp:2496
 #, kde-format
 msgid "Enter the new name of the bookmark:"
 msgstr "Yer iminin yeni adını girin:"
 
-#: part/part.cpp:2540
+#: part/part.cpp:2542
 #, kde-format
 msgid "Rename this Bookmark"
 msgstr "Bu Yer İmini Yeniden Adlandır"
 
-#: part/part.cpp:2543
+#: part/part.cpp:2545
 #, kde-format
 msgid "Remove this Bookmark"
 msgstr "Bu Yer İmini Kaldır"
 
-#: part/part.cpp:2629 part/part.cpp:2630 part/part.cpp:3584
+#: part/part.cpp:2631 part/part.cpp:2632 part/part.cpp:3586
 #: part/signaturepartutils.cpp:321
 #, kde-format
 msgctxt "File type name and pattern"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: part/part.cpp:2637 part/revisionviewer.cpp:44
+#: part/part.cpp:2639 part/revisionviewer.cpp:44
 #, kde-format
 msgid "Save As"
 msgstr "Farklı Kaydet"
 
-#: part/part.cpp:2654
+#: part/part.cpp:2656
 #, kde-format
 msgid ""
 "You have chosen to save an Okular Archive without the file name ending with "
@@ -4922,18 +4922,18 @@ msgstr ""
 "Bir Okular Arşivini dosya adında “%1” uzantısı olmadan kaydetmeyi seçtiniz. "
 "Buna izin verilmez, başka bir ad seçmek istiyor musunuz?"
 
-#: part/part.cpp:2655
+#: part/part.cpp:2657
 #, kde-format
 msgid "Unsupported extension"
 msgstr "Desteklenmeyen uzantı"
 
-#: part/part.cpp:2656
+#: part/part.cpp:2658
 #, kde-format
 msgctxt "@action:button"
 msgid "Choose New Name"
 msgstr "Yeni Ad Seç"
 
-#: part/part.cpp:2699
+#: part/part.cpp:2701
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4945,17 +4945,17 @@ msgstr ""
 "Şimdi kaydederseniz diğer programda yapılmış tüm değişiklikler kaybolur. "
 "Sürdürmek istediğinizden emin misiniz?"
 
-#: part/part.cpp:2702 part/part.cpp:2721 part/part.cpp:2773
+#: part/part.cpp:2704 part/part.cpp:2723 part/part.cpp:2775
 #, kde-format
 msgid "Save - Warning"
 msgstr "Kaydet — Uyarı"
 
-#: part/part.cpp:2704
+#: part/part.cpp:2706
 #, kde-format
 msgid "Save a Copy Elsewhere"
 msgstr "Başka Bir Yere Bir Kopya Kaydet"
 
-#: part/part.cpp:2720
+#: part/part.cpp:2722
 #, kde-format
 msgid ""
 "The current document is protected with a password.<br />In order to save, "
@@ -4966,12 +4966,12 @@ msgstr ""
 "yeniden yüklenmesi gerekiyor. Sizden parolayı girmeniz istenecek ve geri al/"
 "yinele geçmişiniz kaybolacak.<br />Sürdürmek istiyor musunuz?"
 
-#: part/part.cpp:2747
+#: part/part.cpp:2749
 #, kde-format
 msgid "Could not open the temporary file for saving."
 msgstr "Geçici dosya kaydetmek için açılamadı."
 
-#: part/part.cpp:2760
+#: part/part.cpp:2762
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4981,7 +4981,7 @@ msgstr ""
 "<filename>%1</filename> üzerine yazılamadı; çünkü dosya saltokunur. Dosyanın "
 "izinlerini değiştirmeyi veya başka bir konuma kaydetmeyi deneyin."
 
-#: part/part.cpp:2772
+#: part/part.cpp:2774
 #, kde-format
 msgid ""
 "After saving, the current document format requires the file to be reloaded. "
@@ -4991,22 +4991,22 @@ msgstr ""
 "gerektiriyor. Geri Al/Yinele geçmişiniz kaybolacak.<br />Sürdürmek istiyor "
 "musunuz?"
 
-#: part/part.cpp:2787 part/part.cpp:2856 part/part.cpp:2877 part/part.cpp:3632
+#: part/part.cpp:2789 part/part.cpp:2858 part/part.cpp:2879 part/part.cpp:3634
 #, kde-format
 msgid "File could not be saved in '%1'. Try to save it to another location."
 msgstr "Dosya “%1” içine kaydedilemedi. Başka bir yere kaydetmeyi deneyin."
 
-#: part/part.cpp:2800
+#: part/part.cpp:2802
 #, kde-format
 msgid "Filled form contents"
 msgstr "Doldurulan form içeriği"
 
-#: part/part.cpp:2803
+#: part/part.cpp:2805
 #, kde-format
 msgid "User annotations"
 msgstr "Kullanıcı ek açıklamaları"
 
-#: part/part.cpp:2808
+#: part/part.cpp:2810
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -5017,17 +5017,17 @@ msgstr ""
 "ögeleri kaydetmeyi desteklemiyor. Onları korumak için lütfen <i>Okular belge "
 "arşivi</i> biçimini kullanın."
 
-#: part/part.cpp:2812 part/part.cpp:2834
+#: part/part.cpp:2814 part/part.cpp:2836
 #, kde-format
 msgid "Warning"
 msgstr "Uyarı"
 
-#: part/part.cpp:2813 part/part.cpp:2835
+#: part/part.cpp:2815 part/part.cpp:2837
 #, kde-format
 msgid "Save as Okular document archive…"
 msgstr "Okular Belge Arşivi Olarak Kaydet…"
 
-#: part/part.cpp:2825
+#: part/part.cpp:2827
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -5040,7 +5040,7 @@ msgstr ""
 "arşivi</i> biçimini kullanın. Bu ögeleri atmak ve dosyayı kaydetmek için "
 "<i>Sürdür></i>’e tıklayın."
 
-#: part/part.cpp:2828
+#: part/part.cpp:2830
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -5053,22 +5053,22 @@ msgstr ""
 "arşivi</i> biçimini kullanın. Kaydetmek için <i>Sürdür</i>’e tıklayın; ancak "
 "bu ögeleri ve geri al/yine geçmişini kaybedeceksiniz."
 
-#: part/part.cpp:2830
+#: part/part.cpp:2832
 #, kde-format
 msgid "Continue"
 msgstr "Sürdür"
 
-#: part/part.cpp:2830
+#: part/part.cpp:2832
 #, kde-format
 msgid "Continue losing changes"
 msgstr "Değişiklikleri kaybetmeyi sürdür"
 
-#: part/part.cpp:2858
+#: part/part.cpp:2860
 #, kde-format
 msgid "File could not be saved in '%1'. %2"
 msgstr "Dosya “%1” içerisine kaydedilemedi. %2"
 
-#: part/part.cpp:2897
+#: part/part.cpp:2899
 #, kde-format
 msgid ""
 "Okular cannot copy %1 to the specified location.\n"
@@ -5079,7 +5079,7 @@ msgstr ""
 "\n"
 "Belge artık yok."
 
-#: part/part.cpp:2933
+#: part/part.cpp:2935
 #, kde-format
 msgid ""
 "File could not be saved in '%1'. Error: '%2'. Try to save it to another "
@@ -5088,49 +5088,49 @@ msgstr ""
 "Dosya “%1” içine kaydedilemedi. Hata: “%2”. Başka bir yere kaydetmeyi "
 "deneyin."
 
-#: part/part.cpp:3204
+#: part/part.cpp:3206
 #, kde-format
 msgid "Expand Whole Section"
 msgstr "Tüm Bölümü Genişlet"
 
-#: part/part.cpp:3205
+#: part/part.cpp:3207
 #, kde-format
 msgid "Collapse Whole Section"
 msgstr "Tüm Bölümü Daralt"
 
-#: part/part.cpp:3221
+#: part/part.cpp:3223
 #, kde-format
 msgid "Sync Thumbnail with Page"
 msgstr "Küçük görselleri sayfa ile eşzamanla"
 
-#: part/part.cpp:3253
+#: part/part.cpp:3255
 #, kde-format
 msgid "Tools"
 msgstr "Araçlar"
 
-#: part/part.cpp:3441
+#: part/part.cpp:3443
 #, kde-format
 msgctxt "@action:inmenu menu that contains actions to control text to speach"
 msgid "Speak"
 msgstr "Konuş"
 
-#: part/part.cpp:3596
+#: part/part.cpp:3598
 #, kde-format
 msgid "Invalid options have been received."
 msgstr "Geçersiz seçenekler alındı."
 
-#: part/part.cpp:3670
+#: part/part.cpp:3672
 #, kde-format
 msgctxt "@title:window"
 msgid "Print"
 msgstr "Yazdır"
 
-#: part/part.cpp:3727
+#: part/part.cpp:3729
 #, kde-format
 msgid "Printing this document is not allowed."
 msgstr "Bu belgenin yazdırılmasına izin verilmiyor."
 
-#: part/part.cpp:3740
+#: part/part.cpp:3742
 #, kde-format
 msgid ""
 "Could not print the document. Unknown error. Please report to bugs.kde.org"
@@ -5138,7 +5138,7 @@ msgstr ""
 "Bu belge yazdırılamıyor. Bilinmeyen hata. Lütfen bugs.kde.org adresinden "
 "hatayı raporlayın."
 
-#: part/part.cpp:3742
+#: part/part.cpp:3744
 #, kde-format
 msgid ""
 "Could not print the document. Detailed error is \"%1\". Please report to "
@@ -5147,17 +5147,17 @@ msgstr ""
 "Belge yazdırılamıyor. Ayrıntılı hata “%1”. Lütfen bugs.kde.org adresinden "
 "hatayı raporlayın."
 
-#: part/part.cpp:3832
+#: part/part.cpp:3834
 #, kde-format
 msgid "Go to the place you were before"
 msgstr "Daha önce bulunduğunuz yere gider"
 
-#: part/part.cpp:3836
+#: part/part.cpp:3838
 #, kde-format
 msgid "Go to the place you were after"
 msgstr "Daha sonra bulunduğunuz yere gider"
 
-#: part/part.cpp:3861
+#: part/part.cpp:3863
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not create temporary file "
@@ -5166,7 +5166,7 @@ msgstr ""
 "<qt><strong>Dosya Hatası!</strong> Geçici dosya oluşturulamadı <nobr><strong>"
 "%1</strong></nobr>.</qt>"
 
-#: part/part.cpp:3873
+#: part/part.cpp:3875
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not open the file <nobr><strong>%1</"
@@ -5175,7 +5175,7 @@ msgstr ""
 "<qt><strong>Dosya Hatası!</strong> Sıkıştırmasını açmak için <nobr><strong>"
 "%1</strong></nobr> dosyası açılamadı. Dosya yüklenmeycek.</qt>"
 
-#: part/part.cpp:3877
+#: part/part.cpp:3879
 #, kde-format
 msgid ""
 "<qt>This error typically occurs if you do not have enough permissions to "
@@ -5188,7 +5188,7 @@ msgstr ""
 "“Özellikler” sekmesini seçerseniz sahiplik ve izinleri denetleyebilirsiniz.</"
 "qt>"
 
-#: part/part.cpp:3899
+#: part/part.cpp:3901
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not uncompress the file <nobr><strong>"
@@ -5197,7 +5197,7 @@ msgstr ""
 "<qt><strong>Dosya Hatası!</strong> <nobr><strong>%1</strong></nobr> "
 "dosyasının sıkıştırması açılamadı. Dosya yüklenmeyecek.</qt>"
 
-#: part/part.cpp:3903
+#: part/part.cpp:3905
 #, kde-format
 msgid ""
 "<qt>This error typically occurs if the file is corrupt. If you want to be "
@@ -5206,27 +5206,27 @@ msgstr ""
 "<qt>Bu hata genellikle dosya bozuksa meydana gelir. Emin olmak istiyorsanız, "
 "dosyayı komut satırında elle açmayı deneyin.</qt>"
 
-#: part/part.cpp:3929
+#: part/part.cpp:3931
 #, kde-format
 msgid "No Bookmarks"
 msgstr "Yer İmi Yok"
 
-#: part/part.cpp:4000
+#: part/part.cpp:4002
 #, kde-format
 msgid "There was a problem sharing the document: %1"
 msgstr "Belge paylaşılırken bir hata oluştu: %1"
 
-#: part/part.cpp:4000 part/part.cpp:4006
+#: part/part.cpp:4002 part/part.cpp:4008
 #, kde-format
 msgid "Share"
 msgstr "Paylaş"
 
-#: part/part.cpp:4004
+#: part/part.cpp:4006
 #, kde-format
 msgid "Document shared successfully"
 msgstr "Belge paylaşımı başarılı"
 
-#: part/part.cpp:4006
+#: part/part.cpp:4008
 #, kde-format
 msgid "You can find the shared document at: <a href=\"%1\">%1</a>"
 msgstr "Paylaşılan belgeyi şurada bulabilirsiniz: <a href=\"%1\">%1</a>"

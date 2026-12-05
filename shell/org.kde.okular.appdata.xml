@@ -442,9 +442,11 @@
       <description>
         <ul>
           <li>Support for creating eIDAS CAdES-B digital signatures in PDF documents.</li>
+          <li xml:lang="ar">دعم إنشاء تواقيع رقمية eIDAS CAdES-B في مستندات PDF.</li>
           <li xml:lang="ca">Implementació per a la creació de signatures digitals eIDAS CAdES-B en documents PDF.</li>
           <li xml:lang="cs">Podpora vytváření digitálních podpisů typu eIDAS CAdES-B v dokumentech PDF.</li>
           <li xml:lang="es">Compatibilidad con la creación de firmas digitales eIDAS CAdES-B en documentos PDF.</li>
+          <li xml:lang="it">Supporto per la creazione di firme digitali CAdES-B di eIDAS nei documenti PDF.</li>
           <li xml:lang="ka">eIDAS CAdES-B ციფრული ხელმოწერების შექმნის მხარდაჭერა PDF დოკუმენტებში.</li>
           <li xml:lang="nl">Ondersteuning voor het aanmaken van eIDAS CAdES-B digitale handtekeningen in pdf-documenten.</li>
           <li xml:lang="pt-BR">Suporte para a criação de assinaturas digitais CAdES-B (conforme o padrão eIDAS) em documentos PDF.</li>
@@ -453,9 +455,11 @@
           <li xml:lang="tr">PDF belgelerinde eIDAS CAdES-B sayısal imzaları desteği eklendi.</li>
           <li xml:lang="uk">Підтримка створення цифрових підписів eIDAS CAdES-B у документах PDF.</li>
           <li>Export document pages as images.</li>
+          <li xml:lang="ar">صدّر صفحات المستند كصور.</li>
           <li xml:lang="ca">Exportació de pàgines de documents com a imatges.</li>
           <li xml:lang="cs">Export stránek dokumentu jako obrázky.</li>
           <li xml:lang="es">Exportar páginas del documento como imágenes.</li>
+          <li xml:lang="it">Esportazione di pagine del documento come immagini.</li>
           <li xml:lang="ka">დოკუმენტის გვერდების გატანა გამოსახულების სახით.</li>
           <li xml:lang="nl">Exporteer documentpagina's als afbeeldingen.</li>
           <li xml:lang="pt-BR">Exportar as páginas do documento como imagens.</li>
@@ -464,9 +468,11 @@
           <li xml:lang="tr">Belge sayfalarını görsel olarak dışa aktarma desteği eklendi.</li>
           <li xml:lang="uk">Підтримка сторінок документа як зображень.</li>
           <li>Support for PDF files using Brotli compression.</li>
+          <li xml:lang="ar">دعم ملفات PDF التي تستخدم ضغط Brotli.</li>
           <li xml:lang="ca">Implementació per a fitxers PDF que utilitzen compressió Brotli.</li>
           <li xml:lang="cs">Podpora souborů PDF využívajících kompresi Brotli.</li>
           <li xml:lang="es">Compatibilidad con archivos PDF que usan compresión Brotli.</li>
+          <li xml:lang="it">Supporto per i file PDF che usano la compressione Brotli.</li>
           <li xml:lang="ka">Brotli შეკუმშვის მქონე PDF ფაილების მხარდაჭერა.</li>
           <li xml:lang="nl">Ondersteuning voor PDF-bestanden die gebruikmaken van Brotli-compressie.</li>
           <li xml:lang="pt-BR">Suporte a arquivos PDF que utilizam compressão Brotli.</li>
@@ -475,9 +481,11 @@
           <li xml:lang="tr">Brotli sıkıştırmalı PDF dosyaları desteği eklendi.</li>
           <li xml:lang="uk">Підтримка файлів PDF із використанням стиснення Brotli.</li>
           <li>Improved digital signing workflow, including password prompts and saving signed documents.</li>
+          <li xml:lang="ar">تحسين سير عمل التوقيع الرقمي، بما في ذلك مطالبات كلمة السر وحفظ المستندات الموقعة.</li>
           <li xml:lang="ca">S'ha millorat el flux de treball de signatura digital, incloent-hi les peticions de contrasenya i desar els documents signats.</li>
           <li xml:lang="cs">Vylepšený pracovní postup digitálního podepisování, včetně výzev k zadání hesla a ukládání podepsaných dokumentů.</li>
           <li xml:lang="es">Procedimiento de firma digital mejorado, que incluye solicitud de contraseña y permite guardar los documentos firmados.</li>
+          <li xml:lang="it">Miglioramento del processo di firma digitale, inclusa la richiesta della password e il salvataggio dei documenti firmati.</li>
           <li xml:lang="ka">გაუმჯობესდა ციფრული ხელმოწერის სამუშაო პროცესი პაროლის მოთხოვნისა და ხელმოწერილი დოკუმენტების შენახვის ჩათვლით.</li>
           <li xml:lang="nl">Verbeterde werkmethode voor digitaal ondertekenen, inclusief wachtwoordvragen en het opslaan van ondertekende documenten.</li>
           <li xml:lang="pt-BR">Fluxo de assinatura digital aprimorado, incluindo solicitações de senha e salvamento de documentos assinados.</li>
@@ -486,9 +494,11 @@
           <li xml:lang="tr">İyileştirilmiş sayısal imza iş akışı; parola istemleri ve imzalı belgeleri kaydetme desteği eklendi.</li>
           <li xml:lang="uk">Удосконалений процес цифрового підписування, зокрема запити щодо пароля та збереження підписаних документів.</li>
           <li>More reliable links to headings within Markdown documents.</li>
+          <li xml:lang="ar">روابط أكثر موثوقية إلى العناوين داخل مستندات Markdown.</li>
           <li xml:lang="ca">Enllaços més fiables a encapçalaments dins de documents Markdown.</li>
           <li xml:lang="cs">Spolehlivější odkazy na nadpisy v dokumentech ve formátu Markdown.</li>
           <li xml:lang="es">Enlaces más fiables a encabezados de documentos Markdown.</li>
+          <li xml:lang="it">Collegamenti alle intestazioni più affidabili nei documenti Markdown.</li>
           <li xml:lang="ka">უფრო საიდუმლო ბმულები სათაურებამდე Markdown-ის დოკუმენტებში.</li>
           <li xml:lang="nl">Betrouwbaardere koppelingen naar koppen binnen Markdown-documenten.</li>
           <li xml:lang="pt-BR">Links mais confiáveis ​​para cabeçalhos dentro de documentos Markdown.</li>
@@ -497,9 +507,11 @@
           <li xml:lang="tr">Markdown belgelerinde başlıklara daha iyi bağlantı desteği eklendi.</li>
           <li xml:lang="uk">Надійніші посилання на заголовки в документах Markdown.</li>
           <li>Configurable spacing between pages in continuous mode, including seamless viewing with no gaps.</li>
+          <li xml:lang="ar">تباعد قابل للضبط بين الصفحات في الوضع المتواصل، بما في ذلك عرض سلس بلا فجوات.</li>
           <li xml:lang="ca">Espaiat configurable entre pàgines en mode continu, incloent-hi una visualització contínua sense espais.</li>
           <li xml:lang="cs">Nastavitelná vzdálenost mezi stránkami v režimu nepřetržitého tisku, včetně plynulého prohlížení bez mezer.</li>
           <li xml:lang="es">Se puede configurar el espacio entre páginas en el modo continuo, incluida la visualización continua sin huecos.</li>
+          <li xml:lang="it">Spaziatura configurabile tra le pagine in modalità continua, inclusa la visualizzazione senza interruzioni.</li>
           <li xml:lang="ka">მორგებადი დაშორება გვერდებს შორის უწყვეტ რეჟიმში შეუფერხებელი, დაშორებების გარეშე დათვალიერების ჩათვლთ.</li>
           <li xml:lang="nl">Instelbare afstand tussen pagina's in de doorlopende modus, inclusief naadloze weergave zonder tussenruimtes.</li>
           <li xml:lang="pt-BR">Espaçamento configurável entre páginas no modo contínuo, incluindo visualização ininterrupta, sem lacunas.</li>
@@ -508,9 +520,11 @@
           <li xml:lang="tr">Süren kipte sayfalar arasındaki boşluğu yapılandırma desteği eklendi; buna, boşluksuz olarak görüntüleme de dâhildir.</li>
           <li xml:lang="uk">Можливість налаштовування відступів між сторінками у режимі безперервного перегляду, зокрема перегляд без жодних проміжків.</li>
           <li>Improved embedded audio and video playback with a new backend.</li>
+          <li xml:lang="ar">تحسين تشغيل الصوت والفيديو المضمّنين بواجهة خلفية جديدة.</li>
           <li xml:lang="ca">S'ha millorat la reproducció d'àudio i vídeo incrustats amb un dorsal nou.</li>
           <li xml:lang="cs">Vylepšené přehrávání zvukových a video souborů díky nové podpůrné vrstvě.</li>
           <li xml:lang="es">Se ha mejorado la reproducción integrada de audio y vídeo con un nuevo motor.</li>
+          <li xml:lang="it">Miglioramento della riproduzione di audio e video integrati con un nuovo motore.</li>
           <li xml:lang="ka">გაუმჯობესდა ჩაშენებული ვიდეოსა და ხმის დაკვრა ახალი უკანაბოლოთი.</li>
           <li xml:lang="nl">Verbeterde weergave van ingesloten audio en video dankzij een nieuwe backend.</li>
           <li xml:lang="pt-BR">Reprodução de áudio e vídeo incorporados aprimorada, com um novo backend.</li>

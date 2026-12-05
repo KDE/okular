@@ -145,12 +145,12 @@
 <term
 ><option
 >--find <replaceable
->dizi</replaceable
+>dizge</replaceable
 ></option
 ></term>
 <listitem>
 <para
->Belgede belirli bir diziyi bulmaya ve vurgulamaya çalışır. Yalnızca okular komutunun argümanı olarak tek bir belge verildiğinde çalışır.</para>
+>Belgede belirli bir dizgeyi bulmaya ve vurgulamaya çalışır. Yalnızca okular komutunun argümanı olarak tek bir belge verildiğinde çalışır.</para>
 </listitem>
 </varlistentry>
 
@@ -158,7 +158,7 @@
 <term
 ><option
 >--editor-cmd <replaceable
->dizi</replaceable
+>dizge</replaceable
 ></option
 ></term>
 <listitem>

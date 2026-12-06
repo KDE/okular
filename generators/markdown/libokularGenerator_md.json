@@ -51,6 +51,7 @@
                 "Name[tr]": "Julian Wolff",
                 "Name[ug]": "Julian Wolff",
                 "Name[uk]": "Julian Wolff",
+                "Name[uz]": "Julian Wolff",
                 "Name[vi]": "Julian Wolff",
                 "Name[zh_CN]": "Julian Wolff",
                 "Name[zh_TW]": "Julian Wolff"
@@ -105,6 +106,7 @@
         "Copyright[tr]": "© 2017 Julian Wolff",
         "Copyright[ug]": "© 2017 Julian Wolff",
         "Copyright[uk]": "© Julian Wolff, 2017",
+        "Copyright[uz]": "© 2017 Julian Wolff",
         "Copyright[vi]": "© 2017 Julian Wolff",
         "Copyright[zh_CN]": "© 2017 Julian Wolff",
         "Copyright[zh_TW]": "© 2017 Julian Wolff",
@@ -161,6 +163,7 @@
         "Name[tr]": "Markdown Arka Ucu",
         "Name[ug]": "Markdown ئارقا ئۇچى",
         "Name[uk]": "Модуль Markdown",
+        "Name[uz]": "Markdown formati drayveri",
         "Name[vi]": "Hậu phương Markdown",
         "Name[zh_CN]": "Markdown 后端程序",
         "Name[zh_TW]": "Markdown 後端介面",

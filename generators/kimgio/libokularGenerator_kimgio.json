@@ -53,6 +53,7 @@
                 "Name[tr]": "Albert Astals Cid",
                 "Name[ug]": "Albert Astals Cid",
                 "Name[uk]": "Albert Astals Cid",
+                "Name[uz]": "Albert Astals Cid",
                 "Name[vi]": "Albert Astals Cid",
                 "Name[zh_CN]": "Albert Astals Cid",
                 "Name[zh_TW]": "Albert Astals Cid"
@@ -109,6 +110,7 @@
                 "Name[tr]": "Pino Toscano",
                 "Name[ug]": "Pino Toscano",
                 "Name[uk]": "Pino Toscano",
+                "Name[uz]": "Pino Toscano",
                 "Name[vi]": "Pino Toscano",
                 "Name[zh_CN]": "Pino Toscano",
                 "Name[zh_TW]": "Pino Toscano"
@@ -165,6 +167,7 @@
                 "Name[tr]": "Tobias König",
                 "Name[ug]": "Tobias Koenig",
                 "Name[uk]": "Tobias Koenig",
+                "Name[uz]": "Tobias Koenig",
                 "Name[vi]": "Tobias Koenig",
                 "Name[zh_CN]": "Tobias Koenig",
                 "Name[zh_TW]": "Tobias Koenig"
@@ -219,6 +222,7 @@
         "Copyright[tr]": "© 2005, 2009 Albert Astals Cid\n© 2006–2007 Pino Toscano\n© 2006–2007 Tobias Koenig",
         "Copyright[ug]": "© 2005, 2009 Albert Astals Cid\n© 2006-2007 Pino Toscano\n© 2006-2007 Tobias Koenig",
         "Copyright[uk]": "© Albert Astals Cid, 2005, 2009 \n© Pino Toscano, 2006–2007\n© Tobias Koenig, 2006–2007",
+        "Copyright[uz]": "© 2005, 2009 Albert Astals Cid\n© 2006-2007 Pino Toscano\n© 2006-2007 Tobias Koenig",
         "Copyright[vi]": "© 2005, 2009 Albert Astals Cid\n© 2006-2007 Pino Toscano\n© 2006-2007 Tobias Koenig",
         "Copyright[zh_CN]": "© 2005, 2009 Albert Astals Cid\n© 2006-2007 Pino Toscano\n© 2006-2007 Tobias Koenig",
         "Copyright[zh_TW]": "© 2005, 2009 Albert Astals Cid\n© 2006-2007 Pino Toscano\n© 2006-2007 Tobias Koenig",
@@ -270,6 +274,7 @@
         "Description[tr]": "Basit bir görüntü arka ucu",
         "Description[ug]": "ئاددىي سۈرەت ئارقا ئۇچى",
         "Description[uk]": "Проста програма для зображень",
+        "Description[uz]": "Rasmlar uçun oddiy drayver",
         "Description[vi]": "Một hậu phương ảnh đơn giản",
         "Description[zh_CN]": "简易图像后端程序",
         "Description[zh_TW]": "簡易的圖片後端介面",
@@ -354,6 +359,7 @@
         "Name[tr]": "Resim Arka Ucu",
         "Name[ug]": "سۈرەت ئارقا ئۇچى",
         "Name[uk]": "Модуль зображень",
+        "Name[uz]": "Rasmlar formati drayveri",
         "Name[vi]": "Hậu phương ảnh",
         "Name[zh_CN]": "图像后端程序",
         "Name[zh_TW]": "圖片後端介面",

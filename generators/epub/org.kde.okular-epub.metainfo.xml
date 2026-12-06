@@ -55,6 +55,7 @@
   <name xml:lang="tr">EPub</name>
   <name xml:lang="ug">EPub</name>
   <name xml:lang="uk">EPub</name>
+  <name xml:lang="uz">EPub</name>
   <name xml:lang="vi">EPub</name>
   <name xml:lang="zh-CN">EPub</name>
   <name xml:lang="zh-TW">EPub</name>
@@ -108,6 +109,7 @@
   <summary xml:lang="tr">E-kitapları okumak için destek ekler</summary>
   <summary xml:lang="ug">ئېلېكتىرونلۇق كىتاب ئوقۇشنى قوللاش ئىقتىدارىنى قوشىدۇ</summary>
   <summary xml:lang="uk">Додає підтримку читання електронних книг</summary>
+  <summary xml:lang="uz">Elektron kitoblarni öqişni qöllab-quvvatlaydi</summary>
   <summary xml:lang="vi">Thêm hỗ trợ đọc sách điện tử</summary>
   <summary xml:lang="zh-CN">增加对 EPub 电子书的阅读支持</summary>
   <summary xml:lang="zh-TW">加入讀取電子書的支援</summary>

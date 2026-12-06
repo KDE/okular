@@ -56,6 +56,7 @@
   <name xml:lang="tr">Okular</name>
   <name xml:lang="ug">Okular</name>
   <name xml:lang="uk">Okular</name>
+  <name xml:lang="uz">Okular</name>
   <name xml:lang="vi">Okular</name>
   <name xml:lang="zh-CN">Okular 文档查看器</name>
   <name xml:lang="zh-TW">Okular</name>
@@ -102,6 +103,7 @@
   <summary xml:lang="tr">Belgeler görüntüleyin ve onlara not ekleyin</summary>
   <summary xml:lang="ug">پۈتۈكنى كۆرسىتىپ ۋە ئىزاھلايدۇ</summary>
   <summary xml:lang="uk">Перегляд і анотування документів</summary>
+  <summary xml:lang="uz">Hujjatlarni köriş va ularga izohlar kiritiş</summary>
   <summary xml:lang="zh-CN">查看和批注文档</summary>
   <summary xml:lang="zh-TW">檢視或註記文件</summary>
   <description>
@@ -137,6 +139,7 @@
     <p xml:lang="tr">Okular, KDE tarafından geliştirilen çok amaçlı bir belge görüntüleyicisidir. Okular; Linux, Windows, macOS, *BSD, vb. dahil; ancak bunlarla sınırlı olmayan birden çok platformda çalışır.</p>
     <p xml:lang="ug">Okular پىروگراممىسى KDE ئىجاد قىلغان ھەممىباب پۈتۈك ئوقۇغۇچ. Okular كۆپ سۇپىدا ئىشلەيدۇ، ئۇلار Linux، Windows، macOS، *BSD قاتارلىقلار بار.</p>
     <p xml:lang="uk">Okular є універсальною програмою для перегляду документів, розробленою KDE. Okular може працювати на багатьох програмних платформах, зокрема Linux, Windows, macOS, *BSD тощо.</p>
+    <p xml:lang="uz">Okular — bu KDE tomonidan yaratilgan universal hujjat köriş dasturi. Okular Linux, Windows, macOS, *BSD va boşqa köplab platformalarda işlaydi.</p>
     <p xml:lang="zh-CN">Okular 是一款由 KDE 开发的通用文档查看器。它支持在多种平台上运行，包括且不限于 Linux、Windows、macOS、* BSD 等。</p>
     <p xml:lang="zh-TW">Okular 是一款由 KDE 開發的通用文件檢視器。Okular 能在多個平台上運作，包含但不限於 Linux、Windows、macOS 以及各種 BSD 等。</p>
     <p>Features:</p>
@@ -190,6 +193,7 @@
     <p xml:lang="tr">Özellikler:</p>
     <p xml:lang="ug">ئىقتىدار:</p>
     <p xml:lang="uk">Можливості:</p>
+    <p xml:lang="uz">Xususiyatlari:</p>
     <p xml:lang="vi">Tính năng:</p>
     <p xml:lang="zh-CN">功能特性：</p>
     <p xml:lang="zh-TW">功能：</p>
@@ -236,6 +240,7 @@
       <li xml:lang="tr">Desteklenen biçimler: PDF, PS, Tiff, DjVu, Images, DVI, XPS, Fiction Book, Comic Book, Plucker, EPub, Fax</li>
       <li xml:lang="ug">قوللايدىغان پىچىم: PDF، PS، Tiff، DjVu، Images، DVI، XPS، Fiction Book، Comic Book، Plucker، EPub، Fax</li>
       <li xml:lang="uk">Підтримувані формати: PDF, PS, Tiff, DjVu, зображення, DVI, XPS, Fiction Book, комікси, Plucker, EPub, факси.</li>
+      <li xml:lang="uz">Qöllab-quvvatlanadigan formatlar: PDF, PS, Tiff, DjVu, Rasmlar, DVI, XPS, Fiction Book, Comic Book, Plucker, EPub, Fax</li>
       <li xml:lang="zh-CN">支持的格式：PDF、PS、TIFF、DjVu、图像、DVI、XPS、ODT、FictionBook (FB*)、Comic Book (CB*)、Plucker、EPub、传真</li>
       <li xml:lang="zh-TW">支援的檔案格式：PDF, PS, Tiff, DjVu, Images, DVI, XPS, Fiction Book, Comic Book, Plucker, EPub, Fax</li>
       <li>Sidebar with contents, thumbnails, reviews and bookmarks</li>
@@ -289,6 +294,7 @@
       <li xml:lang="tr">İçindekiler, küçük görseller, incelemeler ve yer imleri bulunan kenar çubuğu</li>
       <li xml:lang="ug">يان بالداقتا مەزمۇن، كىچىك سۈرەت، ئىزاھ ۋە خەتكۈشنى كۆرسىتەلەيدۇ</li>
       <li xml:lang="uk">Бічні панелі зі списками змісту, мініатюрами сторінок, можливість рецензування та додавання закладок.</li>
+      <li xml:lang="uz">Mundarija, eskizlar, şarhlar va xatçöplarga ega yon panel</li>
       <li xml:lang="vi">Thanh bên với mục lục, hình nhỏ, nhận xét và dấu nhớ</li>
       <li xml:lang="zh-CN">侧栏可以显示目录、页面缩略图、批注和书签</li>
       <li xml:lang="zh-TW">有內容、縮圖、回顧與書籤等選項的側邊欄</li>
@@ -343,6 +349,7 @@
       <li xml:lang="tr">Ek açıklamalar desteği</li>
       <li xml:lang="ug">ئىزاھ قوللاش</li>
       <li xml:lang="uk">Підтримка анотування.</li>
+      <li xml:lang="uz">Izohlar (annotsiyalar) kiritişni qöllab-quvvatlaş</li>
       <li xml:lang="vi">Hỗ trợ chú dẫn</li>
       <li xml:lang="zh-CN">支持批注功能</li>
       <li xml:lang="zh-TW">支援註記</li>
@@ -401,6 +408,7 @@
       <caption xml:lang="tr">Okular ile belgelendirme okuma</caption>
       <caption xml:lang="ug">Okular دا قوللانما ئوقۇش</caption>
       <caption xml:lang="uk">Читання підручника в Okular</caption>
+      <caption xml:lang="uz">Okular dasturida qöllanmani öqiş</caption>
       <caption xml:lang="vi">Đọc sổ tay trong Okular</caption>
       <caption xml:lang="zh-CN">使用 Okular 阅读产品说明书</caption>
       <caption xml:lang="zh-TW">在 Okular 中閱讀文件</caption>
@@ -454,6 +462,7 @@
           <li xml:lang="sl">Podpora za ustvarjanje digitalnih podpisov eIDAS CAdES-B v dokumentih PDF.</li>
           <li xml:lang="tr">PDF belgelerinde eIDAS CAdES-B sayısal imzaları desteği eklendi.</li>
           <li xml:lang="uk">Підтримка створення цифрових підписів eIDAS CAdES-B у документах PDF.</li>
+          <li xml:lang="uz">PDF hujjatlarida eIDAS CAdES-B raqamli imzolarini yaratişni qöllab-quvvatlaş.</li>
           <li>Export document pages as images.</li>
           <li xml:lang="ar">صدّر صفحات المستند كصور.</li>
           <li xml:lang="ca">Exportació de pàgines de documents com a imatges.</li>
@@ -467,6 +476,7 @@
           <li xml:lang="sl">Izvoz strani dokumenta kot slike.</li>
           <li xml:lang="tr">Belge sayfalarını görsel olarak dışa aktarma desteği eklendi.</li>
           <li xml:lang="uk">Підтримка сторінок документа як зображень.</li>
+          <li xml:lang="uz">Hujjat sahifalarini tasvir sifatida eksport qiliş.</li>
           <li>Support for PDF files using Brotli compression.</li>
           <li xml:lang="ar">دعم ملفات PDF التي تستخدم ضغط Brotli.</li>
           <li xml:lang="ca">Implementació per a fitxers PDF que utilitzen compressió Brotli.</li>
@@ -480,6 +490,7 @@
           <li xml:lang="sl">Podpora za datoteke PDF z uporabo stiskanja Brotli.</li>
           <li xml:lang="tr">Brotli sıkıştırmalı PDF dosyaları desteği eklendi.</li>
           <li xml:lang="uk">Підтримка файлів PDF із використанням стиснення Brotli.</li>
+          <li xml:lang="uz">Brotli siqişidan foydalanadigan PDF fayllarini qöllab-quvvatlaş.</li>
           <li>Improved digital signing workflow, including password prompts and saving signed documents.</li>
           <li xml:lang="ar">تحسين سير عمل التوقيع الرقمي، بما في ذلك مطالبات كلمة السر وحفظ المستندات الموقعة.</li>
           <li xml:lang="ca">S'ha millorat el flux de treball de signatura digital, incloent-hi les peticions de contrasenya i desar els documents signats.</li>
@@ -493,6 +504,7 @@
           <li xml:lang="sl">Izboljšan potek dela digitalnega podpisovanja, vključno s pozivi za geslo in shranjevanjem podpisanih dokumentov.</li>
           <li xml:lang="tr">İyileştirilmiş sayısal imza iş akışı; parola istemleri ve imzalı belgeleri kaydetme desteği eklendi.</li>
           <li xml:lang="uk">Удосконалений процес цифрового підписування, зокрема запити щодо пароля та збереження підписаних документів.</li>
+          <li xml:lang="uz">Parol sörövlari va imzolangan hujjatlarni saqlaşni öz içiga olgan raqamli imzolaş jarayoni yaxşilangan.</li>
           <li>More reliable links to headings within Markdown documents.</li>
           <li xml:lang="ar">روابط أكثر موثوقية إلى العناوين داخل مستندات Markdown.</li>
           <li xml:lang="ca">Enllaços més fiables a encapçalaments dins de documents Markdown.</li>
@@ -506,6 +518,7 @@
           <li xml:lang="sl">Zanesljivejše povezave do naslovov v dokumentih Markdown.</li>
           <li xml:lang="tr">Markdown belgelerinde başlıklara daha iyi bağlantı desteği eklendi.</li>
           <li xml:lang="uk">Надійніші посилання на заголовки в документах Markdown.</li>
+          <li xml:lang="uz">Markdown hujjatlari içidagi sarlavhalarga yanada işonçli havolalar.</li>
           <li>Configurable spacing between pages in continuous mode, including seamless viewing with no gaps.</li>
           <li xml:lang="ar">تباعد قابل للضبط بين الصفحات في الوضع المتواصل، بما في ذلك عرض سلس بلا فجوات.</li>
           <li xml:lang="ca">Espaiat configurable entre pàgines en mode continu, incloent-hi una visualització contínua sense espais.</li>
@@ -519,6 +532,7 @@
           <li xml:lang="sl">Nastavljiv razmik med stranmi v neprekinjenem načinu, vključno z nemotenim ogledom brez presledkov.</li>
           <li xml:lang="tr">Süren kipte sayfalar arasındaki boşluğu yapılandırma desteği eklendi; buna, boşluksuz olarak görüntüleme de dâhildir.</li>
           <li xml:lang="uk">Можливість налаштовування відступів між сторінками у режимі безперервного перегляду, зокрема перегляд без жодних проміжків.</li>
+          <li xml:lang="uz">Uzluksiz rejimda sahifalar orasidagi moslanadigan masofa, jumladan böşliqlarsiz uzviy köriş.</li>
           <li>Improved embedded audio and video playback with a new backend.</li>
           <li xml:lang="ar">تحسين تشغيل الصوت والفيديو المضمّنين بواجهة خلفية جديدة.</li>
           <li xml:lang="ca">S'ha millorat la reproducció d'àudio i vídeo incrustats amb un dorsal nou.</li>
@@ -532,6 +546,7 @@
           <li xml:lang="sl">Izboljšano predvajanje vdelanega zvoka in videa z novim zaledjem.</li>
           <li xml:lang="tr">Yeni bir arka uç sayesinde, daha iyi gömülü ses ve video desteği sunuluyor.</li>
           <li xml:lang="uk">Удосконалене відтворення вбудованих звукових даних та відео завдяки новому модулю обробки.</li>
+          <li xml:lang="uz">Yangi tizim yordamida örnatilgan audio va videoni ijro etiş yaxşilandi.</li>
         </ul>
       </description>
     </release>

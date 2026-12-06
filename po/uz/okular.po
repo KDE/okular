@@ -1,0 +1,6242 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: okular\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-04 00:59+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: aboutdata.h:19 part/annotationwidgets.cpp:431
+#, kde-format
+msgid "Okular"
+msgstr "Okular"
+
+#: aboutdata.h:21
+#, kde-format
+msgid "Okular, a universal document viewer"
+msgstr "Okular — universal hujjat köruvçi dastur"
+
+#: aboutdata.h:23
+#, kde-format
+msgid ""
+"(C) 2002 Wilco Greven, Christophe Devriese\n"
+"(C) 2004-2005 Enrico Ros\n"
+"(C) 2005 Piotr Szymanski\n"
+"(C) 2004-2017 Albert Astals Cid\n"
+"(C) 2006-2009 Pino Toscano"
+msgstr ""
+"(C) 2002 Wilco Greven, Christophe Devriese\n"
+"(C) 2004-2005 Enrico Ros\n"
+"(C) 2005 Piotr Szymanski\n"
+"(C) 2004-2017 Albert Astals Cid\n"
+"(C) 2006-2009 Pino Toscano"
+
+#: aboutdata.h:31
+#, kde-format
+msgid "Pino Toscano"
+msgstr "Pino Toscano"
+
+#: aboutdata.h:31
+#, kde-format
+msgid "Former maintainer"
+msgstr "Oldingi taʼminotçi"
+
+#: aboutdata.h:32
+#, kde-format
+msgid "Tobias Koenig"
+msgstr "Tobias Koenig"
+
+#: aboutdata.h:32
+#, kde-format
+msgid "Lots of framework work, FictionBook backend and former ODT backend"
+msgstr "Katta hajmdagi tizim işlari, FictionBook va avvalgi ODT bekendlari"
+
+#: aboutdata.h:33
+#, kde-format
+msgid "Albert Astals Cid"
+msgstr "Albert Astals Cid"
+
+#: aboutdata.h:33
+#, kde-format
+msgid "Developer"
+msgstr "Dasturçi"
+
+#: aboutdata.h:34
+#, kde-format
+msgid "Piotr Szymanski"
+msgstr "Piotr Szymanski"
+
+#: aboutdata.h:34
+#, kde-format
+msgid "Created Okular from KPDF codebase"
+msgstr "KPDF kod bazasidan Okular dasturini yaratgan"
+
+#: aboutdata.h:35
+#, kde-format
+msgid "Enrico Ros"
+msgstr "Enrico Ros"
+
+#: aboutdata.h:35
+#, kde-format
+msgid "KPDF developer"
+msgstr "KPDF dasturçisi"
+
+#: aboutdata.h:36
+#, kde-format
+msgid "Eugene Trounev"
+msgstr "Eugene Trounev"
+
+#: aboutdata.h:36
+#, kde-format
+msgid "Annotations artwork"
+msgstr "Izohlar dizayni va grafikasi"
+
+#: aboutdata.h:37
+#, kde-format
+msgid "Jiri Baum - NICTA"
+msgstr "Jiri Baum - NICTA"
+
+#: aboutdata.h:37
+#, kde-format
+msgid "Table selection tool"
+msgstr "Jadval tanlaş vositasi"
+
+#: aboutdata.h:38
+#, kde-format
+msgid "Fabio D'Urso"
+msgstr "Fabio D'Urso"
+
+#: aboutdata.h:38
+#, kde-format
+msgid "Annotation improvements"
+msgstr "Izohlar tizimini takomillaştiriş"
+
+#: core/action.cpp:124
+#, kde-format
+msgid "Go to page %1"
+msgstr "%1-sahifaga ötiş"
+
+#: core/action.cpp:124
+#, kde-format
+msgid "Open external file"
+msgstr "Taşqi faylni oçiş"
+
+#: core/action.cpp:184
+#, kde-format
+msgid "Execute '%1'…"
+msgstr "'%1' ni işga tuşiriş…"
+
+#: core/action.cpp:281
+#, kde-format
+msgid "First Page"
+msgstr "Birinçi sahifa"
+
+#: core/action.cpp:283 part/presentationwidget.cpp:184
+#, kde-format
+msgid "Previous Page"
+msgstr "Oldingi sahifa"
+
+#: core/action.cpp:285 part/presentationwidget.cpp:201
+#, kde-format
+msgid "Next Page"
+msgstr "Keyingi sahifa"
+
+#: core/action.cpp:287
+#, kde-format
+msgid "Last Page"
+msgstr "Oxirgi sahifa"
+
+#: core/action.cpp:289
+#, kde-format
+msgid "Back"
+msgstr "Orqaga"
+
+#: core/action.cpp:291
+#, kde-format
+msgid "Forward"
+msgstr "Oldinga"
+
+#: core/action.cpp:293
+#, kde-format
+msgid "Quit"
+msgstr "Çiqiş"
+
+#: core/action.cpp:295
+#, kde-format
+msgid "Start Presentation"
+msgstr "Taqdimotni boşlaş"
+
+#: core/action.cpp:297
+#, kde-format
+msgid "End Presentation"
+msgstr "Taqdimotni yakunlaş"
+
+#: core/action.cpp:299
+#, kde-format
+msgid "Find…"
+msgstr "Qidiriş…"
+
+#: core/action.cpp:301
+#, kde-format
+msgid "Go To Page…"
+msgstr "Sahifaga ötiş…"
+
+#: core/action.cpp:352
+#, kde-format
+msgid "Play sound…"
+msgstr "Tovuşni ijro etiş…"
+
+#: core/action.cpp:420 core/action.cpp:536
+#, kde-format
+msgid "JavaScript Script"
+msgstr "JavaScript skripti"
+
+#: core/action.cpp:470
+#, kde-format
+msgid "Play movie…"
+msgstr "Videoni ijro etiş…"
+
+#: core/action.cpp:541
+#, kde-format
+msgid "Play movie"
+msgstr "Videoni ijro etiş"
+
+#: core/action.cpp:543
+#, kde-format
+msgid "Stop movie"
+msgstr "Videoni töxtatiş"
+
+#: core/action.cpp:545
+#, kde-format
+msgid "Pause movie"
+msgstr "Videoni vaqtinça töxtatiş"
+
+#: core/action.cpp:547
+#, kde-format
+msgid "Resume movie"
+msgstr "Videoni davom ettiriş"
+
+#: core/audioplayer.cpp:366
+#, kde-format
+msgid "This Okular is built without audio support"
+msgstr "Uşbu Okular audio qöllab-quvvatlovisiz yiğilgan"
+
+#: core/chooseenginedialog.cpp:22
+#, kde-format
+msgid "Backend Selection"
+msgstr "Bekendni tanlaş"
+
+#: core/chooseenginedialog.cpp:40
+#, kde-format
+msgid ""
+"<qt>More than one backend found for the MIME type:<br /><b>%1</b> (%2).<br /"
+"><br />Please select which one to use:</qt>"
+msgstr ""
+"<qt>Uşbu MIME turi uçun bittadan ortiq bekend topildi:<br /><b>%1</b> (%2)."
+"<br /><br />Iltimos, qaysi biridan foydalanişni tanlang:</qt>"
+
+#: core/document.cpp:200
+#, kde-format
+msgctxt "@info %1 is a page size"
+msgid "Most pages are %1."
+msgstr "Aksariyat sahifalar — %1."
+
+#: core/document.cpp:221
+#, kde-format
+msgctxt "paper type and orientation (eg: Portrait A4)"
+msgid "Portrait %1"
+msgstr "Kitobiy %1"
+
+#: core/document.cpp:223
+#, kde-format
+msgctxt "paper type and orientation (eg: Portrait A4)"
+msgid "Landscape %1"
+msgstr "Albomiy %1"
+
+#: core/document.cpp:246
+#, kde-format
+msgctxt "%1 is width, %2 is height, %3 is paper size name"
+msgid "%1 × %2 in (%3)"
+msgstr "%1 × %2 dyuym (%3)"
+
+#: core/document.cpp:248
+#, kde-format
+msgctxt "%1 is width, %2 is height, %3 is paper size name"
+msgid "%1 × %2 mm (%3)"
+msgstr "%1 × %2 mm (%3)"
+
+#: core/document.cpp:1702
+#, kde-format
+msgid "Continuing search from beginning"
+msgstr "Qidiriş hujjat boşidan davom ettirilmoqda"
+
+#: core/document.cpp:1705
+#, kde-format
+msgid "Continuing search from bottom"
+msgstr "Qidiriş hujjat oxiridan davom ettirilmoqda"
+
+#: core/document.cpp:2424
+#, kde-format
+msgid ""
+"Can not find a plugin which is able to handle the document being passed."
+msgstr "Uzatilgan hujjatga işlov bera oladigan plagin topilmadi."
+
+#: core/document.cpp:2845
+#, kde-format
+msgctxt "Unsupported action"
+msgid "Signing not implemented for this document type"
+msgstr "Uşbu hujjat turi uçun imzolaş amalga oşirilmagan"
+
+#: core/document.cpp:3574
+#, kde-format
+msgctxt "remove a collection of annotations from the page"
+msgid "remove annotations"
+msgstr "izohlarni olib taşlaş"
+
+#: core/document.cpp:4160 core/document.cpp:4166
+#, kde-format
+msgid ""
+"The document is trying to execute an external application and, for your "
+"safety, Okular does not allow that."
+msgstr ""
+"Hujjat taşqi ilovani işga tuşirişga urinmoqda va xavfsizligingiz uçun Okular "
+"bunga ruxsat bermaydi."
+
+#: core/document.cpp:4176
+#, kde-format
+msgid "No application found for opening file of mimetype %1."
+msgstr "%1 MIME turidagi faylni oçiş uçun heç qanday ilova topilmadi."
+
+#: core/document.cpp:4802
+#, kde-format
+msgid "Could not open a temporary file"
+msgstr "Vaqtinçalik faylni oçib bölmadi"
+
+#: core/document.cpp:4804
+#, kde-format
+msgid "Print conversion failed"
+msgstr "Çop etiş uçun ögiriş amalga oşmadi"
+
+#: core/document.cpp:4806
+#, kde-format
+msgid "Printing process crashed"
+msgstr "Çop etiş jarayoni avariyaviy töxtadi"
+
+#: core/document.cpp:4808
+#, kde-format
+msgid "Printing process could not start"
+msgstr "Çop etiş jarayonini boşlab bölmadi"
+
+#: core/document.cpp:4810
+#, kde-format
+msgid "Printing to file failed"
+msgstr "Faylga çop etiş amalga oşmadi"
+
+#: core/document.cpp:4812
+#, kde-format
+msgid "Printer was in invalid state"
+msgstr "Printer yaroqsiz holatda edi"
+
+#: core/document.cpp:4814
+#, kde-format
+msgid "Unable to find file to print"
+msgstr "Çop etiş uçun fayl topilmadi"
+
+#: core/document.cpp:4816
+#, kde-format
+msgid "There was no file to print"
+msgstr "Çop etiş uçun heç qanday fayl yöq edi"
+
+#: core/document.cpp:4818
+#, kde-format
+msgid ""
+"Could not find a suitable binary for printing. Make sure CUPS lpr binary is "
+"available"
+msgstr ""
+"Çop etiş uçun mos dastur topilmadi. CUPS lpr dasturi mavjudligiga işonç "
+"hosil qiling"
+
+#: core/document.cpp:4820
+#, kde-format
+msgid "The page print size is invalid"
+msgstr "Sahifani çop etiş ölçami yaroqsiz"
+
+#: core/document.cpp:5459 part/part.cpp:1141
+#, kde-format
+msgid "Could not open '%1'. File does not exist"
+msgstr "'%1' ni oçib bölmadi. Fayl mavjud emas"
+
+#: core/document.cpp:5968
+#, kde-format
+msgid "Title"
+msgstr "Sarlavha"
+
+#: core/document.cpp:5971
+#, kde-format
+msgid "Subject"
+msgstr "Subyekt"
+
+#: core/document.cpp:5974
+#, kde-format
+msgid "Description"
+msgstr "Tavsif"
+
+#: core/document.cpp:5977
+#, kde-format
+msgid "Author"
+msgstr "Muallif"
+
+#: core/document.cpp:5980
+#, kde-format
+msgid "Creator"
+msgstr "Yaratuvçi"
+
+#: core/document.cpp:5983
+#, kde-format
+msgid "Producer"
+msgstr "Işlab çiqaruvçi"
+
+#: core/document.cpp:5986
+#, kde-format
+msgid "Copyright"
+msgstr "Mualliflik huquqi"
+
+#: core/document.cpp:5989 part/exportimagedialog.cpp:61
+#, kde-format
+msgid "Pages"
+msgstr "Sahifalar"
+
+#: core/document.cpp:5992
+#, kde-format
+msgid "Created"
+msgstr "Yaratilgan"
+
+#: core/document.cpp:5995
+#, kde-format
+msgid "Modified"
+msgstr "Özgargan:"
+
+#: core/document.cpp:5998
+#, kde-format
+msgid "MIME Type"
+msgstr "MIME turi"
+
+#: core/document.cpp:6001
+#, kde-format
+msgid "Category"
+msgstr "Turkum"
+
+#: core/document.cpp:6004
+#, kde-format
+msgid "Keywords"
+msgstr "Kalit sözlar"
+
+#: core/document.cpp:6007
+#, kde-format
+msgid "File Path"
+msgstr "Fayl"
+
+#: core/document.cpp:6010
+#, kde-format
+msgid "File Size"
+msgstr "Fayl hajmi"
+
+#: core/document.cpp:6013
+#, kde-format
+msgid "Page Size"
+msgstr "Sahifa ölçami"
+
+#: core/documentcommands.cpp:62
+#, kde-format
+msgctxt "Add an annotation to the page"
+msgid "add annotation"
+msgstr "izoh qöşiş"
+
+#: core/documentcommands.cpp:108
+#, kde-format
+msgctxt "Remove an annotation from the page"
+msgid "remove annotation"
+msgstr "izohni olib taşlaş"
+
+#: core/documentcommands.cpp:155
+#, kde-format
+msgctxt "Modify an annotation's internal properties (Color, line-width, etc.)"
+msgid "modify annotation properties"
+msgstr "izoh xossalarini özgartiriş"
+
+#: core/documentcommands.cpp:190
+#, kde-format
+msgctxt "Translate an annotation's position on the page"
+msgid "translate annotation"
+msgstr "izohni köçiriş"
+
+#: core/documentcommands.cpp:263
+#, kde-format
+msgctxt "Change an annotation's size"
+msgid "adjust annotation"
+msgstr "izohni moslaştiriş"
+
+#: core/documentcommands.cpp:333
+#, kde-format
+msgctxt "Generic text edit command"
+msgid "edit text"
+msgstr "matnni tahrirlaş"
+
+#: core/documentcommands.cpp:398
+#, kde-format
+msgctxt "Edit an annotation's text contents"
+msgid "edit annotation contents"
+msgstr "izoh tarkibini tahrirlaş"
+
+#: core/documentcommands.cpp:447
+#, kde-format
+msgctxt "Edit an form's text contents"
+msgid "edit form contents"
+msgstr "şakl (forma) tarkibini tahrirlaş"
+
+#: core/documentcommands.cpp:494
+#, kde-format
+msgctxt "Edit a list form's choices"
+msgid "edit list form choices"
+msgstr "röyxat şakli tanlovlarini tahrirlaş"
+
+#: core/documentcommands.cpp:528
+#, kde-format
+msgctxt "Edit a combo form's selection"
+msgid "edit combo form selection"
+msgstr "aralaş röyxat (combo) tanlovini tahrirlaş"
+
+#: core/documentcommands.cpp:598
+#, kde-format
+msgctxt "Edit the state of a group of form buttons"
+msgid "edit form button states"
+msgstr "şakl tugmalari holatini tahrirlaş"
+
+#: core/generator.cpp:785
+#, kde-format
+msgid "Plain &Text…"
+msgstr "Oddiy &matn…"
+
+#: core/generator.cpp:788
+#, kde-format
+msgid "PDF"
+msgstr "PDF"
+
+#: core/generator.cpp:792
+#, kde-format
+msgctxt "This is the document format"
+msgid "OpenDocument Text"
+msgstr "OpenDocument matni"
+
+#: core/generator.cpp:795
+#, kde-format
+msgctxt "This is the document format"
+msgid "HTML"
+msgstr "HTML"
+
+#: core/generator.cpp:798
+#, kde-format
+msgid "&Image"
+msgstr "&Tasvir"
+
+#: core/printoptionswidget.cpp:19
+#, kde-format
+msgid "Print Options"
+msgstr "Çop etiş parametrlari"
+
+#: core/printoptionswidget.cpp:23
+#, kde-format
+msgid "Fit to printable area"
+msgstr "Çop etiladigan maydonga siğdiriş"
+
+#: core/printoptionswidget.cpp:24
+#, kde-format
+msgid "Fit to full page"
+msgstr "Töliq sahifaga siğdiriş"
+
+#: core/printoptionswidget.cpp:25
+#, kde-format
+msgid "Scale mode:"
+msgstr "Maştablaş rejimi:"
+
+#: core/script/js_app.cpp:203
+#, kde-format
+msgid "Do not show this message again"
+msgstr "Bu xabar boşqa körsatilmasin"
+
+#: core/signatureutils.cpp:21 part/signaturepropertiesdialog.cpp:34
+#, kde-format
+msgid "Not Available"
+msgstr "Mavjud emas"
+
+#: core/signatureutils.cpp:522
+#, kde-format
+msgctxt "signing error"
+msgid ""
+"Signing certificate not found. If you are using a smartcard, it might have "
+"been removed or the signature store changed"
+msgstr ""
+"Imzolaş sertifikati topilmadi. Agar smart-kartadan foydalanayotgan "
+"bölsangiz, u çiqarib olingan yoki imzolar ombori özgargan bölişi mumkin"
+
+#: core/signatureutils.cpp:525
+#, kde-format
+msgctxt "%1 is a error code"
+msgid ""
+"Internal signing error. Please report a bug with the steps to reproduce it. "
+"Error code %1"
+msgstr ""
+"Içki imzolaş xatoligi. Iltimos, uni takrorlaş qadamlari bilan xato haqida "
+"xabar bering. Xatolik kodi %1"
+
+#: core/signatureutils.cpp:527
+#, kde-kuit-format
+msgctxt "%1 is a filename with path"
+msgid "Could not sign the document: <filename>%1</filename>"
+msgstr "Hujjatni imzolab bölmadi: <filename>%1</filename>"
+
+#: core/signatureutils.cpp:529
+#, kde-format
+msgid "Signing cancelled by user"
+msgstr "Imzolaş foydalanuvçi tomonidan bekor qilindi"
+
+#: core/signatureutils.cpp:531
+#, kde-format
+msgid "Signing failed: Wrong passphrase"
+msgstr "Imzolaş amalga oşmadi: Notöğri parol iborasi"
+
+#: core/signatureutils.cpp:533
+#, kde-kuit-format
+msgctxt "%1 is a filename with path"
+msgid ""
+"Could not write the signed document to <filename>%1</filename>, please "
+"ensure you have selected a folder with write permission"
+msgstr ""
+"Imzolangan hujjatni <filename>%1</filename> fayliga yozib bölmadi, iltimos "
+"yoziş ruxsati bor jildni tanlaganingizga işonç hosil qiling"
+
+#: core/signatureutils.cpp:535
+#, kde-format
+msgctxt ""
+"Unlikely error; user can choose a signature/key-combo and everything "
+"possible should be valid combinations"
+msgid "Unsupported signature type for current certificate"
+msgstr "Joriy sertifikat uçun qöllab-quvvatlanmaydigan imzo turi"
+
+#: core/signatureutils.cpp:537
+#, kde-format
+msgid "Unknown signing error"
+msgstr "Nomaʼlum imzolaş xatoligi"
+
+#: core/sourcereference.cpp:103
+#, kde-format
+msgctxt "'source' is a source file"
+msgid "Source: %1"
+msgstr "Manba: %1"
+
+#: core/textdocumentsettings.cpp:34
+#, kde-format
+msgid "&Default Font:"
+msgstr "&Standart şrift:"
+
+#: gui/certificatemodel.cpp:51
+#, kde-format
+msgid "Version"
+msgstr "Versiya"
+
+#: gui/certificatemodel.cpp:53
+#, kde-format
+msgid "Serial Number"
+msgstr "Seriya raqami"
+
+#: gui/certificatemodel.cpp:55
+#, kde-format
+msgid "Issuer"
+msgstr "Emissiya qiluvçi"
+
+#: gui/certificatemodel.cpp:57 part/certificateviewer.cpp:89
+#, kde-format
+msgid "Issued On"
+msgstr "Berilgan sana"
+
+#: gui/certificatemodel.cpp:59 part/certificateviewer.cpp:90
+#, kde-format
+msgid "Expires On"
+msgstr "Amal qiliş muddati"
+
+#: gui/certificatemodel.cpp:61
+#, kde-format
+msgctxt "The person/company that made the signature"
+msgid "Subject"
+msgstr "Subyekt"
+
+#: gui/certificatemodel.cpp:61
+#, kde-format
+msgctxt "Name/email on key"
+msgid "User Id"
+msgstr "Foydalanuvçi ID"
+
+#: gui/certificatemodel.cpp:63
+#, kde-format
+msgid "Public Key"
+msgstr "Oçiq kalit"
+
+#: gui/certificatemodel.cpp:65
+#, kde-format
+msgid "Key Usage"
+msgstr "Kalitdan foydalaniş"
+
+#: gui/certificatemodel.cpp:84
+#, kde-format
+msgid "V%1"
+msgstr "V%1"
+
+#: gui/certificatemodel.cpp:96
+#, kde-format
+msgid "%1 (%2 bits)"
+msgstr "%1 (%2 bit)"
+
+#: gui/certificatemodel.cpp:158
+#, kde-format
+msgid "Property"
+msgstr "Xossa"
+
+#: gui/certificatemodel.cpp:160
+#, kde-format
+msgid "Value"
+msgstr "Qiymat"
+
+#: gui/guiutils.cpp:39 part/editannottooldialog.cpp:88
+#: part/pageviewannotator.cpp:277 part/pageviewannotator.cpp:1343
+#, kde-format
+msgid "Pop-up Note"
+msgstr "Qalqib çiquvçi eslatma"
+
+#: gui/guiutils.cpp:43 part/editannottooldialog.cpp:96
+#: part/pageviewannotator.cpp:264 part/pageviewannotator.cpp:1359
+#, kde-format
+msgid "Typewriter"
+msgstr "Yozuv maşinkasi"
+
+#: gui/guiutils.cpp:46 part/editannottooldialog.cpp:89
+#: part/pageviewannotator.cpp:259 part/pageviewannotator.cpp:1341
+#, kde-format
+msgid "Inline Note"
+msgstr "Matn içi eslatmasi"
+
+#: gui/guiutils.cpp:56
+#, kde-format
+msgid "Arrow with Comment"
+msgstr "Izohli körsatkiç"
+
+#. i18n: tag tool attribute name
+#: gui/guiutils.cpp:56 part/data/tools.xml:103
+#, kde-format
+msgid "Arrow"
+msgstr "Körsatkiç"
+
+#: gui/guiutils.cpp:59
+#, kde-format
+msgid "Straight Line with Comment"
+msgstr "Izohli töğri çiziq"
+
+#: gui/guiutils.cpp:59 part/editannottooldialog.cpp:91
+#: part/pageviewannotator.cpp:1353
+#, kde-format
+msgid "Straight Line"
+msgstr "Töğri çiziq"
+
+#: gui/guiutils.cpp:63
+#, kde-format
+msgid "Polygon with Comment"
+msgstr "Izohli köpburçak"
+
+#: gui/guiutils.cpp:63 part/editannottooldialog.cpp:92
+#: part/pageviewannotator.cpp:1345
+#, kde-format
+msgid "Polygon"
+msgstr "Köpburçak"
+
+#: gui/guiutils.cpp:71
+#, kde-format
+msgid "Rectangle with Comment"
+msgstr "Izohli töğri törtburçak"
+
+#: gui/guiutils.cpp:71 part/annotationwidgets.cpp:700
+#: part/pageviewannotator.cpp:1347
+#, kde-format
+msgid "Rectangle"
+msgstr "Töğri törtburçak"
+
+#: gui/guiutils.cpp:74
+#, kde-format
+msgid "Ellipse with Comment"
+msgstr "Izohli ellips"
+
+#: gui/guiutils.cpp:74 part/annotationwidgets.cpp:701
+#: part/pageviewannotator.cpp:1335
+#, kde-format
+msgid "Ellipse"
+msgstr "Ellips"
+
+#: gui/guiutils.cpp:83
+#, kde-format
+msgid "Highlight with Comment"
+msgstr "Izohli ajratib körsatiş"
+
+#: gui/guiutils.cpp:83 part/annotationwidgets.cpp:653
+#, kde-format
+msgid "Highlight"
+msgstr "Ajratib körsatiş"
+
+#: gui/guiutils.cpp:87
+#, kde-format
+msgid "Squiggle with Comment"
+msgstr "Izohli tölqinli çiziq"
+
+#: gui/guiutils.cpp:87 part/annotationwidgets.cpp:654
+#: part/pageviewannotator.cpp:1349
+#, kde-format
+msgid "Squiggle"
+msgstr "Tölqinli çiziq"
+
+#: gui/guiutils.cpp:91
+#, kde-format
+msgid "Underline with Comment"
+msgstr "Izohli tagiga çiziş"
+
+#: gui/guiutils.cpp:91 part/annotationwidgets.cpp:655
+#: part/pageviewannotator.cpp:1357
+#, kde-format
+msgid "Underline"
+msgstr "Tagini çiziş"
+
+#: gui/guiutils.cpp:95
+#, kde-format
+msgid "Strike Out with Comment"
+msgstr "Izohli ustidan çiziş"
+
+#: gui/guiutils.cpp:95
+#, kde-format
+msgid "Strike Out"
+msgstr "Ustidan çiziş"
+
+#: gui/guiutils.cpp:102
+#, kde-format
+msgid "Stamp with Comment"
+msgstr "Izohli muhr"
+
+#: gui/guiutils.cpp:102 part/editannottooldialog.cpp:95
+#: part/pageviewannotator.cpp:1351
+#, kde-format
+msgid "Stamp"
+msgstr "Muhr"
+
+#: gui/guiutils.cpp:106
+#, kde-format
+msgid "Freehand Line with Comment"
+msgstr "Izohli erkin çiziq"
+
+#: gui/guiutils.cpp:106 part/editannottooldialog.cpp:90
+#: part/pageviewannotator.cpp:1339
+#, kde-format
+msgid "Freehand Line"
+msgstr "Erkin çiziq"
+
+#: gui/guiutils.cpp:110
+#, kde-format
+msgid "Caret"
+msgstr "Karetka belgisi"
+
+#: gui/guiutils.cpp:114
+#, kde-format
+msgid "File Attachment"
+msgstr "Biriktirilgan fayl"
+
+#: gui/guiutils.cpp:118
+#, kde-format
+msgid "Sound"
+msgstr "Tovuş"
+
+#: gui/guiutils.cpp:122
+#, kde-format
+msgid "Movie"
+msgstr "Video"
+
+#: gui/guiutils.cpp:126
+#, kde-format
+msgctxt "Caption for a screen annotation"
+msgid "Screen"
+msgstr "Ekran"
+
+#: gui/guiutils.cpp:130
+#, kde-format
+msgctxt "Caption for a widget annotation"
+msgid "Widget"
+msgstr "Vidjet"
+
+#: gui/guiutils.cpp:134
+#, kde-format
+msgctxt "Caption for a rich media annotation"
+msgid "Rich Media"
+msgstr "Multimedia"
+
+#: gui/guiutils.cpp:144
+#, kde-format
+msgid "Annotation"
+msgstr "Izoh"
+
+#: gui/guiutils.cpp:172
+#, kde-format
+msgctxt "Unknown author"
+msgid "Unknown"
+msgstr "Nomalum"
+
+#: gui/guiutils.cpp:189 part/presentationwidget.cpp:410
+#, kde-format
+msgid "Author: %1"
+msgstr "Muallif: %1"
+
+#: gui/guiutils.cpp:201 part/propertiesdialog.cpp:229
+#, kde-format
+msgid "Where do you want to save %1?"
+msgstr "%1 faylini qayerga saqlamoqçisiz?"
+
+#: gui/guiutils.cpp:213 part/propertiesdialog.cpp:240
+#, kde-format
+msgid "Could not open \"%1\" for writing. File was not saved."
+msgstr "Yoziş uçun \"%1\" faylini oçib bölmadi. Fayl saqlanmadi."
+
+#: gui/signatureguiutils.cpp:42
+#, kde-format
+msgid "The signature is cryptographically valid."
+msgstr "Imzo kriptografik jihatdan haqiqiy."
+
+#: gui/signatureguiutils.cpp:44
+#, kde-format
+msgid "The signature is cryptographically invalid."
+msgstr "Imzo kriptografik jihatdan yaroqsiz."
+
+#: gui/signatureguiutils.cpp:46
+#, kde-format
+msgid "Digest Mismatch occurred."
+msgstr "Xeş-qiymat (dayjest) mos kelmadi."
+
+#: gui/signatureguiutils.cpp:48
+#, kde-format
+msgid "The signature CMS/PKCS7 structure is malformed."
+msgstr "Imzoning CMS/PKCS7 tuzilmasi buzilgan."
+
+#: gui/signatureguiutils.cpp:50
+#, kde-format
+msgid "The requested signature is not present in the document."
+msgstr "Söralgan imzo hujjatda mavjud emas."
+
+#: gui/signatureguiutils.cpp:52
+#, kde-format
+msgid "The signature could not be verified."
+msgstr "Imzoni tekşirib bölmadi."
+
+#: gui/signatureguiutils.cpp:60
+#, kde-format
+msgid "Certificate is Trusted."
+msgstr "Sertifikat işonçli."
+
+#: gui/signatureguiutils.cpp:62
+#, kde-format
+msgid "Certificate issuer isn't Trusted."
+msgstr "Sertifikat beruvçisi işonçli emas."
+
+#: gui/signatureguiutils.cpp:64
+#, kde-format
+msgid "Certificate issuer is unknown."
+msgstr "Sertifikat beruvçisi nomaʼlum."
+
+#: gui/signatureguiutils.cpp:66
+#, kde-format
+msgid "Certificate has been Revoked."
+msgstr "Sertifikat bekor qilingan."
+
+#: gui/signatureguiutils.cpp:68
+#, kde-format
+msgid "Certificate has Expired."
+msgstr "Sertifikat muddati tugagan."
+
+#: gui/signatureguiutils.cpp:70
+#, kde-format
+msgid "Certificate has not yet been verified."
+msgstr "Sertifikat hali tekşirilmagan."
+
+#: gui/signatureguiutils.cpp:72
+#, kde-format
+msgid "Certificate validation in progress"
+msgstr "Sertifikatni tekşiriş davom etmoqda"
+
+#: gui/signatureguiutils.cpp:74
+#, kde-format
+msgid "Unknown issue with Certificate or corrupted data."
+msgstr "Sertifikat bilan boğliq nomaʼlum muammo yoki buzilgan maʼlumotlar."
+
+#: gui/signatureguiutils.cpp:82
+#, kde-format
+msgid "MD2"
+msgstr "MD2"
+
+#: gui/signatureguiutils.cpp:84
+#, kde-format
+msgid "MD5"
+msgstr "MD5"
+
+#: gui/signatureguiutils.cpp:86
+#, kde-format
+msgid "SHA1"
+msgstr "SHA1"
+
+#: gui/signatureguiutils.cpp:88
+#, kde-format
+msgid "SHA256"
+msgstr "SHA256"
+
+#: gui/signatureguiutils.cpp:90
+#, kde-format
+msgid "SHA384"
+msgstr "SHA384"
+
+#: gui/signatureguiutils.cpp:92
+#, kde-format
+msgid "SHA512"
+msgstr "SHA512"
+
+#: gui/signatureguiutils.cpp:94
+#, kde-format
+msgid "SHA224"
+msgstr "SHA224"
+
+#: gui/signatureguiutils.cpp:96
+#, kde-format
+msgid "Unknown Algorithm"
+msgstr "Nomaʼlum algoritm"
+
+#: gui/signatureguiutils.cpp:104
+#, kde-format
+msgid "RSA"
+msgstr "RSA"
+
+#: gui/signatureguiutils.cpp:106
+#, kde-format
+msgid "DSA"
+msgstr "DSA"
+
+#: gui/signatureguiutils.cpp:108
+#, kde-format
+msgid "EC"
+msgstr "EC"
+
+#: gui/signatureguiutils.cpp:110 gui/signatureguiutils.cpp:113
+#, kde-format
+msgid "Unknown Type"
+msgstr "Nomaʼlum tur"
+
+#: gui/signatureguiutils.cpp:120
+#, kde-format
+msgid "Digital Signature"
+msgstr "Raqamli imzo"
+
+#: gui/signatureguiutils.cpp:123
+#, kde-format
+msgid "Non-Repudiation"
+msgstr "Inkor etmaslik (Non-Repudiation)"
+
+#: gui/signatureguiutils.cpp:126
+#, kde-format
+msgid "Encrypt Keys"
+msgstr "Kalitlarni şifrlaş"
+
+#: gui/signatureguiutils.cpp:129
+#, kde-format
+msgid "Decrypt Keys"
+msgstr "Kalitlarni şifrdan oçiş"
+
+#: gui/signatureguiutils.cpp:132
+#, kde-format
+msgid "Key Agreement"
+msgstr "Kalit kelişuvi"
+
+#: gui/signatureguiutils.cpp:135
+#, kde-format
+msgid "Sign Certificate"
+msgstr "Sertifikatni imzolaş"
+
+#: gui/signatureguiutils.cpp:138
+#, kde-format
+msgid "Sign CRL"
+msgstr "CRL röyxatini imzolaş"
+
+#: gui/signatureguiutils.cpp:141
+#, kde-format
+msgid "Encrypt Only"
+msgstr "Faqat şifrlaş"
+
+#: gui/signatureguiutils.cpp:144
+#, kde-format
+msgid "No Usage Specified"
+msgstr "Foydalaniş maqsadi körsatilmagan"
+
+#: gui/signatureguiutils.cpp:151
+#, kde-format
+msgctxt "Joins the various ways a signature key can be used in a longer string"
+msgid ", "
+msgstr ", "
+
+#: gui/signatureguiutils.cpp:165
+#, kde-format
+msgid "The document has not been modified since it was signed."
+msgstr "Hujjat imzolanganidan beri özgartirilmagan."
+
+#: gui/signatureguiutils.cpp:168
+#, kde-format
+msgid ""
+"The revision of the document that was covered by this signature has not been "
+"modified;\n"
+"however there have been subsequent changes to the document."
+msgstr ""
+"Uşbu imzo bilan qamrab olingan hujjatning tahriri özgartirilmagan;\n"
+"biroq keyinçalik hujjatga özgartirişlar kiritilgan."
+
+#: gui/signatureguiutils.cpp:172
+#, kde-format
+msgid ""
+"The document has been modified in a way not permitted by a previous signer."
+msgstr ""
+"Hujjat avvalgi imzolovçi tomonidan ruxsat etilmagan tarzda özgartirilgan."
+
+#: gui/signatureguiutils.cpp:174
+#, kde-format
+msgid "The document integrity verification could not be completed."
+msgstr "Hujjat butunligini tekşirişni yakunlab bölmadi."
+
+#: gui/signatureguiutils.cpp:212
+#, kde-format
+msgctxt "Digital signature"
+msgid "This document has signature placeholder fields."
+msgstr "Uşbu hujjatda imzo qöyiş maydonlari mavjud."
+
+#: gui/signatureguiutils.cpp:215
+#, kde-format
+msgid "This document is digitally signed."
+msgstr "Uşbu hujjat raqamli imzolangan."
+
+#: gui/signatureguiutils.cpp:217
+#, kde-format
+msgid ""
+"This document is digitally signed. There have been changes since last signed."
+msgstr ""
+"Uşbu hujjat raqamli imzolangan. Oxirgi imzolaşdan beri özgarişlar kiritilgan."
+
+#: gui/signatureguiutils.cpp:220
+#, kde-format
+msgid ""
+"This document is digitally signed. Some of the signatures could not be "
+"validated properly."
+msgstr ""
+"Uşbu hujjat raqamli imzolangan. Baʼzi imzolarni töğri tekşirib bölmadi."
+
+#: gui/signaturemodel.cpp:141
+#, kde-format
+msgctxt "Digital signature"
+msgid "Signature placeholder %1"
+msgstr "Imzo joyi %1"
+
+#: gui/signaturemodel.cpp:144 gui/signaturemodel.cpp:181
+#, kde-format
+msgid "Field: %1 on page %2"
+msgstr "Maydon: %1, %2-sahifada"
+
+#: gui/signaturemodel.cpp:152
+#, kde-format
+msgid "Rev. %1: Signed By %2"
+msgstr "Tahrir %1: %2 tomonidan imzolangan"
+
+#: gui/signaturemodel.cpp:167
+#, kde-format
+msgid "Signing Time: %1"
+msgstr "Imzolangan vaqt: %1"
+
+#: gui/signaturemodel.cpp:172
+#, kde-format
+msgid "Reason: %1"
+msgstr "Sabab: %1"
+
+#: gui/signaturemodel.cpp:177
+#, kde-format
+msgid "Location: %1"
+msgstr "Joylaşuv: %1"
+
+#: gui/signaturemodel.cpp:185
+#, kde-format
+msgctxt "Digital signature type"
+msgid "PGP Signature"
+msgstr "PGP imzosi"
+
+#: gui/signaturemodel.cpp:187
+#, kde-format
+msgctxt "Digital signature type"
+msgid "Adobe PKCS7"
+msgstr "Adobe PKCS7"
+
+#: gui/signaturemodel.cpp:189
+#, kde-format
+msgctxt "Digital signature type"
+msgid "Adobe PKCS7 Sha1"
+msgstr "Adobe PKCS7 Sha1"
+
+#: gui/signaturemodel.cpp:191
+#, kde-format
+msgctxt "Digital signature type"
+msgid "ETSI CAdES"
+msgstr "ETSI CAdES"
+
+#: gui/signaturemodel.cpp:193
+#, kde-format
+msgctxt "Digital signature type"
+msgid "Unknown"
+msgstr "Nomalum"
+
+#: gui/signaturemodel.cpp:195
+#, kde-format
+msgctxt "Digital signature type"
+msgid "Signature placeholder"
+msgstr "Imzo joyi"
+
+#: gui/signaturemodel.cpp:201
+#, kde-format
+msgid "Signature Type: %1"
+msgstr "Imzo turi: %1"
+
+#: part/annotationactionhandler.cpp:147
+#, kde-format
+msgctxt "@item:inlistbox Color name"
+msgid "Red"
+msgstr "Qizil"
+
+#: part/annotationactionhandler.cpp:148
+#, kde-format
+msgctxt "@item:inlistbox Color name"
+msgid "Orange"
+msgstr "Zarğaldoq"
+
+#: part/annotationactionhandler.cpp:149
+#, kde-format
+msgctxt "@item:inlistbox Color name"
+msgid "Yellow"
+msgstr "Sariq"
+
+#: part/annotationactionhandler.cpp:150
+#, kde-format
+msgctxt "@item:inlistbox Color name"
+msgid "Green"
+msgstr "Yaşil"
+
+#: part/annotationactionhandler.cpp:151
+#, kde-format
+msgctxt "@item:inlistbox Color name"
+msgid "Cyan"
+msgstr "Moviy (Cyan)"
+
+#: part/annotationactionhandler.cpp:152
+#, kde-format
+msgctxt "@item:inlistbox Color name"
+msgid "Blue"
+msgstr "Kök"
+
+#: part/annotationactionhandler.cpp:153
+#, kde-format
+msgctxt "@item:inlistbox Color name"
+msgid "Magenta"
+msgstr "Qirmizi (Magenta)"
+
+#: part/annotationactionhandler.cpp:154
+#, kde-format
+msgctxt "@item:inlistbox Color name"
+msgid "White"
+msgstr "Oq"
+
+#: part/annotationactionhandler.cpp:155
+#, kde-format
+msgctxt "@item:inlistbox Color name"
+msgid "Gray"
+msgstr "Kulrang"
+
+#: part/annotationactionhandler.cpp:156
+#, kde-format
+msgctxt "@item:inlistbox Color name"
+msgid "Black"
+msgstr "Qora (Black)"
+
+#: part/annotationactionhandler.cpp:245 part/annotationactionhandler.cpp:686
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Width %1"
+msgstr "Kenglik %1"
+
+#: part/annotationactionhandler.cpp:251
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "%1%"
+msgstr "%1%"
+
+#: part/annotationactionhandler.cpp:295
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Annotation line width (No annotation selected)"
+msgstr "Izoh çiziği qalinligi (Izoh tanlanmagan)"
+
+#: part/annotationactionhandler.cpp:296
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Annotation color (No annotation selected)"
+msgstr "Izoh rangi (Izoh tanlanmagan)"
+
+#: part/annotationactionhandler.cpp:297
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Annotation fill color (No annotation selected)"
+msgstr "Izohni töldiriş rangi (Izoh tanlanmagan)"
+
+#: part/annotationactionhandler.cpp:298
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Annotation opacity (No annotation selected)"
+msgstr "Izoh şaffofligi (Izoh tanlanmagan)"
+
+#: part/annotationactionhandler.cpp:299
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Annotation font (No annotation selected)"
+msgstr "Izoh şrifti (Izoh tanlanmagan)"
+
+#: part/annotationactionhandler.cpp:300
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Add the current annotation to the quick annotations menu (No annotation "
+"selected)"
+msgstr "Joriy izohni tezkor izohlar menyusiga qöşiş (Izoh tanlanmagan)"
+
+#: part/annotationactionhandler.cpp:301
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Constrain shape ratio to 1:1 or line angle to 15° steps (No annotation "
+"selected)"
+msgstr ""
+"Şakl nisbatini 1:1 ga yoki çiziq burçagini 15° qadamlarga çeklaş (Izoh "
+"tanlanmagan)"
+
+#: part/annotationactionhandler.cpp:302
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Advanced settings for the current annotation tool (No annotation selected)"
+msgstr "Joriy izoh vositasi uçun qöşimça sozlamalar (Izoh tanlanmagan)"
+
+#: part/annotationactionhandler.cpp:307
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Annotation line width"
+msgstr "Izoh çiziği qalinligi"
+
+#: part/annotationactionhandler.cpp:309
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Annotation line width (Current annotation has no line width)"
+msgstr "Izoh çiziği qalinligi (Joriy izohda çiziq qalinligi yöq)"
+
+#: part/annotationactionhandler.cpp:313
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Annotation text color"
+msgstr "Izoh matni rangi"
+
+#: part/annotationactionhandler.cpp:315
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Annotation border color"
+msgstr "Izoh çegarasi rangi"
+
+#: part/annotationactionhandler.cpp:317
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Annotation color"
+msgstr "Izoh rangi"
+
+#: part/annotationactionhandler.cpp:321
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Annotation fill color"
+msgstr "Izohni töldiriş rangi"
+
+#: part/annotationactionhandler.cpp:323
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Annotation fill color (Current annotation has no fill color)"
+msgstr "Izohni töldiriş rangi (Joriy izohda töldiriş rangi yöq)"
+
+#: part/annotationactionhandler.cpp:327
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Annotation font"
+msgstr "Izoh şrifti"
+
+#: part/annotationactionhandler.cpp:329
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Annotation font (Current annotation has no font)"
+msgstr "Izoh şrifti (Joriy izohda şrift yöq)"
+
+#: part/annotationactionhandler.cpp:333
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Constrain line angle to 15° steps"
+msgstr "Çiziq burçagini 15° qadamlarga çeklaş"
+
+#: part/annotationactionhandler.cpp:335
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Constrain shape ratio to 1:1"
+msgstr "Şakl nisbatini 1:1 ga çeklaş"
+
+#: part/annotationactionhandler.cpp:337
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Constrain shape ratio to 1:1 or line angle to 15° steps (Not supported by "
+"current annotation)"
+msgstr ""
+"Şakl nisbatini 1:1 ga yoki çiziq burçagini 15° qadamlarga çeklaş (Joriy izoh "
+"tomonidan qöllab-quvvatlanmaydi)"
+
+#: part/annotationactionhandler.cpp:340
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Annotation opacity"
+msgstr "Izoh şaffofligi"
+
+#: part/annotationactionhandler.cpp:341
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Add the current annotation to the quick annotations menu"
+msgstr "Joriy izohni tezkor izohlar menyusiga qöşiş"
+
+#: part/annotationactionhandler.cpp:342
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Advanced settings for the current annotation tool"
+msgstr "Joriy izoh vositasi uçun qöşimça sozlamalar"
+
+#: part/annotationactionhandler.cpp:431
+#, kde-format
+msgctxt "@action:intoolbar Current annotation config option"
+msgid "Color"
+msgstr "Rang"
+
+#: part/annotationactionhandler.cpp:433
+#, kde-format
+msgctxt "@action:intoolbar Current annotation config option"
+msgid "Fill Color"
+msgstr "Töldiriş rangi"
+
+#: part/annotationactionhandler.cpp:434
+#, kde-format
+msgctxt "@item:inlistbox Color name"
+msgid "Transparent"
+msgstr "Şaffof"
+
+#: part/annotationactionhandler.cpp:444
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Custom Color…"
+msgstr "Maxsus rang…"
+
+#: part/annotationactionhandler.cpp:498
+#, kde-format
+msgctxt "@title:window"
+msgid "Select color"
+msgstr "Rangni tanlang"
+
+#: part/annotationactionhandler.cpp:551
+#, kde-format
+msgid "&Annotations"
+msgstr "&Izohlar"
+
+#: part/annotationactionhandler.cpp:552
+#, kde-format
+msgctxt "@action:intoolbar Hide the toolbar"
+msgid "Hide"
+msgstr "Yarişiriş"
+
+#: part/annotationactionhandler.cpp:553
+#, kde-format
+msgctxt "@action:intoolbar Show the builtin annotation toolbar"
+msgid "Show more annotation tools"
+msgstr "Köproq izoh vositalarini körsatiş"
+
+#: part/annotationactionhandler.cpp:556
+#, kde-format
+msgctxt "@action:intoolbar Annotation tool"
+msgid "Highlighter"
+msgstr "Marker (Ajratib körsatuvçi)"
+
+#: part/annotationactionhandler.cpp:557
+#, kde-format
+msgctxt "@action:intoolbar Annotation tool"
+msgid "Underline"
+msgstr "Tagini çiziş"
+
+#: part/annotationactionhandler.cpp:558
+#, kde-format
+msgctxt "@action:intoolbar Annotation tool"
+msgid "Squiggle"
+msgstr "Tölqinli çiziq"
+
+#: part/annotationactionhandler.cpp:559
+#, kde-format
+msgctxt "@action:intoolbar Annotation tool"
+msgid "Strike Out"
+msgstr "Ustidan çiziş"
+
+#: part/annotationactionhandler.cpp:561
+#, kde-format
+msgctxt "@action:intoolbar Annotation tool"
+msgid "Typewriter"
+msgstr "Yozuv maşinkasi"
+
+#: part/annotationactionhandler.cpp:562
+#, kde-format
+msgctxt "@action:intoolbar Annotation tool"
+msgid "Inline Note"
+msgstr "Matn içi eslatmasi"
+
+#: part/annotationactionhandler.cpp:563
+#, kde-format
+msgctxt "@action:intoolbar Annotation tool"
+msgid "Popup Note"
+msgstr "Qalqib çiquvçi eslatma"
+
+#: part/annotationactionhandler.cpp:564
+#, kde-format
+msgctxt "@action:intoolbar Annotation tool"
+msgid "Freehand Line"
+msgstr "Erkin çiziq"
+
+#: part/annotationactionhandler.cpp:566
+#, kde-format
+msgctxt "@action:intoolbar Annotation tool"
+msgid "Straight line"
+msgstr "Töğri çiziq"
+
+#: part/annotationactionhandler.cpp:567
+#, kde-format
+msgctxt "@action:intoolbar Annotation tool"
+msgid "Arrow"
+msgstr "Körsatkiç"
+
+#: part/annotationactionhandler.cpp:568
+#, kde-format
+msgctxt "@action:intoolbar Annotation tool"
+msgid "Rectangle"
+msgstr "Töğri törtburçak"
+
+#: part/annotationactionhandler.cpp:569
+#, kde-format
+msgctxt "@action:intoolbar Annotation tool"
+msgid "Ellipse"
+msgstr "Ellips"
+
+#: part/annotationactionhandler.cpp:570
+#, kde-format
+msgctxt "@action:intoolbar Annotation tool"
+msgid "Polygon"
+msgstr "Köpburçak"
+
+#: part/annotationactionhandler.cpp:571
+#, kde-format
+msgctxt "@action"
+msgid "Geometrical shapes"
+msgstr "Geometrik şakllar"
+
+#: part/annotationactionhandler.cpp:617
+#, kde-format
+msgctxt "@action"
+msgid "Stamp"
+msgstr "Muhr"
+
+#: part/annotationactionhandler.cpp:637
+#, kde-format
+msgctxt "@action:intoolbar Show list of quick annotation tools"
+msgid "Quick Annotations"
+msgstr "Tezkor izohlar"
+
+#: part/annotationactionhandler.cpp:640
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Choose an annotation tool from the quick annotations"
+msgstr "Tezkor izohlardan izoh vositasini tanlang"
+
+#: part/annotationactionhandler.cpp:650
+#, kde-format
+msgid "Quick Annotation Bar"
+msgstr "Tezkor izohlar paneli"
+
+#: part/annotationactionhandler.cpp:664
+#, kde-format
+msgctxt ""
+"@action:intoolbar Add current annotation tool to the quick annotations list"
+msgid "Add to Quick Annotations"
+msgstr "Tezkor izohlarga qöşiş"
+
+#: part/annotationactionhandler.cpp:667
+#, kde-format
+msgctxt ""
+"@action:intoolbar When checked keep the current annotation tool active after "
+"use"
+msgid "Keep Active"
+msgstr "Faol qoldiriş"
+
+#: part/annotationactionhandler.cpp:668
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Keep the annotation tool active after use"
+msgstr "Foydalanilgandan söng izoh vositasini faol qoldiriş"
+
+#: part/annotationactionhandler.cpp:673
+#, kde-format
+msgctxt ""
+"@action When checked, line annotations are constrained to 15° steps, shape "
+"annotations to 1:1 ratio"
+msgid "Constrain Ratio and Angle of Annotation Tools"
+msgstr "Izoh vositalarining nisbati va burçagini çeklaş"
+
+#: part/annotationactionhandler.cpp:679
+#, kde-format
+msgctxt "@action:intoolbar Current annotation config option"
+msgid "Font"
+msgstr "Şrift"
+
+#: part/annotationactionhandler.cpp:680
+#, kde-format
+msgctxt "@action:intoolbar Current annotation advanced settings"
+msgid "Annotation Settings"
+msgstr "Izoh sozlamalari"
+
+#: part/annotationactionhandler.cpp:683
+#, kde-format
+msgctxt "@action:intoolbar Current annotation config option"
+msgid "Line width"
+msgstr "Çiziq qalinligi"
+
+#: part/annotationactionhandler.cpp:692
+#, kde-format
+msgctxt "@action:intoolbar Current annotation config option"
+msgid "Opacity"
+msgstr "Şaffoflik"
+
+#: part/annotationactionhandler.cpp:695
+#, kde-format
+msgctxt ""
+"@item:inlistbox Annotation opacity percentage level, make sure to include %1 "
+"in your translation"
+msgid "%1%"
+msgstr "%1%"
+
+#: part/annotationmodel.cpp:322
+#, kde-format
+msgctxt "Page label (number)"
+msgid "Page %1 (%2)"
+msgstr "Sahifa %1 (%2)"
+
+#: part/annotationmodel.cpp:324 part/part.cpp:3220
+#, kde-format
+msgid "Page %1"
+msgstr "Sahifa %1"
+
+#: part/annotationpopup.cpp:128
+#, kde-format
+msgctxt "Menu title"
+msgid "Annotation"
+msgid_plural "%1 Annotations"
+msgstr[0] "Izoh"
+msgstr[1] "%1 ta izoh"
+
+#: part/annotationpopup.cpp:130 part/annotationpopup.cpp:200
+#, kde-format
+msgid "&Open Pop-up Note"
+msgstr "Qalqib çiquvçi eslatmani &oçiş"
+
+#: part/annotationpopup.cpp:138 part/annotationpopup.cpp:207
+#: part/bookmarklist.cpp:263 part/part.cpp:2301 part/part.cpp:3226
+#, kde-format
+msgid "Remove Bookmark"
+msgstr "Xatçöpni olib taşlaş"
+
+#: part/annotationpopup.cpp:142 part/annotationpopup.cpp:210 part/part.cpp:3228
+#, kde-format
+msgid "Add Bookmark"
+msgstr "Xatçöp qöşiş"
+
+#: part/annotationpopup.cpp:147 part/annotationpopup.cpp:214
+#, kde-format
+msgctxt "@action"
+msgid "Copy"
+msgstr "Nusxalaş"
+
+#: part/annotationpopup.cpp:151 part/annotationpopup.cpp:218
+#, kde-format
+msgid "Paste"
+msgstr "Qöyiş"
+
+#: part/annotationpopup.cpp:156 part/annotationpopup.cpp:223
+#, kde-format
+msgid "Copy Text to Clipboard"
+msgstr "Matndan vaqtinçalik xotiraga nusxa oliş"
+
+#: part/annotationpopup.cpp:160 part/annotationpopup.cpp:227
+#: part/pageview.cpp:2798 part/pageview.cpp:3150 part/pageview.cpp:3152
+#: part/pageview.cpp:3312 part/pageview.cpp:3373 part/pageview.cpp:3375
+#, kde-format
+msgid "Copy forbidden by DRM"
+msgstr "DRM tomonidan nusxa oliş taqiqlangan"
+
+#: part/annotationpopup.cpp:165 part/annotationpopup.cpp:232
+#, kde-format
+msgid "&Delete"
+msgstr "&Öçiriş"
+
+#: part/annotationpopup.cpp:179 part/annotationpopup.cpp:236 part/part.cpp:747
+#: part/propertiesdialog.cpp:54
+#, kde-format
+msgid "&Properties"
+msgstr "&Xossalari"
+
+#: part/annotationpopup.cpp:186 part/annotationpopup.cpp:242
+#, kde-format
+msgctxt "%1 is the name of the file to open"
+msgid "&Open '%1'…"
+msgstr "'%1' ni &oçiş…"
+
+#: part/annotationpopup.cpp:190 part/annotationpopup.cpp:246
+#, kde-format
+msgctxt "%1 is the name of the file to save"
+msgid "&Save '%1'…"
+msgstr "'%1' ni &saqlaş…"
+
+#: part/annotationpopup.cpp:256 part/pageview.cpp:4852
+#, kde-format
+msgid "Play this Sound"
+msgstr "Uşbu tovuşni ijro etiş"
+
+#: part/annotationpopup.cpp:259 part/pageview.cpp:4854
+#, kde-format
+msgid "Stop Sound"
+msgstr "Tovuşni töxtatiş"
+
+#: part/annotationpropertiesdialog.cpp:54
+#, kde-format
+msgid "&Appearance"
+msgstr "&Taşqi köriniş"
+
+#: part/annotationpropertiesdialog.cpp:59
+#, kde-format
+msgid "&General"
+msgstr "&Umumiy"
+
+#: part/annotationpropertiesdialog.cpp:64
+#, kde-format
+msgid "&Author:"
+msgstr "&Muallif:"
+
+#: part/annotationpropertiesdialog.cpp:69
+#, kde-format
+msgid "Created:"
+msgstr "Yaratilgan:"
+
+#: part/annotationpropertiesdialog.cpp:74
+#, kde-format
+msgid "Modified:"
+msgstr "Özgartirilgan:"
+
+#: part/annotationpropertiesdialog.cpp:108
+#, kde-format
+msgid "Pop-up Note Properties"
+msgstr "Qalqib çiquvçi eslatma xossalari"
+
+#: part/annotationpropertiesdialog.cpp:111
+#, kde-format
+msgid "Typewriter Properties"
+msgstr "Yozuv maşinkasi xossalari"
+
+#: part/annotationpropertiesdialog.cpp:113
+#, kde-format
+msgid "Inline Note Properties"
+msgstr "Matn içi eslatmasi xossalari"
+
+#: part/annotationpropertiesdialog.cpp:119
+#, kde-format
+msgid "Straight Line Properties"
+msgstr "Töğri çiziq xossalari"
+
+#: part/annotationpropertiesdialog.cpp:121
+#, kde-format
+msgid "Polygon Properties"
+msgstr "Köpburçak xossalari"
+
+#: part/annotationpropertiesdialog.cpp:125
+#, kde-format
+msgid "Geometry Properties"
+msgstr "Geometriya xossalari"
+
+#: part/annotationpropertiesdialog.cpp:128
+#, kde-format
+msgid "Text Markup Properties"
+msgstr "Matn belgilaş xossalari"
+
+#: part/annotationpropertiesdialog.cpp:131
+#, kde-format
+msgid "Stamp Properties"
+msgstr "Muhr xossalari"
+
+#: part/annotationpropertiesdialog.cpp:134
+#, kde-format
+msgid "Freehand Line Properties"
+msgstr "Erkin çiziq xossalari"
+
+#: part/annotationpropertiesdialog.cpp:137
+#, kde-format
+msgid "Caret Properties"
+msgstr "Karetka xossalari"
+
+#: part/annotationpropertiesdialog.cpp:140
+#, kde-format
+msgid "File Attachment Properties"
+msgstr "Biriktirilgan fayl xossalari"
+
+#: part/annotationpropertiesdialog.cpp:143
+#, kde-format
+msgid "Sound Properties"
+msgstr "Tovuş xossalari"
+
+#: part/annotationpropertiesdialog.cpp:146
+#, kde-format
+msgid "Movie Properties"
+msgstr "Video xossalari"
+
+#: part/annotationpropertiesdialog.cpp:149
+#, kde-format
+msgid "Annotation Properties"
+msgstr "Izoh xossalari"
+
+#: part/annotationwidgets.cpp:57
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select a custom stamp symbol from file"
+msgstr "Fayldan maxsus muhr belgisini tanlang"
+
+#: part/annotationwidgets.cpp:154
+#, kde-format
+msgctxt "@title:window file chooser"
+msgid "Select custom stamp symbol"
+msgstr "Maxsus muhr belgisini tanlang"
+
+#: part/annotationwidgets.cpp:154
+#, kde-format
+msgid ""
+"*.ico *.png *.xpm *.svg *.svgz | Icon Files (*.ico *.png *.xpm *.svg *.svgz)"
+msgstr ""
+"*.ico *.png *.xpm *.svg *.svgz | Belgi fayllari (*.ico *.png *.xpm *.svg *."
+"svgz)"
+
+#: part/annotationwidgets.cpp:158
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Could not load the file <filename>%1</filename>"
+msgstr "<filename>%1</filename> faylini yuklab bölmadi"
+
+#: part/annotationwidgets.cpp:158
+#, kde-format
+msgctxt "@title:window"
+msgid "Invalid file"
+msgstr "Yaroqsiz fayl"
+
+#: part/annotationwidgets.cpp:265
+#, kde-format
+msgid "&Color:"
+msgstr "&Rangi:"
+
+#: part/annotationwidgets.cpp:274 part/editdrawingtooldialog.cpp:74
+#, kde-format
+msgctxt "@label:spinbox Suffix for the opacity level, e.g. '80%'"
+msgid "%v%"
+msgstr "%v%"
+
+#: part/annotationwidgets.cpp:275 part/editdrawingtooldialog.cpp:68
+#, kde-format
+msgid "&Opacity:"
+msgstr "&Xiralik (noşaffoflik):"
+
+#: part/annotationwidgets.cpp:363
+#, kde-format
+msgid "Icon:"
+msgstr "Belgi:"
+
+#: part/annotationwidgets.cpp:364
+#, kde-format
+msgid "Comment"
+msgstr "Izoh"
+
+#: part/annotationwidgets.cpp:365
+#, kde-format
+msgid "Help"
+msgstr "Yordam"
+
+#: part/annotationwidgets.cpp:366
+#, kde-format
+msgid "Insert"
+msgstr "Insert"
+
+#: part/annotationwidgets.cpp:367
+#, kde-format
+msgid "Key"
+msgstr "Kalit"
+
+#: part/annotationwidgets.cpp:368
+#, kde-format
+msgid "New paragraph"
+msgstr "Yangi xatboşi"
+
+#: part/annotationwidgets.cpp:369
+#, kde-format
+msgid "Note"
+msgstr "Eslatma"
+
+#: part/annotationwidgets.cpp:370
+#, kde-format
+msgid "Paragraph"
+msgstr "Xatboşi"
+
+#: part/annotationwidgets.cpp:378
+#, kde-format
+msgid "Font:"
+msgstr "Şrift:"
+
+#: part/annotationwidgets.cpp:387
+#, kde-format
+msgid "Text &color:"
+msgstr "Matn &rangi:"
+
+#: part/annotationwidgets.cpp:394
+#, kde-format
+msgid "&Align:"
+msgstr "&Tekislaş:"
+
+#: part/annotationwidgets.cpp:395
+#, kde-format
+msgid "Left"
+msgstr "Çapga"
+
+#: part/annotationwidgets.cpp:396
+#, kde-format
+msgid "Center"
+msgstr "Markazda"
+
+#: part/annotationwidgets.cpp:397
+#, kde-format
+msgid "Right"
+msgstr "Öngga"
+
+#: part/annotationwidgets.cpp:405
+#, kde-format
+msgid "Border &width:"
+msgstr "Çegara &qalinligi:"
+
+#: part/annotationwidgets.cpp:414
+#, kde-format
+msgid "Approved"
+msgstr "Tasdiqlangan"
+
+#: part/annotationwidgets.cpp:415
+#, kde-format
+msgid "As Is"
+msgstr "Borini öziday"
+
+#: part/annotationwidgets.cpp:416
+#, kde-format
+msgid "Confidential"
+msgstr "Maxfiy (işonçli)"
+
+#: part/annotationwidgets.cpp:417
+#, kde-format
+msgid "Departmental"
+msgstr "Bölim uçun"
+
+#: part/annotationwidgets.cpp:418
+#, kde-format
+msgid "Draft"
+msgstr "Qoralama"
+
+#: part/annotationwidgets.cpp:419
+#, kde-format
+msgid "Experimental"
+msgstr "Eksperimental"
+
+#: part/annotationwidgets.cpp:420
+#, kde-format
+msgid "Expired"
+msgstr "Muddati tugagan"
+
+#: part/annotationwidgets.cpp:421
+#, kde-format
+msgid "Final"
+msgstr "Yakuniy"
+
+#: part/annotationwidgets.cpp:422
+#, kde-format
+msgid "For Comment"
+msgstr "Izoh qoldiriş uçun"
+
+#: part/annotationwidgets.cpp:423
+#, kde-format
+msgid "For Public Release"
+msgstr "Ommaviy eʼlon qiliş uçun"
+
+#: part/annotationwidgets.cpp:424
+#, kde-format
+msgid "Not Approved"
+msgstr "Tasdiqlanmagan"
+
+#: part/annotationwidgets.cpp:425
+#, kde-format
+msgid "Not For Public Release"
+msgstr "Ommaviy eʼlon qiliş uçun emas"
+
+#: part/annotationwidgets.cpp:426
+#, kde-format
+msgid "Sold"
+msgstr "Sotilgan"
+
+#: part/annotationwidgets.cpp:427
+#, kde-format
+msgid "Top Secret"
+msgstr "Öta maxfiy"
+
+#: part/annotationwidgets.cpp:428
+#, kde-format
+msgid "Bookmark"
+msgstr "Xatçöp"
+
+#: part/annotationwidgets.cpp:429
+#, kde-format
+msgid "Information"
+msgstr "Maʼlumot"
+
+#: part/annotationwidgets.cpp:430
+#, kde-format
+msgid "KDE"
+msgstr "KDE"
+
+#: part/annotationwidgets.cpp:451
+#, kde-format
+msgid "Stamp symbol:"
+msgstr "Muhr belgisi:"
+
+#: part/annotationwidgets.cpp:499 part/annotationwidgets.cpp:561
+#: part/annotationwidgets.cpp:624 part/annotationwidgets.cpp:698
+#: part/annotationwidgets.cpp:777
+#, kde-format
+msgid "&Width:"
+msgstr "&Qalinligi:"
+
+#: part/annotationwidgets.cpp:504
+#, kde-format
+msgid "Line start:"
+msgstr "Çiziq boşi:"
+
+#: part/annotationwidgets.cpp:506
+#, kde-format
+msgid "Line end:"
+msgstr "Çiziq oxiri:"
+
+#: part/annotationwidgets.cpp:509
+#, kde-format
+msgid "Square"
+msgstr "Kvadrat"
+
+#: part/annotationwidgets.cpp:510
+#, kde-format
+msgid "Circle"
+msgstr "Doira"
+
+#: part/annotationwidgets.cpp:511
+#, kde-format
+msgid "Diamond"
+msgstr "Romb"
+
+#: part/annotationwidgets.cpp:512
+#, kde-format
+msgid "Open Arrow"
+msgstr "Oçiq körsatkiç"
+
+#: part/annotationwidgets.cpp:513
+#, kde-format
+msgid "Closed Arrow"
+msgstr "Yopiq körsatkiç"
+
+#: part/annotationwidgets.cpp:514
+#, kde-format
+msgid "None"
+msgstr "Heç qanday"
+
+#: part/annotationwidgets.cpp:515
+#, kde-format
+msgid "Butt"
+msgstr "Tekis kesilgan"
+
+#: part/annotationwidgets.cpp:516
+#, kde-format
+msgid "Right Open Arrow"
+msgstr "Öng oçiq körsatkiç"
+
+#: part/annotationwidgets.cpp:517
+#, kde-format
+msgid "Right Closed Arrow"
+msgstr "Öng yopiq körsatkiç"
+
+#: part/annotationwidgets.cpp:518
+#, kde-format
+msgid "Slash"
+msgstr "Qiya çiziq"
+
+#: part/annotationwidgets.cpp:531
+#, kde-format
+msgid "Leader line length:"
+msgstr "Yönaltiruvçi çiziq uzunligi:"
+
+#: part/annotationwidgets.cpp:533
+#, kde-format
+msgid "Leader line extensions length:"
+msgstr "Yönaltiruvçi çiziq davomi uzunligi:"
+
+#: part/annotationwidgets.cpp:547 part/annotationwidgets.cpp:691
+#, kde-format
+msgid "Enabled"
+msgstr "Yoqilgan"
+
+#: part/annotationwidgets.cpp:551 part/annotationwidgets.cpp:695
+#, kde-format
+msgid "Shape fill:"
+msgstr "Şaklni töldiriş:"
+
+#: part/annotationwidgets.cpp:651 part/annotationwidgets.cpp:685
+#: part/exportimagedialog.cpp:40
+#, kde-format
+msgid "Type:"
+msgstr "Turi:"
+
+#: part/annotationwidgets.cpp:656 part/pageviewannotator.cpp:1355
+#, kde-format
+msgid "Strike out"
+msgstr "Ustidan çiziş"
+
+#: part/annotationwidgets.cpp:745
+#, kde-format
+msgid "File attachment symbol:"
+msgstr "Biriktirilgan fayl belgisi:"
+
+#: part/annotationwidgets.cpp:748
+#, kde-format
+msgctxt "Symbol for file attachment annotations"
+msgid "Graph"
+msgstr "Grafik"
+
+#: part/annotationwidgets.cpp:749
+#, kde-format
+msgctxt "Symbol for file attachment annotations"
+msgid "Push Pin"
+msgstr "Knopka-igna"
+
+#: part/annotationwidgets.cpp:750
+#, kde-format
+msgctxt "Symbol for file attachment annotations"
+msgid "Paperclip"
+msgstr "Qisqiç (Skrepka)"
+
+#: part/annotationwidgets.cpp:751
+#, kde-format
+msgctxt "Symbol for file attachment annotations"
+msgid "Tag"
+msgstr "Teg"
+
+#: part/annotationwidgets.cpp:760
+#, kde-format
+msgctxt "'File' as normal file, that can be opened, saved, etc.."
+msgid "File"
+msgstr "Fayl"
+
+#: part/annotationwidgets.cpp:764 part/embeddedfilesdialog.cpp:94
+#, kde-format
+msgctxt "Not available size"
+msgid "N/A"
+msgstr "N/A"
+
+#: part/annotationwidgets.cpp:765
+#, kde-format
+msgid "No description available."
+msgstr "Tavsif mavjud emas."
+
+#: part/annotationwidgets.cpp:773
+#, kde-format
+msgid "Name:"
+msgstr "Ismi:"
+
+#: part/annotationwidgets.cpp:784
+#, kde-format
+msgid "Description:"
+msgstr "Tavsifi:"
+
+#: part/annotationwidgets.cpp:843
+#, kde-format
+msgid "Caret symbol:"
+msgstr "Karetka belgisi:"
+
+#: part/annotationwidgets.cpp:845
+#, kde-format
+msgctxt "Symbol for caret annotations"
+msgid "None"
+msgstr "Yöq"
+
+#: part/annotationwidgets.cpp:846
+#, kde-format
+msgctxt "Symbol for caret annotations"
+msgid "P"
+msgstr "P"
+
+#: part/annotwindow.cpp:58
+#, kde-format
+msgid "Close this note"
+msgstr "Uşbu eslatmani yopiş"
+
+#: part/annotwindow.cpp:138 part/findbar.cpp:63
+#, kde-format
+msgid "Options"
+msgstr "Parametrlar"
+
+#: part/annotwindow.cpp:149
+#, kde-format
+msgid ""
+"This annotation may contain LaTeX code.\n"
+"Click here to render."
+msgstr ""
+"Uşbu izohda LaTeX kodi bölişi mumkin.\n"
+"Aks ettiriş uçun şu yerga bosing."
+
+#: part/annotwindow.cpp:250 part/annotwindow.cpp:272
+#, kde-format
+msgid "Unknown author"
+msgstr "Nomaʼlum muallif"
+
+#: part/annotwindow.cpp:253 part/annotwindow.cpp:275
+#, kde-format
+msgid "No date recognized"
+msgstr "Sana aniqlanmadi"
+
+#: part/annotwindow.cpp:562
+#, kde-format
+msgid "Cannot find latex executable."
+msgstr "latex bajariluvçi fayli topilmadi."
+
+#: part/annotwindow.cpp:562 part/annotwindow.cpp:567 part/annotwindow.cpp:572
+#: part/annotwindow.cpp:577
+#, kde-format
+msgid "LaTeX rendering failed"
+msgstr "LaTeX tasvirlaş amalga oşmadi"
+
+#: part/annotwindow.cpp:567
+#, kde-format
+msgid "Cannot find dvipng executable."
+msgstr "dvipng bajariluvçi fayli topilmadi."
+
+#: part/annotwindow.cpp:572
+#, kde-format
+msgid "A problem occurred during the execution of the 'latex' command."
+msgstr "'latex' buyruğini bajariş vaqtida muammo yuz berdi."
+
+#: part/annotwindow.cpp:577
+#, kde-format
+msgid "A problem occurred during the execution of the 'dvipng' command."
+msgstr "'dvipng' buyruğini bajariş vaqtida muammo yuz berdi."
+
+#: part/bookmarklist.cpp:114
+#, kde-format
+msgctxt "%1 is the file name"
+msgid ""
+"%1\n"
+"\n"
+"One bookmark"
+msgid_plural ""
+"%1\n"
+"\n"
+"%2 bookmarks"
+msgstr[0] ""
+"%1\n"
+"\n"
+"Bitta xatçöp"
+msgstr[1] ""
+"%1\n"
+"\n"
+"%2 ta xatçöp"
+
+#: part/bookmarklist.cpp:130 part/part.cpp:417
+#, kde-format
+msgid "Bookmarks"
+msgstr "Xatçöplar"
+
+#: part/bookmarklist.cpp:134
+#, kde-format
+msgid "Show for all documents"
+msgstr "Barça hujjatlar uçun körsatiş"
+
+#: part/bookmarklist.cpp:141 part/searchwidget.cpp:38 part/side_reviews.cpp:127
+#: part/toc.cpp:41
+#, kde-format
+msgid "Search…"
+msgstr "Qidiriş…"
+
+#: part/bookmarklist.cpp:259 part/bookmarklist.cpp:293 part/part.cpp:3208
+#, kde-format
+msgid "Expand All"
+msgstr "Barçasini yoyiş"
+
+#: part/bookmarklist.cpp:260 part/bookmarklist.cpp:294 part/part.cpp:3209
+#, kde-format
+msgid "Collapse All"
+msgstr "Hammasini yo&piş"
+
+#: part/bookmarklist.cpp:261
+#, kde-format
+msgid "Go to This Bookmark"
+msgstr "Uşbu xatçöpga ötiş"
+
+#: part/bookmarklist.cpp:262 part/bookmarklist.cpp:299 part/part.cpp:689
+#: part/part.cpp:2496
+#, kde-format
+msgid "Rename Bookmark"
+msgstr "Xatçöp nomini özgartiriş"
+
+#: part/bookmarklist.cpp:297
+#, kde-format
+msgctxt "Opens the selected document"
+msgid "Open Document"
+msgstr "Hujjatni oçiş"
+
+#: part/bookmarklist.cpp:300
+#, kde-format
+msgid "Remove all Bookmarks for this Document"
+msgstr "Uşbu hujjat uçun barça xatçöplarni olib taşlaş"
+
+#: part/certificateviewer.cpp:47
+#, kde-format
+msgid "Certificate Viewer"
+msgstr "Sertifikatni köruvçi"
+
+#: part/certificateviewer.cpp:50
+#, kde-format
+msgid "Export…"
+msgstr "Eksport qiliş…"
+
+#: part/certificateviewer.cpp:56 part/preferencesdialog.cpp:41
+#, kde-format
+msgid "General"
+msgstr "Umumiy"
+
+#: part/certificateviewer.cpp:63
+#, kde-format
+msgid "Issued By"
+msgstr "Kim tomonidan berilgan"
+
+#: part/certificateviewer.cpp:66 part/certificateviewer.cpp:76
+#, kde-format
+msgid "Common Name(CN)"
+msgstr "Umumiy nom (CN)"
+
+#: part/certificateviewer.cpp:67 part/certificateviewer.cpp:78
+#, kde-format
+msgid "EMail"
+msgstr "E-poçta"
+
+#: part/certificateviewer.cpp:68 part/certificateviewer.cpp:81
+#, kde-format
+msgid "Organization(O)"
+msgstr "Taşkilot (O)"
+
+#: part/certificateviewer.cpp:73
+#, kde-format
+msgid "Issued To"
+msgstr "Kimga berilgan"
+
+#: part/certificateviewer.cpp:76 part/propertiesdialog.cpp:424
+#, kde-format
+msgid "Name"
+msgstr "Nomi"
+
+#: part/certificateviewer.cpp:86
+#, kde-format
+msgid "Validity"
+msgstr "Amal qiliş muddati"
+
+#: part/certificateviewer.cpp:90
+#, kde-format
+msgctxt "certificate that never expires"
+msgid "Never"
+msgstr "Heç qaçon"
+
+#: part/certificateviewer.cpp:94
+#, kde-format
+msgid "Fingerprints"
+msgstr "Barmoq izlari"
+
+#: part/certificateviewer.cpp:104
+#, kde-format
+msgid "SHA-1 Fingerprint"
+msgstr "SHA-1 barmoq izi"
+
+#: part/certificateviewer.cpp:105
+#, kde-format
+msgid "SHA-256 Fingerprint"
+msgstr "SHA-256 barmoq izi"
+
+#: part/certificateviewer.cpp:107
+#, kde-format
+msgctxt "certificate key"
+msgid "Fingerprint"
+msgstr "Barmoq izi"
+
+#: part/certificateviewer.cpp:116
+#, kde-format
+msgid "Details"
+msgstr "Tafsilotlar"
+
+#: part/certificateviewer.cpp:117
+#, kde-format
+msgid "Certificate Data:"
+msgstr "Sertifikat maʼlumotlari:"
+
+#: part/certificateviewer.cpp:178
+#, kde-format
+msgid "Where do you want to save this certificate?"
+msgstr "Uşbu sertifikatni qayerga saqlamoqçisiz?"
+
+#: part/certificateviewer.cpp:182
+#, kde-format
+msgid "Certificate File (*.asc)"
+msgstr "Sertifikat fayli (*.asc)"
+
+#: part/certificateviewer.cpp:185
+#, kde-format
+msgid "Certificate File (*.cer)"
+msgstr "Sertifikat fayli (*.cer)"
+
+#: part/certificateviewer.cpp:191
+#, kde-format
+msgid "Could not export the certificate"
+msgstr "Sertifikatni eksport qilib bölmadi"
+
+#: part/colormodemenu.cpp:18
+#, kde-format
+msgctxt "@title:menu"
+msgid "&Color Mode"
+msgstr "&Rang rejimi"
+
+#: part/colormodemenu.cpp:20
+#, kde-format
+msgctxt "@action Change Colors feature toggle action"
+msgid "Change Colors"
+msgstr "Ranglarni özgartiriş"
+
+#: part/colormodemenu.cpp:28
+#, kde-format
+msgctxt "@item:inmenu color mode"
+msgid "&Normal Colors"
+msgstr "&Oddiy ranglar"
+
+#: part/colormodemenu.cpp:41
+#, kde-format
+msgctxt "@item:inmenu color mode"
+msgid "&Invert Colors"
+msgstr "Ranglarni &teskari qiliş"
+
+#: part/colormodemenu.cpp:42
+#, kde-format
+msgctxt "@item:inmenu color mode"
+msgid "Change &Paper Color"
+msgstr "&Qoğoz rangini özgartiriş"
+
+#: part/colormodemenu.cpp:44
+#, kde-format
+msgctxt "@item:inmenu color mode"
+msgid "Change &Dark && Light Colors"
+msgstr "&Töq va oç ranglarni özgartiriş"
+
+#: part/colormodemenu.cpp:46
+#, kde-format
+msgctxt "@item:inmenu color mode"
+msgid "Convert to &Black && White"
+msgstr "&Oq-qoraga aylantiriş"
+
+#: part/colormodemenu.cpp:49
+#, kde-format
+msgctxt "@item:inmenu color mode"
+msgid "Invert &Lightness"
+msgstr "&Yoruğlikni teskari qiliş"
+
+#: part/colormodemenu.cpp:52
+#, kde-format
+msgctxt "@item:inmenu color mode"
+msgid "Invert L&uma (sRGB Linear)"
+msgstr "L&uma-ni teskari qiliş (çiziqli sRGB)"
+
+#: part/colormodemenu.cpp:55
+#, kde-format
+msgctxt "@item:inmenu color mode"
+msgid "Invert Luma (&Symmetric)"
+msgstr "Luma-ni teskari qiliş (&simmetrik)"
+
+#: part/colormodemenu.cpp:58
+#, kde-format
+msgctxt "@item:inmenu color mode"
+msgid "Shift Hue P&ositive"
+msgstr "Rang tusini &musbat siljitiş"
+
+#: part/colormodemenu.cpp:61
+#, kde-format
+msgctxt "@item:inmenu color mode"
+msgid "Shift Hue N&egative"
+msgstr "Rang tusini m&anfiy siljitiş"
+
+#. i18n: tag tool attribute name
+#: part/data/drawingtools.xml:11
+#, kde-format
+msgid "Red"
+msgstr "Qizil"
+
+#. i18n: tag tool attribute name
+#: part/data/drawingtools.xml:16
+#, kde-format
+msgid "Green"
+msgstr "Yaşil"
+
+#. i18n: tag tool attribute name
+#: part/data/drawingtools.xml:21
+#, kde-format
+msgid "Blue"
+msgstr "Kök"
+
+#. i18n: tag tool attribute name
+#: part/data/drawingtools.xml:26
+#, kde-format
+msgid "Yellow"
+msgstr "Sariq"
+
+#. i18n: tag tool attribute name
+#: part/data/drawingtools.xml:31
+#, kde-format
+msgid "Black"
+msgstr "Qora (Black)"
+
+#. i18n: tag tool attribute name
+#: part/data/drawingtools.xml:36
+#, kde-format
+msgid "White"
+msgstr "Oq"
+
+#. i18n: tag tool attribute name
+#: part/data/toolsQuick.xml:9
+#, kde-format
+msgid "Yellow Highlighter"
+msgstr "Sariq marker"
+
+#. i18n: tag tool attribute name
+#: part/data/toolsQuick.xml:14
+#, kde-format
+msgid "Green Highlighter"
+msgstr "Yaşil marker"
+
+#. i18n: tag tool attribute name
+#: part/data/toolsQuick.xml:24
+#, kde-format
+msgid "Insert Text"
+msgstr "Matn qöyiş"
+
+#: part/dlgaccessibility.cpp:38
+#, kde-format
+msgctxt "@option:check Config dialog, accessibility page"
+msgid "Draw border around links"
+msgstr "Havolalar atrofida çegara çiziş"
+
+#: part/dlgaccessibility.cpp:48
+#, kde-format
+msgctxt "@option:check Config dialog, accessibility page"
+msgid "Change colors"
+msgstr "Ranglarni özgartiriş"
+
+#: part/dlgaccessibility.cpp:54
+#, kde-format
+msgctxt "@info Config dialog, accessibility page"
+msgid "<b>Warning:</b> these options can badly affect drawing speed."
+msgstr ""
+"<b>Diqqat:</b> uşbu parametrlar tasvirlaş tezligiga salbiy taʼsir körsatişi "
+"mumkin."
+
+#: part/dlgaccessibility.cpp:60
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, accessibility page"
+msgid "Invert colors"
+msgstr "Ranglarni teskari qiliş"
+
+#: part/dlgaccessibility.cpp:61
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, accessibility page"
+msgid "Change paper color"
+msgstr "Qoğoz rangini özgartiriş"
+
+#: part/dlgaccessibility.cpp:62
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, accessibility page"
+msgid "Change dark & light colors"
+msgstr "Töq va oç ranglarni özgartiriş"
+
+#: part/dlgaccessibility.cpp:63
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, accessibility page"
+msgid "Convert to black & white"
+msgstr "Oq-qoraga aylantiriş"
+
+#: part/dlgaccessibility.cpp:64
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, accessibility page"
+msgid "Invert lightness"
+msgstr "Yoruğlikni teskari qiliş"
+
+#: part/dlgaccessibility.cpp:65
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, accessibility page"
+msgid "Invert luma (sRGB linear)"
+msgstr "Luma-ni teskari qiliş (çiziqli sRGB)"
+
+#: part/dlgaccessibility.cpp:66
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, accessibility page"
+msgid "Invert luma (symmetric)"
+msgstr "Luma-ni teskari qiliş (simmetrik)"
+
+#: part/dlgaccessibility.cpp:67
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, accessibility page"
+msgid "Shift hue positive"
+msgstr "Rang tusini musbat siljitiş"
+
+#: part/dlgaccessibility.cpp:68
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, accessibility page"
+msgid "Shift hue negative"
+msgstr "Rang tusini manfiy siljitiş"
+
+#: part/dlgaccessibility.cpp:70
+#, kde-format
+msgctxt "@label:listbox Config dialog, accessibility page"
+msgid "Color mode:"
+msgstr "Rang rejimi:"
+
+#: part/dlgaccessibility.cpp:87
+#, kde-format
+msgctxt "@label:chooser Config dialog, accessibility page"
+msgid "Paper color:"
+msgstr "Qoğoz rangi:"
+
+#: part/dlgaccessibility.cpp:99
+#, kde-format
+msgctxt "@label:chooser Config dialog, accessibility page"
+msgid "Dark color:"
+msgstr "Töq rang:"
+
+#: part/dlgaccessibility.cpp:104
+#, kde-format
+msgctxt "@label:chooser Config dialog, accessibility page"
+msgid "Light color:"
+msgstr "Oç rang:"
+
+#: part/dlgaccessibility.cpp:119
+#, kde-format
+msgctxt "@label:slider Config dialog, accessibility page"
+msgid "Threshold:"
+msgstr "Çegara qiymati:"
+
+#: part/dlgaccessibility.cpp:127
+#, kde-format
+msgctxt "@label:slider Config dialog, accessibility page"
+msgid "Contrast:"
+msgstr "Kontrast:"
+
+#: part/dlgaccessibility.cpp:158
+#, kde-format
+msgctxt "@label:listbox Config dialog, accessibility page"
+msgid "Text-to-speech engine:"
+msgstr "Matnni ovozga ögiriş tizimi:"
+
+#: part/dlgaccessibility.cpp:165
+#, kde-format
+msgctxt "&label:listbox Config dialog, accessibility page"
+msgid "Text-to-speech voice:"
+msgstr "Matnni ovozga ögiriş ovozi:"
+
+#: part/dlgannotations.cpp:26
+#, kde-format
+msgctxt "item:inlistbox Config dialog, general page"
+msgid "Full Annotation Toolbar"
+msgstr "Töliq izohlar paneli"
+
+#: part/dlgannotations.cpp:27
+#, kde-format
+msgctxt "item:inlistbox Config dialog, general page"
+msgid "Quick Annotation Toolbar"
+msgstr "Tezkor izohlar paneli"
+
+#: part/dlgannotations.cpp:29
+#, kde-format
+msgctxt "label:listbox Config dialog, general page"
+msgid "Annotation toolbar:"
+msgstr "Izohlar paneli:"
+
+#: part/dlgannotations.cpp:35
+#, kde-format
+msgctxt "@label:textbox Config dialog, annotations page"
+msgid "Author:"
+msgstr "Muallif:"
+
+#: part/dlgannotations.cpp:39
+#, kde-format
+msgctxt "@info Config dialog, annotations page"
+msgid ""
+"<b>Note:</b> the information here is used only for annotations. The "
+"information is saved in annotated documents, and so will be transmitted "
+"together with the document."
+msgstr ""
+"<b>Eslatma:</b> bu yerdagi maʼlumotlar faqat izohlar uçun işlatiladi. "
+"Maʼlumotlar izohli hujjatlarda saqlanadi va hujjat bilan birga uzatiladi."
+
+#: part/dlgannotations.cpp:46
+#, kde-format
+msgctxt "@option:check Config dialog, annotations page"
+msgid "Prefill new annotations with the selected text."
+msgstr "Yangi izohlarni tanlangan matn bilan oldindan töldiriş."
+
+#: part/dlgannotations.cpp:56
+#, kde-format
+msgctxt ""
+"@label Config dialog, annotations page, heading line for Quick Annotations "
+"tool manager"
+msgid "<h3>Quick Annotation Tools</h3>"
+msgstr "<h3>Tezkor izoh vositalari</h3>"
+
+#: part/dlgeditor.cpp:28
+#, kde-format
+msgctxt "@info:whatsthis Config dialog, editor page"
+msgid ""
+"Choose the editor you want to launch when Okular wants to open a source file."
+msgstr ""
+"Okular manba faylini oçmoqçi bölganda işga tuşiriladigan muharrirni tanlang."
+
+#: part/dlgeditor.cpp:29
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, editor page"
+msgid "Custom Text Editor"
+msgstr "Maxsus matn muharriri"
+
+#: part/dlgeditor.cpp:30
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, editor page"
+msgid "Kate"
+msgstr "Kate"
+
+#: part/dlgeditor.cpp:31
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, editor page"
+msgid "Kile"
+msgstr "Kile"
+
+#: part/dlgeditor.cpp:32
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, editor page"
+msgid "SciTE"
+msgstr "SciTE"
+
+#: part/dlgeditor.cpp:33
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, editor page"
+msgid "Emacs client"
+msgstr "Emacs mijozi"
+
+#: part/dlgeditor.cpp:34
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, editor page"
+msgid "Lyx client"
+msgstr "Lyx mijozi"
+
+#: part/dlgeditor.cpp:35
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, editor page"
+msgid "TeXstudio"
+msgstr "TeXstudio"
+
+#: part/dlgeditor.cpp:36
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, editor page"
+msgid "TeXiFy IDEA"
+msgstr "TeXiFy IDEA"
+
+#: part/dlgeditor.cpp:37
+#, kde-format
+msgctxt "@label:listbox Config dialog, editor page"
+msgid "Editor:"
+msgstr "Muharrir:"
+
+#: part/dlgeditor.cpp:52
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"<qt>Set the command of a custom text editor to be launched.<br />\n"
+"You can also put few placeholders:\n"
+"<ul>\n"
+"  <li>%f - the file name</li>\n"
+"  <li>%l - the line of the file to be reached</li>\n"
+"  <li>%c - the column of the file to be reached</li>\n"
+"</ul>\n"
+"If %f is not specified, then the file name is appended to the specified "
+"command."
+msgstr ""
+"<qt>Işga tuşiriladigan maxsus matn tahrirçisi buyruğini belgilang.<br />\n"
+"Bir neçta örinbosarlar ham qöyişingiz mumkin:\n"
+"<ul>\n"
+"  <li>%f - fayl nomi</li>\n"
+"  <li>%l - fayldagi ötiş kerak bölgan satr</li>\n"
+"  <li>%c - fayldagi ötiş kerak bölgan ustun</li>\n"
+"</ul>\n"
+"Agar %f körsatilmasa, fayl nomi körsatilgan buyruq oxiriga qöşiladi."
+
+#: part/dlgeditor.cpp:63
+#, kde-format
+msgctxt "@label:textbox Config dialog, editor page"
+msgid "Command:"
+msgstr "Buyruq:"
+
+#: part/dlggeneral.cpp:91
+#, kde-format
+msgctxt "@option:check Config dialog, general page"
+msgid "Use smooth scrolling"
+msgstr "Tekis (ravon) varaqlaşdan foydalaniş"
+
+#: part/dlggeneral.cpp:93
+#, kde-format
+msgctxt "@title:group Config dialog, general page"
+msgid "Appearance:"
+msgstr "Taşqi köriniş:"
+
+#: part/dlggeneral.cpp:97
+#, kde-format
+msgctxt "@option:check Config dialog, general page"
+msgid "Show scrollbars"
+msgstr "Aylantiriş çiziqlarini körsatiş"
+
+#: part/dlggeneral.cpp:104
+#, kde-format
+msgctxt "@option:check Config dialog, general page"
+msgid "Link the thumbnails with the page"
+msgstr "Miniatyuralarni sahifa bilan boğlaş"
+
+#: part/dlggeneral.cpp:111
+#, kde-format
+msgctxt "@option:check Config dialog, general page"
+msgid "Show hints and info messages"
+msgstr "Maslahatlar va maʼlumot xabarlarini körsatiş"
+
+#: part/dlggeneral.cpp:117
+#, kde-format
+msgctxt "@option:check Config dialog, general page"
+msgid "Notify about embedded files, forms, or signatures"
+msgstr "Içiga joylangan fayllar, şakllar yoki imzolar haqida xabar beriş"
+
+#: part/dlggeneral.cpp:124
+#, kde-format
+msgctxt "@option:check Config dialog, general page"
+msgid "Display document title in titlebar if available"
+msgstr "Mavjud bölsa, sarlavha satrida hujjat nomini körsatiş"
+
+#: part/dlggeneral.cpp:130
+#, kde-format
+msgctxt "item:inlistbox Config dialog, general page"
+msgid "Display file name only"
+msgstr "Faqat fayl nomini körsatiş"
+
+#: part/dlggeneral.cpp:131
+#, kde-format
+msgctxt "item:inlistbox Config dialog, general page"
+msgid "Display full file path"
+msgstr "Faylning töliq yölini körsatiş"
+
+#: part/dlggeneral.cpp:133
+#, kde-format
+msgctxt "label:listbox Config dialog, general page"
+msgid "When not displaying document title:"
+msgstr "Hujjat sarlavhasi körsatilmaganda:"
+
+#: part/dlggeneral.cpp:148
+#, kde-format
+msgctxt "@label:listbox Config dialog, general page"
+msgid "Use custom background color:"
+msgstr "Maxsus orqa fon rangidan foydalaniş:"
+
+#: part/dlggeneral.cpp:170
+#, kde-format
+msgctxt "@title:group Config dialog, general page"
+msgid "Program features:"
+msgstr "Dastur imkoniyatlari:"
+
+#: part/dlggeneral.cpp:177
+#, kde-format
+msgctxt "@option:check Config dialog, general page"
+msgid "Open new files in tabs"
+msgstr "Yangi fayllarni varaqalarda (tab) oçiş"
+
+#: part/dlggeneral.cpp:182
+#, kde-format
+msgctxt "@option:check Config dialog, general page"
+msgid "Switch to existing tab if file is already open"
+msgstr "Fayl allaqaçon oçiq bölsa, mavjud varaqaga ötiş"
+
+#: part/dlggeneral.cpp:195
+#, kde-format
+msgctxt "@option:check Config dialog, general page"
+msgid "Obey DRM limitations"
+msgstr "DRM çeklovlariga rioya qiliş"
+
+#: part/dlggeneral.cpp:204
+#, kde-format
+msgctxt "@option:check Config dialog, general page"
+msgid "Reload document on file change"
+msgstr "Fayl özgarganda hujjatni qayta yuklaş"
+
+#: part/dlggeneral.cpp:211
+#, kde-format
+msgctxt "@option:check Config dialog, general page"
+msgid "Show backend selection dialog"
+msgstr "Bekend tanlaş oynasini körsatiş"
+
+#: part/dlggeneral.cpp:218
+#, kde-format
+msgctxt "@option:check Config dialog, general page"
+msgid "Right to left reading direction"
+msgstr "Öngdan çapga öqiş yönalişi"
+
+#: part/dlggeneral.cpp:224
+#, kde-format
+msgctxt "@option:check Config dialog, general page"
+msgid ""
+"Use file information to determine whether to open in continuous mode by "
+"default"
+msgstr ""
+"Standart holatda uzluksiz rejimda oçişni aniqlaş uçun fayl maʼlumotlaridan "
+"foydalaniş"
+
+#: part/dlggeneral.cpp:236
+#, kde-format
+msgctxt "@option:check Config dialog, general page"
+msgid "For files without file information, open in continuous mode by default"
+msgstr ""
+"Fayl maʼlumotlari bölmagan fayllarni standart holatda uzluksiz rejimda oçiş"
+
+#: part/dlggeneral.cpp:238
+#, kde-format
+msgctxt "@option:check Config dialog, general page"
+msgid "Open in continuous mode by default"
+msgstr "Standart holatda uzluksiz rejimda oçiş"
+
+#: part/dlggeneral.cpp:246
+#, kde-format
+msgctxt "@option:check Config dialog, general page"
+msgid "Continue from last viewed page"
+msgstr "Oxirgi körilgan sahifadan davom ettiriş"
+
+#: part/dlggeneral.cpp:253
+#, kde-format
+msgctxt "@option:check Config dialog, general page"
+msgid "When using Browse Tool, wrap cursor at screen edges"
+msgstr "Köriş vositasidan foydalanilganda, kursorni ekran çetlaridan ötkaziş"
+
+#: part/dlggeneral.cpp:261
+#, kde-format
+msgctxt "@label:spinbox Config dialog, general page"
+msgid "Items in recent history:"
+msgstr "Yaqinda oçilganlar tarixidagi elementlar soni:"
+
+#: part/dlggeneral.cpp:276
+#, kde-format
+msgctxt "@label:spinbox Config dialog, general page"
+msgid "Overview columns:"
+msgstr "Umumiy köriniş ustunlari:"
+
+#: part/dlggeneral.cpp:283
+#, kde-format
+msgctxt "@item:spinbox Config dialog, general page, page overlap factor"
+msgid "%v%"
+msgstr "%v%"
+
+#: part/dlggeneral.cpp:284
+#, kde-format
+msgctxt "@info:tooltip Config dialog, general page"
+msgid ""
+"Defines how much of the current viewing area will still be visible when "
+"pressing the Page Up/Down keys."
+msgstr ""
+"Page Up/Down tugmalari bosilganda joriy köriş maydonining qança qismi "
+"körinib turişini belgilaydi."
+
+#: part/dlggeneral.cpp:286
+#, kde-format
+msgctxt "@label:spinbox Config dialog, general page"
+msgid "Page Up/Down overlap:"
+msgstr "Page Up/Down ustma-ust tuşişi:"
+
+#: part/dlggeneral.cpp:293
+#, kde-format
+msgctxt "@info:tooltip Config dialog, general page"
+msgid "Defines the vertical spacing between pages in continuous mode."
+msgstr "Uzluksiz rejimda sahifalar orasidagi vertikal masofani belgilaydi."
+
+#: part/dlggeneral.cpp:295
+#, kde-format
+msgctxt "@label:spinbox Config dialog, general page"
+msgid "Vertical page spacing:"
+msgstr "Sahifalar orasidagi vertikal masofa:"
+
+#: part/dlggeneral.cpp:300
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, general page, custom zoom factor"
+msgid "%v%"
+msgstr "%v%"
+
+#: part/dlggeneral.cpp:304
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, general page, default zoom"
+msgid "100%"
+msgstr "100%"
+
+#: part/dlggeneral.cpp:305
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, general page, default zoom"
+msgid "Fit Width"
+msgstr "Kenglik böyiça moslaştiriş"
+
+#: part/dlggeneral.cpp:306
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, general page, default zoom"
+msgid "Fit Page"
+msgstr "Sahifa böyiça moslaştiriş"
+
+#: part/dlggeneral.cpp:307
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, general page, default zoom"
+msgid "Auto Fit"
+msgstr "Avto-moslaştiriş"
+
+#: part/dlggeneral.cpp:308
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, general page, default zoom"
+msgid "Custom"
+msgstr "Maxsus"
+
+#: part/dlggeneral.cpp:309
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, general page, default zoom"
+msgid ""
+"Defines the default zoom mode for files which were never opened before. For "
+"files which were opened before the previous zoom is applied."
+msgstr ""
+"Avval heç qaçon oçilmagan fayllar uçun standart maştab rejimini belgilaydi. "
+"Avval oçilgan fayllar uçun oldingi maştab qöllaniladi."
+
+#: part/dlggeneral.cpp:313
+#, kde-format
+msgctxt "label:listbox Config dialog, general page, default zoom"
+msgid "Default zoom:"
+msgstr "Standart maştab:"
+
+#: part/dlgperformance.cpp:26
+#, kde-format
+msgctxt "@option:check Config dialog, performance page"
+msgid "Enable transparency effects"
+msgstr "Şaffoflik effektlarini yoqiş"
+
+#: part/dlgperformance.cpp:28
+#, kde-format
+msgctxt "@label Config dialog, performance page"
+msgid "CPU usage:"
+msgstr "Protsessor (CPU) yuklamasi:"
+
+#: part/dlgperformance.cpp:35
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, performance page, memory usage"
+msgid "Low"
+msgstr "Past"
+
+#: part/dlgperformance.cpp:36
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, performance page, memory usage"
+msgid "Normal (default)"
+msgstr "Normal (standart)"
+
+#: part/dlgperformance.cpp:37
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, performance page, memory usage"
+msgid "Aggressive"
+msgstr "Faol (Aggressive)"
+
+#: part/dlgperformance.cpp:38
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, performance page, memory usage"
+msgid "Greedy"
+msgstr "Maksimal (Greedy)"
+
+#: part/dlgperformance.cpp:40
+#, kde-format
+msgctxt "@label:listbox Config dialog, performance page, memory usage"
+msgid "Memory usage:"
+msgstr "Xotiradan foydalaniş:"
+
+#: part/dlgperformance.cpp:54
+#, kde-format
+msgctxt "@option:check Config dialog, performance page"
+msgid "Enable text antialias"
+msgstr "Matnni tekislaşni (antialiasing) yoqiş"
+
+#: part/dlgperformance.cpp:56
+#, kde-format
+msgctxt "@title:group Config dialog, performance page"
+msgid "Rendering options:"
+msgstr "Tasvirlaş parametrlari:"
+
+#: part/dlgperformance.cpp:59
+#, kde-format
+msgctxt "@option:check Config dialog, performance page"
+msgid "Enable graphics antialias"
+msgstr "Grafikani tekislaşni (antialiasing) yoqiş"
+
+#: part/dlgperformance.cpp:64
+#, kde-format
+msgctxt "@option:check Config dialog, performance page"
+msgid "Enable text hinting"
+msgstr "Matn xintingini yoqiş"
+
+#: part/dlgperformance.cpp:77
+#, kde-format
+msgid ""
+"Keeps used memory as low as possible. Do not reuse anything. (For systems "
+"with low memory.)"
+msgstr ""
+"Foydalaniladigan xotirani imkon qadar kam uşlab turadi. Heç narsani qayta "
+"işlatmaydi. (Xotirasi kam tizimlar uçun.)"
+
+#: part/dlgperformance.cpp:80
+#, kde-format
+msgid ""
+"A good compromise between memory usage and speed gain. Preload next page and "
+"boost searches. (For systems with 2GB of memory, typically.)"
+msgstr ""
+"Xotiradan foydalaniş va tezlik örtasida yaxşi muvozanat. Keyingi sahifani "
+"oldindan yuklaydi va qidirişni tezlaştiradi. (Odatda 2 GB xotirali tizimlar "
+"uçun.)"
+
+#: part/dlgperformance.cpp:83
+#, kde-format
+msgid ""
+"Keeps everything in memory. Preload next pages. Boost searches. (For systems "
+"with more than 4GB of memory.)"
+msgstr ""
+"Barçasini xotirada saqlaydi. Keyingi sahifalarni oldindan yuklaydi. "
+"Qidirişni tezlaştiradi. (4 GB dan ortiq xotirali tizimlar uçun.)"
+
+#: part/dlgperformance.cpp:87
+#, no-c-format, kde-format
+msgid ""
+"Loads and keeps everything in memory. Preload all pages. (Will use at "
+"maximum 50% of your total memory or your free memory, whatever is bigger.)"
+msgstr ""
+"Barçasini yuklaydi va xotirada saqlaydi. Barça sahifalarni oldindan "
+"yuklaydi. (Umumiy yoki böş xotiraning qaysi biri katta bölsa, maksimal 50% "
+"qismidan foydalanadi.)"
+
+#: part/dlgpresentation.cpp:38
+#, kde-format
+msgctxt "@label:spinbox Advance automatically: Every n second"
+msgid "every %v second"
+msgid_plural "every %v seconds"
+msgstr[0] "har %v soniyada"
+msgstr[1] "har %v soniyada"
+
+#: part/dlgpresentation.cpp:45
+#, kde-format
+msgctxt "@label:spinbox Config dialog, presentation page"
+msgid "Advance automatically:"
+msgstr "Avtomatik ötkaziş:"
+
+#: part/dlgpresentation.cpp:53
+#, kde-format
+msgctxt "@option:check Config dialog, presentation page"
+msgid "Loop after last page"
+msgstr "Oxirgi sahifadan keyin boşidan takrorlaş"
+
+#: part/dlgpresentation.cpp:59
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, tap navigation"
+msgid "Tap left/right side to go back/forward"
+msgstr "Orqaga/oldinga ötiş uçun çap/öng tomonga bosing"
+
+#: part/dlgpresentation.cpp:60
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, tap navigation"
+msgid "Tap anywhere to go forward"
+msgstr "Oldinga ötiş uçun istalgan joyga bosing"
+
+#: part/dlgpresentation.cpp:61
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, tap navigation"
+msgid "Disabled"
+msgstr "Öçirilgan"
+
+#: part/dlgpresentation.cpp:63
+#, kde-format
+msgctxt "@label:listbox Config dialog, presentation page, tap navigation"
+msgid "Touch navigation:"
+msgstr "Sensorli navigatsiya:"
+
+#: part/dlgpresentation.cpp:72
+#, kde-format
+msgctxt "@label:chooser Config dialog, presentation page"
+msgid "Background color:"
+msgstr "Orqa fon rangi:"
+
+#: part/dlgpresentation.cpp:76
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, cursor visibility"
+msgid "Hidden after delay"
+msgstr "Keçiğişdan söng bekitiladi"
+
+#: part/dlgpresentation.cpp:77
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, cursor visibility"
+msgid "Always visible"
+msgstr "Har doim körinadigan"
+
+#: part/dlgpresentation.cpp:78
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, cursor visibility"
+msgid "Always hidden"
+msgstr "Har doim yaşirin"
+
+#: part/dlgpresentation.cpp:80
+#, kde-format
+msgctxt "@label:listbox Config dialog, presentation page, cursor visibility"
+msgid "Mouse cursor:"
+msgstr "Siçqonça kursori:"
+
+#: part/dlgpresentation.cpp:84
+#, kde-format
+msgctxt "@option:check Config dialog, presentation page"
+msgid "Show progress indicator"
+msgstr "Jarayon körsatkiçini körsatiş"
+
+#: part/dlgpresentation.cpp:90
+#, kde-format
+msgctxt "@option:check Config dialog, presentation page"
+msgid "Show summary page"
+msgstr "Xulosa sahifasini körsatiş"
+
+#: part/dlgpresentation.cpp:100
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, transitions"
+msgid "Instant (Never use animations)"
+msgstr "Oniy (animatsiyalarsiz)"
+
+#: part/dlgpresentation.cpp:101
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, transitions"
+msgid "Replace"
+msgstr "Almaştiriş"
+
+#: part/dlgpresentation.cpp:102
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, transitions"
+msgid "Random transition"
+msgstr "Tasodifiy ötiş"
+
+#: part/dlgpresentation.cpp:103
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, transitions"
+msgid "Blinds vertical"
+msgstr "Vertikal jalyuzi"
+
+#: part/dlgpresentation.cpp:104
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, transitions"
+msgid "Blinds horizontal"
+msgstr "Gorizontal jalyuzi"
+
+#: part/dlgpresentation.cpp:105
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, transitions"
+msgid "Box in"
+msgstr "Içkariga quti"
+
+#: part/dlgpresentation.cpp:106
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, transitions"
+msgid "Box out"
+msgstr "Taşqariga quti"
+
+#: part/dlgpresentation.cpp:107
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, transitions"
+msgid "Dissolve"
+msgstr "Eriş"
+
+#: part/dlgpresentation.cpp:108
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, transitions"
+msgid "Fade"
+msgstr "Söndiriş"
+
+#: part/dlgpresentation.cpp:109
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, transitions"
+msgid "Glitter down"
+msgstr "Pastga porlaş"
+
+#: part/dlgpresentation.cpp:110
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, transitions"
+msgid "Glitter right"
+msgstr "Öngga porlaş"
+
+#: part/dlgpresentation.cpp:111
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, transitions"
+msgid "Glitter right-down"
+msgstr "Öng-pastga porlaş"
+
+#: part/dlgpresentation.cpp:112
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, transitions"
+msgid "Split horizontal in"
+msgstr "Gorizontal içkariga böliş"
+
+#: part/dlgpresentation.cpp:113
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, transitions"
+msgid "Split horizontal out"
+msgstr "Gorizontal taşqariga böliş"
+
+#: part/dlgpresentation.cpp:114
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, transitions"
+msgid "Split vertical in"
+msgstr "Vertikal içkariga böliş"
+
+#: part/dlgpresentation.cpp:115
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, transitions"
+msgid "Split vertical out"
+msgstr "Vertikal taşqariga böliş"
+
+#: part/dlgpresentation.cpp:116
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, transitions"
+msgid "Wipe down"
+msgstr "Pastga siriş"
+
+#: part/dlgpresentation.cpp:117
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, transitions"
+msgid "Wipe right"
+msgstr "Öngga siriş"
+
+#: part/dlgpresentation.cpp:118
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, transitions"
+msgid "Wipe left"
+msgstr "Çapga siriş"
+
+#: part/dlgpresentation.cpp:119
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, transitions"
+msgid "Wipe up"
+msgstr "Yuqoriga siriş"
+
+#: part/dlgpresentation.cpp:121
+#, kde-format
+msgctxt "@label:listbox Config dialog, presentation page, transitions"
+msgid "Default transition:"
+msgstr "Standart ötiş effekti:"
+
+#: part/dlgpresentation.cpp:130
+#, kde-format
+msgctxt "@label:listbox Config dialog, presentation page, preferred screen"
+msgid "Preferred screen:"
+msgstr "Afzal körilgan ekran:"
+
+#: part/dlgpresentation.cpp:137
+#, kde-format
+msgctxt ""
+"@label Config dialog, presentation page, heading line for drawing tool "
+"manager"
+msgid "<h3>Drawing Tools</h3>"
+msgstr "<h3>Çiziş vositalari</h3>"
+
+#: part/dlgpresentation.cpp:171
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, preferred screen"
+msgid "Current Screen"
+msgstr "Joriy ekran"
+
+#: part/dlgpresentation.cpp:172
+#, kde-format
+msgctxt "@item:inlistbox Config dialog, presentation page, preferred screen"
+msgid "Default Screen"
+msgstr "Standart ekran"
+
+#: part/dlgpresentation.cpp:178
+#, kde-format
+msgctxt ""
+"@item:inlistbox Config dialog, presentation page, preferred screen. %1 is "
+"the screen number (0, 1, ...). %2 is the screen manufacturer name. %3 is the "
+"screen model name. %4 is the screen name like DVI-0"
+msgid "Screen %1 (%2 %3 %4)"
+msgstr "Ekran %1 (%2 %3 %4)"
+
+#: part/dlgpresentation.cpp:190
+#, kde-format
+msgctxt ""
+"@item:inlistbox Config dialog, presentation page, preferred screen. %1 is "
+"the screen number (0, 1, ...), hopefully not 0."
+msgid "Screen %1 (disconnected)"
+msgstr "Ekran %1 (uzilgan)"
+
+#: part/drawingtoolactions.cpp:192
+#, kde-format
+msgid "Drawing Tool: %1"
+msgstr "Çiziş vositasi: %1"
+
+#: part/drawingtoolactions.cpp:214 part/drawingtoolactions.cpp:215
+#, kde-format
+msgid "Eraser"
+msgstr "Öçirğiç"
+
+#: part/editannottooldialog.cpp:59 part/editdrawingtooldialog.cpp:44
+#, kde-format
+msgid "&Name:"
+msgstr "&Nomi:"
+
+#: part/editannottooldialog.cpp:69
+#, kde-format
+msgid "&Type:"
+msgstr "&Turi:"
+
+#: part/editannottooldialog.cpp:82
+#, kde-format
+msgid "Appearance"
+msgstr "Taşqi köriniş"
+
+#: part/editannottooldialog.cpp:93
+#, kde-format
+msgid "Text markup"
+msgstr "Matn belgilaş"
+
+#: part/editannottooldialog.cpp:94
+#, kde-format
+msgid "Geometrical shape"
+msgstr "Geometrik şakl"
+
+#: part/editannottooldialog.cpp:101
+#, kde-format
+msgid "Create annotation tool"
+msgstr "Izoh vositasini yaratiş"
+
+#: part/editannottooldialog.cpp:103
+#, kde-format
+msgid "Edit annotation tool"
+msgstr "Izoh vositasini tahrirlaş"
+
+#: part/editdrawingtooldialog.cpp:51
+#, kde-format
+msgid "Color:"
+msgstr "Rang:"
+
+#: part/editdrawingtooldialog.cpp:58
+#, kde-format
+msgid "&Pen Width:"
+msgstr "&Pero qalinligi:"
+
+#: part/editdrawingtooldialog.cpp:64
+#, kde-format
+msgctxt "@label:spinbox Suffix for the pen width, e.g. '10 px'"
+msgid "%v px"
+msgstr "%v px"
+
+#: part/editdrawingtooldialog.cpp:79
+#, kde-format
+msgid "Create drawing tool"
+msgstr "Çiziş vositasini yaratiş"
+
+#: part/editdrawingtooldialog.cpp:84
+#, kde-format
+msgid "Edit drawing tool"
+msgstr "Çiziş vositasini tahrirlaş"
+
+#: part/embeddedfilesdialog.cpp:41
+#, kde-format
+msgctxt "Unknown date"
+msgid "Unknown"
+msgstr "Nomalum"
+
+#: part/embeddedfilesdialog.cpp:47
+#, kde-format
+msgctxt "@title:window"
+msgid "Embedded Files"
+msgstr "Içiga joylangan fayllar"
+
+#: part/embeddedfilesdialog.cpp:61
+#, kde-format
+msgctxt "@action:button"
+msgid "View"
+msgstr "Köriniş"
+
+#: part/embeddedfilesdialog.cpp:66
+#, kde-format
+msgctxt "@action:button"
+msgid "Open"
+msgstr "Oçiş"
+
+#: part/embeddedfilesdialog.cpp:74
+#, kde-format
+msgctxt "@title:column"
+msgid "Name"
+msgstr "Nomi"
+
+#: part/embeddedfilesdialog.cpp:75
+#, kde-format
+msgctxt "@title:column"
+msgid "Description"
+msgstr "Taʼrifi"
+
+#: part/embeddedfilesdialog.cpp:76
+#, kde-format
+msgctxt "@title:column"
+msgid "Size"
+msgstr "Ölçami"
+
+#: part/embeddedfilesdialog.cpp:77
+#, kde-format
+msgctxt "@title:column"
+msgid "Created"
+msgstr "Yaratilgan"
+
+#: part/embeddedfilesdialog.cpp:78
+#, kde-format
+msgctxt "@title:column"
+msgid "Modified"
+msgstr "Özgargan:"
+
+#: part/embeddedfilesdialog.cpp:169
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "&Save As…"
+msgstr "Boşqa nom bilan &saqlaş…"
+
+#: part/embeddedfilesdialog.cpp:170
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "&View…"
+msgstr "&Köriş…"
+
+#: part/embeddedfilesdialog.cpp:171
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "&Open…"
+msgstr "&Oçiş…"
+
+#: part/exportimagedialog.cpp:41
+#, kde-format
+msgid "PNG"
+msgstr "PNG"
+
+#: part/exportimagedialog.cpp:44
+#, kde-format
+msgid "Output path:"
+msgstr "Çiqiş yöli:"
+
+#: part/exportimagedialog.cpp:48
+#, kde-format
+msgid "..."
+msgstr "Tanlaş"
+
+#: part/exportimagedialog.cpp:50
+#, kde-format
+msgid ""
+"The images would be exported in a subfolder in this path of the same name as "
+"the file"
+msgstr ""
+"Tasvirlar uşbu yöldagi fayl bilan bir xil nomdagi qism-jildga eksport "
+"qilinadi"
+
+#: part/exportimagedialog.cpp:54
+#, kde-format
+msgid "Export range"
+msgstr "Eksport diapazoni"
+
+#: part/exportimagedialog.cpp:57
+#, kde-format
+msgid "Export all"
+msgstr "Barçasini eksport qiliş"
+
+#: part/exportimagedialog.cpp:59
+#, kde-format
+msgid "Pages from"
+msgstr "Sahifalar:"
+
+#: part/exportimagedialog.cpp:60
+#, kde-format
+msgid "to"
+msgstr "dan"
+
+#: part/exportimagedialog.cpp:111
+#, kde-format
+msgid "Export"
+msgstr "Eksport qiliş"
+
+#: part/exportimagedialog.cpp:130
+#, kde-format
+msgid "Export Image"
+msgstr "Tasvirni eksport qiliş"
+
+#: part/exportimagedialog.cpp:225
+#, kde-format
+msgid "Failed to save a file %1"
+msgstr "%1 faylini saqlaş amalga oşmadi"
+
+#: part/exportimagedialog.cpp:225 part/exportimagedialog.cpp:252
+#, kde-format
+msgid "Failed"
+msgstr "Xatolik yuz berdi"
+
+#: part/exportimagedialog.cpp:252
+#, kde-format
+msgid "Failed creating folder to save images to: %1"
+msgstr "Tasvirlarni saqlaş uçun jild yaratib bölmadi: %1"
+
+#: part/exportimagedialog.cpp:255
+#, kde-format
+msgid "Exporting images"
+msgstr "Tasvirlar eksport qilinmoqda"
+
+#: part/exportimagedialog.cpp:255
+#, kde-format
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: part/fileprinterpreview.cpp:113
+#, kde-format
+msgid "Could not load print preview part"
+msgstr "Çop etişdan oldin köriş qismini yuklab bölmadi"
+
+#: part/fileprinterpreview.cpp:125
+#, kde-format
+msgid "Print Preview"
+msgstr "Çop etişdan oldin köriş"
+
+#: part/findbar.cpp:34 part/presentationsearchbar.cpp:63
+#, kde-format
+msgid "Close"
+msgstr "Yopiş"
+
+#: part/findbar.cpp:38
+#, kde-format
+msgctxt "Find text"
+msgid "F&ind:"
+msgstr "&Topiş:"
+
+#: part/findbar.cpp:49
+#, kde-format
+msgid "Text to search for"
+msgstr "Qidiriladigan matn"
+
+#: part/findbar.cpp:54
+#, kde-format
+msgctxt "Find and go to the next search match"
+msgid "Next"
+msgstr "Keyingi"
+
+#: part/findbar.cpp:55
+#, kde-format
+msgid "Jump to next match"
+msgstr "Keyingi moslikka ötiş"
+
+#: part/findbar.cpp:58
+#, kde-format
+msgctxt "Find and go to the previous search match"
+msgid "Previous"
+msgstr "Oldingi"
+
+#: part/findbar.cpp:59
+#, kde-format
+msgid "Jump to previous match"
+msgstr "Oldingi moslikka ötiş"
+
+#: part/findbar.cpp:64
+#, kde-format
+msgid "Modify search behavior"
+msgstr "Qidiriş xulq-atvorini özgartiriş"
+
+#: part/findbar.cpp:66
+#, kde-format
+msgid "Case sensitive"
+msgstr "Katta-kiçik harfni inobatga oliş"
+
+#: part/findbar.cpp:68
+#, kde-format
+msgid "From current page"
+msgstr "Joriy sahifadan"
+
+#: part/findbar.cpp:70
+#, kde-format
+msgid "Find as you type"
+msgstr "Yoziş davomida topiş"
+
+#: part/formwidgets.cpp:872
+#, kde-format
+msgid "All Files (*)"
+msgstr "Barça fayllar (*)"
+
+#: part/formwidgets.cpp:1282
+#, kde-format
+msgctxt "Digital signature"
+msgid "Signature placeholder (Click to Sign)"
+msgstr "Imzo joyi (Imzolaş uçun bosing)"
+
+#: part/formwidgets.cpp:1348 part/signaturepanel.cpp:97
+#, kde-format
+msgid "&Sign…"
+msgstr "&Imzolaş…"
+
+#: part/formwidgets.cpp:1352 part/signaturepropertiesdialog.cpp:43
+#, kde-format
+msgid "Signature Properties"
+msgstr "Imzo xossalari"
+
+#: part/ktreeviewsearchline.cpp:283
+#, kde-format
+msgid "Search Options"
+msgstr "Qidiriş parametrlari"
+
+#: part/ktreeviewsearchline.cpp:284
+#, kde-format
+msgctxt "Enable case sensitive search in the side navigation panels"
+msgid "Case Sensitive"
+msgstr "Katta-kiçik harflarni farqlaş"
+
+#: part/ktreeviewsearchline.cpp:287
+#, kde-format
+msgctxt "Enable regular expression search in the side navigation panels"
+msgid "Regular Expression"
+msgstr "Muntazam ifoda"
+
+#: part/layers.cpp:33 part/part.cpp:2344
+#, kde-format
+msgid "Layers"
+msgstr "Qatlamlar"
+
+#: part/minibar.cpp:192
+#, kde-format
+msgctxt "Layouted like: '5 [pages] of 10'"
+msgid "of"
+msgstr "/"
+
+#: part/pageview.cpp:729
+#, kde-format
+msgid "Zoom"
+msgstr "Massştab"
+
+#: part/pageview.cpp:741
+#, kde-format
+msgid "Zoom to 100%"
+msgstr "100% maştab"
+
+#: part/pageview.cpp:752
+#, kde-format
+msgid "Rotate &Right"
+msgstr "&Öngga buriş"
+
+#: part/pageview.cpp:753
+#, kde-format
+msgctxt "Rotate right"
+msgid "Right"
+msgstr "Öngga"
+
+#: part/pageview.cpp:757
+#, kde-format
+msgid "Rotate &Left"
+msgstr "&Çapga buriş"
+
+#: part/pageview.cpp:758
+#, kde-format
+msgctxt "Rotate left"
+msgid "Left"
+msgstr "Çapga"
+
+#: part/pageview.cpp:762
+#, kde-format
+msgid "Original Orientation"
+msgstr "Asl yönaliş"
+
+#: part/pageview.cpp:768
+#, kde-format
+msgid "&Trim View"
+msgstr "Körinişni &kesiş"
+
+#: part/pageview.cpp:772
+#, kde-format
+msgid "&Trim Margins"
+msgstr "Hoşiyalarni &kesiş"
+
+#: part/pageview.cpp:779
+#, kde-format
+msgid "Trim To &Selection"
+msgstr "&Tanlangan joygaça kesiş"
+
+#: part/pageview.cpp:785
+#, kde-format
+msgid "Fit &Width"
+msgstr "&Kenglik böyiça moslaştiriş"
+
+#: part/pageview.cpp:789
+#, kde-format
+msgid "Fit &Page"
+msgstr "&Sahifa böyiça moslaştiriş"
+
+#: part/pageview.cpp:793
+#, kde-format
+msgid "&Auto Fit"
+msgstr "&Avto-moslaştiriş"
+
+#: part/pageview.cpp:797
+#, kde-format
+msgid "Fit Wi&ndow to Page"
+msgstr "&Oynani sahifaga moslaştiriş"
+
+#: part/pageview.cpp:804
+#, kde-format
+msgid "&View Mode"
+msgstr "&Köriniş rejimi"
+
+#: part/pageview.cpp:816
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "&Single Page"
+msgstr "&Bitta sahifa"
+
+#: part/pageview.cpp:817
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "&Facing Pages"
+msgstr "&Yondama-yon sahifalar"
+
+#: part/pageview.cpp:818
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Facing Pages (&Center First Page)"
+msgstr "Yondama-yon sahifalar (&Birinçi sahifa markazda)"
+
+#: part/pageview.cpp:821
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "&Overview"
+msgstr "&Umumiy köriniş"
+
+#: part/pageview.cpp:833
+#, kde-format
+msgid "&Continuous"
+msgstr "&Uzluksiz"
+
+#: part/pageview.cpp:840
+#, kde-format
+msgctxt "@action page layout"
+msgid "Use Right to Left Reading Direction"
+msgstr "Öngdan çapga öqiş yönalişidan foydalaniş"
+
+#: part/pageview.cpp:849
+#, kde-format
+msgid "&Browse"
+msgstr "&Köriş"
+
+#: part/pageview.cpp:857
+#, kde-format
+msgid "&Zoom"
+msgstr "&Maştab"
+
+#: part/pageview.cpp:877
+#, kde-format
+msgid "Area &Selection"
+msgstr "Hududni &tanlaş"
+
+#: part/pageview.cpp:884
+#, kde-format
+msgid "&Text Selection"
+msgstr "&Matnni tanlaş"
+
+#: part/pageview.cpp:891
+#, kde-format
+msgid "T&able Selection"
+msgstr "&Jadvalni tanlaş"
+
+#: part/pageview.cpp:898
+#, kde-format
+msgid "&Magnifier"
+msgstr "&Lupa"
+
+#: part/pageview.cpp:907
+#, kde-format
+msgctxt "@action"
+msgid "Selection Tools"
+msgstr "Tanlaş vositalari"
+
+#: part/pageview.cpp:933
+#, kde-format
+msgid "Digitally &Sign…"
+msgstr "Raqamli &imzolaş…"
+
+#: part/pageview.cpp:939
+#, kde-format
+msgid "Speak Whole Document"
+msgstr "Butun hujjatni ovoz çiqarib öqiş"
+
+#: part/pageview.cpp:944
+#, kde-format
+msgid "Speak From Current Page"
+msgstr "Joriy sahifadan ovoz çiqarib öqiş"
+
+#: part/pageview.cpp:949
+#, kde-format
+msgid "Speak Current Page"
+msgstr "Joriy sahifani ovoz çiqarib öqiş"
+
+#: part/pageview.cpp:954
+#, kde-format
+msgid "Stop Speaking"
+msgstr "Öqişni töxtatiş"
+
+#: part/pageview.cpp:959
+#, kde-format
+msgid "Pause/Resume Speaking"
+msgstr "Öqişni vaqtinça töxtatiş/davom ettiriş"
+
+#: part/pageview.cpp:971
+#, kde-format
+msgid "Scroll Up"
+msgstr "Yuqoriga aylantiriş"
+
+#: part/pageview.cpp:977
+#, kde-format
+msgid "Scroll Down"
+msgstr "Pastga aylantiriş"
+
+#: part/pageview.cpp:983
+#, kde-format
+msgid "Scroll Page Up"
+msgstr "Bir sahifa yuqoriga aylantiriş"
+
+#: part/pageview.cpp:989
+#, kde-format
+msgid "Scroll Page Down"
+msgstr "Bir sahifa pastga aylantiriş"
+
+#: part/pageview.cpp:995
+#, kde-format
+msgid "Show Forms"
+msgstr "Şakllarni (formalarni) körsatiş"
+
+#: part/pageview.cpp:1512
+#, kde-format
+msgid " Loaded a one-page document."
+msgid_plural " Loaded a %1-page document."
+msgstr[0] " Bir sahifali hujjat yuklandi."
+msgstr[1] " %1 sahifali hujjat yuklandi."
+
+#: part/pageview.cpp:2792
+#, kde-format
+msgid "Copy Table Contents to Clipboard"
+msgstr "Jadval tarkibidan vaqtinçalik xotiraga nusxa oliş"
+
+#: part/pageview.cpp:3142
+#, kde-format
+msgid "Text (1 character)"
+msgid_plural "Text (%1 characters)"
+msgstr[0] "Matn (1 ta belgi)"
+msgstr[1] "Matn (%1 ta belgi)"
+
+#: part/pageview.cpp:3143 part/pageview.cpp:3165
+#, kde-format
+msgid "Copy to Clipboard"
+msgstr "Almaşiş buferiga nusxalaş"
+
+#: part/pageview.cpp:3145 part/pageview.cpp:3364 part/part.cpp:842
+#, kde-format
+msgid "Copy Text (Without line breaks)"
+msgstr "Matndan nusxa oliş (qator uzilişlarisiz)"
+
+#: part/pageview.cpp:3156 part/pageview.cpp:3368
+#, kde-format
+msgid "Speak Text"
+msgstr "Matnni ovoz çiqarib öqiş"
+
+#: part/pageview.cpp:3164
+#, kde-format
+msgid "Image (%1 × %2 pixels)"
+msgstr "Tasvir (%1 × %2 piksel)"
+
+#: part/pageview.cpp:3166
+#, kde-format
+msgid "Save to File…"
+msgstr "Faylga saqlaş…"
+
+#: part/pageview.cpp:3186
+#, kde-format
+msgid "Image [%1 × %2] copied to clipboard."
+msgstr "Tasvir [%1 × %2] vaqtinçalik xotiraga nusxalandi."
+
+#: part/pageview.cpp:3189
+#, kde-format
+msgid "Save file"
+msgstr "Faylni saqlaş"
+
+#: part/pageview.cpp:3189
+#, kde-format
+msgid "Images (*.png *.jpeg)"
+msgstr "Tasvirlar (*.png *.jpeg)"
+
+#: part/pageview.cpp:3191
+#, kde-format
+msgid "File not saved."
+msgstr "Fayl saqlanmadi."
+
+#: part/pageview.cpp:3202
+#, kde-format
+msgid "Image [%1 × %2] saved to %3 file."
+msgstr "Tasvir [%1 × %2] %3 fayliga saqlandi."
+
+#: part/pageview.cpp:3363
+#, kde-format
+msgid "Copy Text"
+msgstr "Matnni nusxalaş"
+
+#: part/pageview.cpp:3386
+#, kde-format
+msgid "Go to '%1'"
+msgstr "'%1' ga ötiş"
+
+#: part/pageview.cpp:4433 part/part.cpp:3231
+#, kde-format
+msgid "Fit Width"
+msgstr "Kenglik böyiça moslaştiriş"
+
+#: part/pageview.cpp:4433
+#, kde-format
+msgid "Fit Page"
+msgstr "Sahifa böyiça moslaştiriş"
+
+#: part/pageview.cpp:4433
+#, kde-format
+msgid "Auto Fit"
+msgstr "Avto-moslaştiriş"
+
+#: part/pageview.cpp:4456
+#, kde-format
+msgctxt ""
+"Zoom percentage value %1 will be replaced by the actual zoom factor value, "
+"so make sure you include it in your translation in order to not to break "
+"anything"
+msgid "%1%"
+msgstr "%1%"
+
+#: part/pageview.cpp:4809
+#, kde-format
+msgid "Search for '%1' with"
+msgstr "«%1» ni quyidagi bilan qidiriş"
+
+#: part/pageview.cpp:4823
+#, kde-format
+msgid "Configure Web Shortcuts…"
+msgstr "Veb-tezlatkiçlarni moslaş…"
+
+#: part/pageview.cpp:4849
+#, kde-format
+msgid "Follow This Link"
+msgstr "Uşbu havola böyiça ötiş"
+
+#: part/pageview.cpp:4860
+#, kde-format
+msgid "Copy Link Address"
+msgstr "Havola manzilini nusxalaş"
+
+#: part/pageview.cpp:4917
+#, kde-format
+msgid "Search for '%1' in this document"
+msgstr "Uşbu hujjatdan '%1' ni qidiriş"
+
+#: part/pageview.cpp:5450
+#, kde-format
+msgid "Welcome"
+msgstr "Xuş kelibsiz"
+
+#: part/pageview.cpp:5571
+#, kde-format
+msgid "Select zooming area. Right-click to zoom out."
+msgstr ""
+"Maştablaş hududini tanlang. Kiçraytiriş uçun siçqonçaning öng tugmasini "
+"bosing."
+
+#: part/pageview.cpp:5586
+#, kde-format
+msgid "Click to see the magnified view."
+msgstr "Kattalaştirilgan körinişni köriş uçun bosing."
+
+#: part/pageview.cpp:5603
+#, kde-format
+msgid "Draw a rectangle around the text/graphics to copy."
+msgstr "Nusxa oliş uçun matn/grafika atrofida töğri törtburçak çizing."
+
+#: part/pageview.cpp:5619
+#, kde-format
+msgid "Select text"
+msgstr "Matnni tanlang"
+
+#: part/pageview.cpp:5635
+#, kde-format
+msgid ""
+"Draw a rectangle around the table, then click near edges to divide up; press "
+"Esc to clear."
+msgstr ""
+"Jadval atrofida töğri törtburçak çizing, söngra böliş uçun çetlari yaqiniga "
+"bosing; tozalaş uçun Esc tugmasini bosing."
+
+#: part/pageview.cpp:5650 part/pageview.cpp:5658
+#, kde-format
+msgid ""
+"All your signing certificates are invalid. In case signing worked before, "
+"please check their validity dates."
+msgstr ""
+"Barça imzolaş sertifikatlaringiz yaroqsiz. Agar imzolaş avval işlagan bölsa, "
+"ularning amal qiliş muddatlarini tekşiring."
+
+#: part/pageview.cpp:5651
+#, kde-format
+msgid "No valid certificates"
+msgstr "Yaroqli sertifikatlar yöq"
+
+#: part/pageview.cpp:5652 part/pageview.cpp:5667
+#, kde-format
+msgid "Open Certificate Manager"
+msgstr "Sertifikatlar boşqaruvçisini oçiş"
+
+#: part/pageview.cpp:5663
+#, kde-format
+msgid ""
+"There are no available signing certificates.<br/>Launch Certificate Manager "
+"to import or manage certificates<br/>For more information, please see the "
+"section about <a href=\"%1\">Adding Digital Signatures</a> in the manual."
+msgstr ""
+"Mavjud imzolaş sertifikatlari yöq.<br/>Sertifikatlarni import qiliş yoki "
+"boşqariş uçun Sertifikatlar boşqaruvçisini işga tuşiring.<br/>Batafsil "
+"maʼlumot oliş uçun qöllanmadagi <a href=\"%1\">Raqamli imzolarni qöşiş</a> "
+"bölimiga qarang."
+
+#: part/pageview.cpp:5666 part/pageview.cpp:5678
+#, kde-format
+msgid "No certificates found"
+msgstr "Sertifikatlar topilmadi"
+
+#: part/pageview.cpp:5676
+#, kde-format
+msgid ""
+"There are no available signing certificates.<br/>For more information, "
+"please see the section about <a href=\"%1\">Adding Digital Signatures</a> in "
+"the manual."
+msgstr ""
+"Mavjud imzolaş sertifikatlari yöq.<br/>Batafsil maʼlumot oliş uçun "
+"qöllanmadagi <a href=\"%1\">Raqamli imzolarni qöşiş</a> bölimiga qarang."
+
+#: part/pageview.cpp:5699
+#, kde-format
+msgid "You have unsaved changes. Please save the document before signing it."
+msgstr ""
+"Sizda saqlanmagan özgarişlar mavjud. Hujjatni imzolaşdan oldin uni saqlang."
+
+#: part/pageview.cpp:5722
+#, kde-format
+msgid "Draw a rectangle to insert the signature field"
+msgstr "Imzo maydonini qöyiş uçun töğri törtburçak çizing"
+
+#: part/pageview.cpp:5872
+#, kde-format
+msgid "Draw a rectangle around the page area you wish to keep visible"
+msgstr ""
+"Körinib turişini xohlagan sahifa hududi atrofida töğri törtburçak çizing"
+
+#: part/pageviewannotator.cpp:262
+#, kde-format
+msgid "New Text Note"
+msgstr "Yangi matnli eslatma"
+
+#: part/pageviewannotator.cpp:262
+#, kde-format
+msgid "Text of the new note:"
+msgstr "Yangi eslatma matni:"
+
+#: part/pageviewannotator.cpp:408
+#, kde-format
+msgid ""
+"Signed by: %1\n"
+"\n"
+"Date: %2"
+msgstr ""
+"Imzolovçi: %1\n"
+"\n"
+"Sana: %2"
+
+#: part/pageviewannotator.cpp:1193
+#, kde-format
+msgid "Author name"
+msgstr "Muallif nomi"
+
+#: part/pageviewannotator.cpp:1193
+#, kde-format
+msgid "Author name for the annotation:"
+msgstr "Izoh uçun muallif nomi:"
+
+#: part/pageviewannotator.cpp:1254
+#, kde-format
+msgctxt "Annotation tool"
+msgid "Draw an ellipse (drag to select a zone)"
+msgstr "Ellips çiziş (hududni tanlaş uçun torting)"
+
+#: part/pageviewannotator.cpp:1256
+#, kde-format
+msgctxt "Annotation tool"
+msgid "Highlight text"
+msgstr "Matnni ajratib körsatiş"
+
+#: part/pageviewannotator.cpp:1258
+#, kde-format
+msgctxt "Annotation tool"
+msgid "Draw a freehand line"
+msgstr "Erkin çiziq çiziş"
+
+#: part/pageviewannotator.cpp:1260
+#, kde-format
+msgctxt "Annotation tool"
+msgid "Inline Text Annotation (drag to select a zone)"
+msgstr "Matn içi izohi (hududni tanlaş uçun torting)"
+
+#: part/pageviewannotator.cpp:1262
+#, kde-format
+msgctxt "Annotation tool"
+msgid "Put a pop-up note"
+msgstr "Qalqib çiquvçi eslatma qöyiş"
+
+#: part/pageviewannotator.cpp:1264
+#, kde-format
+msgctxt "Annotation tool"
+msgid "Draw a polygon (click on the first point to close it)"
+msgstr "Köpburçak çiziş (yopiş uçun birinçi nuqtaga bosing)"
+
+#: part/pageviewannotator.cpp:1266
+#, kde-format
+msgctxt "Annotation tool"
+msgid "Draw a rectangle"
+msgstr "Töğri törtburçak çiziş"
+
+#: part/pageviewannotator.cpp:1268
+#, kde-format
+msgctxt "Annotation tool"
+msgid "Squiggle text"
+msgstr "Matn tagiga tölqinli çiziş"
+
+#: part/pageviewannotator.cpp:1270
+#, kde-format
+msgctxt "Annotation tool"
+msgid "Put a stamp symbol"
+msgstr "Muhr belgisini qöyiş"
+
+#: part/pageviewannotator.cpp:1272
+#, kde-format
+msgctxt "Annotation tool"
+msgid "Draw a straight line"
+msgstr "Töğri çiziq çiziş"
+
+#: part/pageviewannotator.cpp:1274
+#, kde-format
+msgctxt "Annotation tool"
+msgid "Strike out text"
+msgstr "Matn ustidan çiziş"
+
+#: part/pageviewannotator.cpp:1276
+#, kde-format
+msgctxt "Annotation tool"
+msgid "Underline text"
+msgstr "Matn tagiga çiziş"
+
+#: part/pageviewannotator.cpp:1278
+#, kde-format
+msgctxt "Annotation tool"
+msgid "Typewriter Annotation (drag to select a zone)"
+msgstr "Yozuv maşinkasi izohi (hududni tanlaş uçun torting)"
+
+#: part/pageviewannotator.cpp:1337
+#, kde-format
+msgid "Highlighter"
+msgstr "Marker (Ajratib körsatuvçi)"
+
+#: part/pageviewannotator.cpp:1634
+#, kde-format
+msgid "Add favorite annotation"
+msgstr "Sevimli izohni qöşiş"
+
+#: part/pageviewannotator.cpp:1634
+#, kde-format
+msgid "Custom annotation name:"
+msgstr "Maxsus izoh nomi:"
+
+#. i18n: ectx: Menu (file)
+#: part/part-viewermode.rc:6 part/part.rc:5
+#, kde-format
+msgid "&File"
+msgstr "&Fayl"
+
+#. i18n: ectx: Menu (settings)
+#: part/part-viewermode.rc:10 part/part.rc:93
+#, kde-format
+msgid "&Settings"
+msgstr "&Moslamalar"
+
+#. i18n: ectx: Menu (help)
+#: part/part-viewermode.rc:15 part/part.rc:100
+#, kde-format
+msgid "&Help"
+msgstr "&Yordam"
+
+#. i18n: ectx: Menu (view_orientation)
+#: part/part-viewermode.rc:32 part/part.rc:46
+#, kde-format
+msgid "&Orientation"
+msgstr "&Yönaliş"
+
+#. i18n: ectx: Menu (bookmarks)
+#. i18n: ectx: Menu (okular_bookmarks)
+#: part/part-viewermode.rc:50 part/part.rc:67
+#, kde-format
+msgid "&Bookmarks"
+msgstr "&Xatçöplar"
+
+#. i18n: ectx: ToolBar (OkularViewerToolBar)
+#: part/part-viewermode.rc:63
+#, kde-format
+msgid "Viewer Toolbar"
+msgstr "Köruvçi asboblar paneli"
+
+#: part/part.cpp:407 part/thumbnaillist.cpp:46
+#, kde-format
+msgid "Thumbnails"
+msgstr "Eskizlar"
+
+#: part/part.cpp:413 part/preferencesdialog.cpp:50 part/side_reviews.cpp:97
+#, kde-format
+msgid "Annotations"
+msgstr "Izohlar"
+
+#: part/part.cpp:437
+#, kde-format
+msgid ""
+"This document contains annotations or form data that were saved internally "
+"by a previous Okular version. Internal storage is <b>no longer supported</b>."
+"<br/>Please save to a file in order to move them if you want to continue to "
+"edit the document."
+msgstr ""
+"Uşbu hujjatda avvalgi Okular versiyasi tomonidan içki saqlangan izohlar yoki "
+"şakl maʼlumotlari mavjud. Içki xotira <b>endi qöllab-quvvatlanmaydi</b>.<br/"
+">Agar hujjatni tahrirlaşni davom ettirmoqçi bölsangiz, ularni köçiriş uçun "
+"faylga saqlang."
+
+#: part/part.cpp:445
+#, kde-format
+msgid ""
+"This document has embedded files. <a href=\"okular:/embeddedfiles\">Click "
+"here to see them</a> or go to File -> Embedded Files."
+msgstr ""
+"Uşbu hujjatda içiga joylangan fayllar mavjud. <a href=\"okular:/embeddedfiles"
+"\">Ularni köriş uçun bu yerga bosing</a> yoki Fayl -> Içiga joylangan "
+"fayllar menyusiga öting."
+
+#: part/part.cpp:469
+#, kde-format
+msgctxt "This is a normal pdf feature, but can be abused by hostile parties"
+msgid ""
+"This document has elements that might be hidden or shown differently when "
+"printed. For important documents, please verify both."
+msgstr ""
+"Uşbu hujjatda çop etilganda yaşirin bölişi yoki boşqaça körinişi mumkin "
+"bölgan elementlar mavjud. Muhim hujjatlar uçun ikkalasini ham tekşiring."
+
+#: part/part.cpp:480
+#, kde-format
+msgid ""
+"Signing in progress. You can adjust the position and size of the signature"
+msgstr ""
+"Imzolaş davom etmoqda. Imzoning joylaşuvi va ölçamini moslaştirişingiz mumkin"
+
+#: part/part.cpp:482
+#, kde-format
+msgctxt "@action:button finish the signing process"
+msgid "Finish Signing"
+msgstr "Imzolaşni yakunlaş"
+
+#: part/part.cpp:652
+#, kde-format
+msgctxt "Previous page"
+msgid "Previous"
+msgstr "Oldingi"
+
+#: part/part.cpp:653
+#, kde-format
+msgid "Go back to the Previous Page"
+msgstr "Oldingi sahifaga qaytiş"
+
+#: part/part.cpp:654
+#, kde-format
+msgid "Moves to the previous page of the document"
+msgstr "Hujjatning oldingi sahifasiga ötadi"
+
+#: part/part.cpp:661
+#, kde-format
+msgctxt "Next page"
+msgid "Next"
+msgstr "Keyingi"
+
+#: part/part.cpp:662
+#, kde-format
+msgid "Advance to the Next Page"
+msgstr "Keyingi sahifaga ötiş"
+
+#: part/part.cpp:663
+#, kde-format
+msgid "Moves to the next page of the document"
+msgstr "Hujjatning keyingi sahifasiga ötadi"
+
+#: part/part.cpp:671
+#, kde-format
+msgid "Beginning of the document"
+msgstr "Hujjatning boşi"
+
+#: part/part.cpp:672
+#, kde-format
+msgid "Moves to the beginning of the document"
+msgstr "Hujjatning boşiga ötadi"
+
+#: part/part.cpp:676
+#, kde-format
+msgid "End of the document"
+msgstr "Hujjatning oxiri"
+
+#: part/part.cpp:677
+#, kde-format
+msgid "Moves to the end of the document"
+msgstr "Hujjatning oxiriga ötadi"
+
+#: part/part.cpp:691
+#, kde-format
+msgid "Rename the current bookmark"
+msgstr "Joriy xatçöp nomini özgartiriş"
+
+#: part/part.cpp:695
+#, kde-format
+msgid "Previous Bookmark"
+msgstr "Oldingi xatçöp"
+
+#: part/part.cpp:697
+#, kde-format
+msgid "Go to the previous bookmark"
+msgstr "Oldingi xatçöpga ötiş"
+
+#: part/part.cpp:701
+#, kde-format
+msgid "Next Bookmark"
+msgstr "Keyingi xatçöp"
+
+#: part/part.cpp:703
+#, kde-format
+msgid "Go to the next bookmark"
+msgstr "Keyingi xatçöpga ötiş"
+
+#: part/part.cpp:733
+#, kde-format
+msgid "Configure Okular…"
+msgstr "Okular sozlamalari…"
+
+#: part/part.cpp:736
+#, kde-format
+msgid "Configure Viewer…"
+msgstr "Köruvçi sozlamalari…"
+
+#: part/part.cpp:772
+#, kde-format
+msgid "About Backend"
+msgstr "Bekend haqida"
+
+#: part/part.cpp:777
+#, kde-format
+msgid "Reloa&d"
+msgstr "&Qaytadan yuklaş"
+
+#: part/part.cpp:779
+#, kde-format
+msgid "Reload the current document from disk."
+msgstr "Joriy hujjatni diskdan qayta yuklaş."
+
+#: part/part.cpp:785
+#, kde-format
+msgid "Close &Find Bar"
+msgstr "&Qidiruv panelini yopiş"
+
+#: part/part.cpp:790
+#, kde-format
+msgid "Page Number"
+msgstr "Sahifa raqami"
+
+#: part/part.cpp:794
+#, kde-format
+msgctxt "@action"
+msgid "Configure Color Modes…"
+msgstr "Rang rejimlarini sozlaş…"
+
+#: part/part.cpp:834 part/part.cpp:3236
+#, kde-format
+msgid "Paste Annotation"
+msgstr "Izohni qöyiş"
+
+#: part/part.cpp:852
+#, kde-format
+msgid "Select All Text on Current Page"
+msgstr "Joriy sahifadagi barça matnni tanlaş"
+
+#: part/part.cpp:865
+#, kde-format
+msgid "Show S&idebar"
+msgstr "&Yon panelni körsatiş"
+
+#: part/part.cpp:874
+#, kde-format
+msgid "Show &Page Bar"
+msgstr "&Sahifalar panelini körsatiş"
+
+#: part/part.cpp:880
+#, kde-format
+msgid "Show &Signatures Panel"
+msgstr "&Imzolar panelini körsatiş"
+
+#: part/part.cpp:891
+#, kde-format
+msgid "&Embedded Files"
+msgstr "&Içiga joylangan fayllar"
+
+#: part/part.cpp:897
+#, kde-format
+msgid "E&xport As"
+msgstr "Şu sifatida &eksport qiliş"
+
+#: part/part.cpp:914
+#, kde-format
+msgid "S&hare"
+msgstr "&Ulaşiş"
+
+#: part/part.cpp:923
+#, kde-format
+msgid "P&resentation"
+msgstr "&Taqdimot"
+
+#: part/part.cpp:930
+#, kde-format
+msgid "Open Con&taining Folder"
+msgstr "Fayl joylaşgan &jildni oçiş"
+
+#: part/part.cpp:944
+#, kde-format
+msgid "&Import PostScript as PDF…"
+msgstr "PostScript-ni PDF sifatida &import qiliş…"
+
+#: part/part.cpp:948
+#, kde-format
+msgid "Switch Blackscreen Mode"
+msgstr "Qora ekran rejimiga ötiş"
+
+#: part/part.cpp:956
+#, kde-format
+msgid "Erase Drawing"
+msgstr "Çizmani öçiriş"
+
+#: part/part.cpp:961
+#, kde-format
+msgid "Configure Annotations…"
+msgstr "Izohlarni sozlaş…"
+
+#: part/part.cpp:966
+#, kde-format
+msgid "Play/Pause Presentation"
+msgstr "Taqdimotni ijro etiş/vaqtinça töxtatiş"
+
+#: part/part.cpp:1118
+#, kde-format
+msgid ""
+"You have just modified the open document, but this kind of document can not "
+"be saved.\n"
+"Any modification will be lost once Okular is closed."
+msgstr ""
+"Siz hozirgina oçiq hujjatni özgartirdingiz, lekin bunday turdagi hujjatni "
+"saqlab bölmaydi.\n"
+"Okular yopilgandan söng barça özgartirişlar yöqoladi."
+
+#: part/part.cpp:1119
+#, kde-format
+msgid "Document can't be saved"
+msgstr "Hujjatni saqlab bölmaydi"
+
+#: part/part.cpp:1148
+#, kde-format
+msgid "Could not open '%1' (%2) "
+msgstr "'%1' (%2) ni oçib bölmadi "
+
+#: part/part.cpp:1201
+#, kde-format
+msgid "The loading of %1 has been canceled."
+msgstr "%1 yuklanişi bekor qilindi."
+
+#: part/part.cpp:1217
+#, kde-format
+msgid "Could not open %1. Reason: %2"
+msgstr "%1 ni oçib bölmadi. Sababi: %2"
+
+#: part/part.cpp:1311
+#, kde-format
+msgid ""
+"The program \"ps2pdf\" was not found, so Okular can not import PS files "
+"using it."
+msgstr ""
+"\"ps2pdf\" dasturi topilmadi, şuning uçun Okular uning yordamida PS "
+"fayllarini import qila olmaydi."
+
+#: part/part.cpp:1311
+#, kde-format
+msgid "ps2pdf not found"
+msgstr "ps2pdf topilmadi"
+
+#: part/part.cpp:1316
+#, kde-format
+msgid "PostScript files (%1)"
+msgstr "PostScript fayllari (%1)"
+
+#: part/part.cpp:1331
+#, kde-format
+msgid "Importing PS file as PDF (this may take a while)…"
+msgstr "PS fayli PDF sifatida import qilinmoqda (bu biroz vaqt olişi mumkin)…"
+
+#: part/part.cpp:1463
+#, kde-format
+msgctxt "%1 is filename of the file to open"
+msgid "Please enter the password to read the document: %1"
+msgstr "Hujjatni öqiş uçun parolni kiriting: %1"
+
+#: part/part.cpp:1465
+#, kde-format
+msgctxt "%1 is filename of the file to open"
+msgid "Incorrect password. Try again: %1"
+msgstr "Notöğri parol. Qayta urinib köring: %1"
+
+#: part/part.cpp:1476
+#, kde-format
+msgid "Document Password"
+msgstr "Hujjat paroli"
+
+#: part/part.cpp:1599
+#, kde-format
+msgid "This document has XFA forms, which are currently <b>unsupported</b>."
+msgstr ""
+"Uşbu hujjatda hozirda <b>qöllab-quvvatlanmaydigan</b> XFA şakllari mavjud."
+
+#: part/part.cpp:1606
+#, kde-format
+msgid ""
+"This document has forms. Click on the button to interact with them, or use "
+"View -> Show Forms."
+msgstr ""
+"Uşbu hujjatda şakllar (formalar) mavjud. Ular bilan işlaş uçun tugmani "
+"bosing yoki Köriş -> Şakllarni körsatiş menyusidan foydalaning."
+
+#: part/part.cpp:1623
+#, kde-format
+msgid ""
+"All editing and interactive features for this document are disabled. Please "
+"save a copy and reopen to edit this document."
+msgstr ""
+"Uşbu hujjat uçun barça tahrirlaş va interaktiv imkoniyatlar öçirilgan. "
+"Hujjatni tahrirlaş uçun uning nusxasini saqlang va qayta oçing."
+
+#: part/part.cpp:1755
+#, kde-format
+msgid ""
+"This document wants to be shown full screen.\n"
+"Leave normal mode and enter presentation mode?"
+msgstr ""
+"Uşbu hujjat töliq ekranda körsatilişini xohlaydi.\n"
+"Oddiy rejimdan çiqib, taqdimot rejimiga ötasizmi?"
+
+#: part/part.cpp:1757
+#, kde-format
+msgid "Request to Change Viewing Mode"
+msgstr "Köriş rejimini özgartiriş sörovi"
+
+#: part/part.cpp:1758
+#, kde-format
+msgid "Enter Presentation Mode"
+msgstr "Taqdimot rejimiga ötiş"
+
+#: part/part.cpp:1759
+#, kde-format
+msgid "Deny Request"
+msgstr "Sörovni rad etiş"
+
+#: part/part.cpp:1849
+#, kde-format
+msgid "Could not open %1. %2"
+msgstr "%1 ni oçib bölmadi. %2"
+
+#: part/part.cpp:1879
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"The file <filename>%1</filename> has unsaved changes but has been modified "
+"by another program. Reloading it will replace the unsaved changes with the "
+"changes made in the other program.<nl/><nl/>Do you want to continue "
+"reloading the file?"
+msgstr ""
+"<filename>%1</filename> faylida saqlanmagan özgarişlar bor, lekin u boşqa "
+"dastur tomonidan özgartirilgan. Uni qayta yuklaş saqlanmagan özgarişlarni "
+"boşqa dasturda qilingan özgarişlar bilan almaştiradi.<nl/><nl/>Faylni qayta "
+"yuklaşni davom ettirişni xohlaysizmi?"
+
+#: part/part.cpp:1883 part/part.cpp:1893
+#, kde-format
+msgid "File Changed"
+msgstr "Fayl özgardi"
+
+#: part/part.cpp:1884
+#, kde-format
+msgid "Continue Reloading"
+msgstr "Qayta yuklaşni davom ettiriş"
+
+#: part/part.cpp:1885
+#, kde-format
+msgid "Abort Reloading"
+msgstr "Qayta yuklaşni töxtatiş"
+
+#: part/part.cpp:1889
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"The file <filename>%1</filename> has unsaved changes but has been modified "
+"by another program. Closing it will replace the unsaved changes with the "
+"changes made in the other program.<nl/><nl/>Do you want to continue closing "
+"the file?"
+msgstr ""
+"<filename>%1</filename> faylida saqlanmagan özgarişlar bor, lekin u boşqa "
+"dastur tomonidan özgartirilgan. Uni yopiş saqlanmagan özgarişlarni boşqa "
+"dasturda qilingan özgarişlar bilan almaştiradi.<nl/><nl/>Faylni yopişni "
+"davom ettirişni xohlaysizmi?"
+
+#: part/part.cpp:1894
+#, kde-format
+msgid "Continue Closing"
+msgstr "Yopişni davom ettiriş"
+
+#: part/part.cpp:1895
+#, kde-format
+msgid "Abort Closing"
+msgstr "Yopişni töxtatiş"
+
+#: part/part.cpp:1902
+#, kde-format
+msgid "Do you want to save your changes to \"%1\" or discard them?"
+msgstr ""
+"\"%1\" faylidagi özgarişlarni saqlaşni xohlaysizmi yoki ularni rad etasizmi?"
+
+#: part/part.cpp:1902
+#, kde-format
+msgid "Close Document"
+msgstr "Hujjatni yopiş"
+
+#: part/part.cpp:2037
+#, kde-format
+msgid ""
+"This link points to a close document action that does not work when using "
+"the embedded viewer."
+msgstr ""
+"Uşbu havola içki örnatilgan köruvçidan foydalanilganda işlamaydigan hujjatni "
+"yopiş amaliga işora qiladi."
+
+#: part/part.cpp:2043
+#, kde-format
+msgid ""
+"This link points to a quit application action that does not work when using "
+"the embedded viewer."
+msgstr ""
+"Uşbu havola içki örnatilgan köruvçidan foydalanilganda işlamaydigan "
+"dasturdan çiqiş amaliga işora qiladi."
+
+#: part/part.cpp:2135 part/part.cpp:2155
+#, kde-format
+msgid "Reloading the document…"
+msgstr "Hujjat qayta yuklanmoqda…"
+
+#: part/part.cpp:2324 part/toc.cpp:36
+#, kde-format
+msgid "Contents"
+msgstr "Mundarija"
+
+#: part/part.cpp:2353 part/signaturepanel.cpp:45
+#, kde-format
+msgid "Signatures"
+msgstr "Imzolar"
+
+#: part/part.cpp:2380
+#, kde-format
+msgid "Go to Page"
+msgstr "Sahifaga ötiş"
+
+#: part/part.cpp:2403
+#, kde-format
+msgid "&Page:"
+msgstr "&Sahifa:"
+
+#: part/part.cpp:2496
+#, kde-format
+msgid "Enter the new name of the bookmark:"
+msgstr "Xatçöpning yangi nomini kiriting:"
+
+#: part/part.cpp:2542
+#, kde-format
+msgid "Rename this Bookmark"
+msgstr "Uşbu xatçöp nomini özgartiriş"
+
+#: part/part.cpp:2545
+#, kde-format
+msgid "Remove this Bookmark"
+msgstr "Uşbu xatçöpni olib taşlaş"
+
+#: part/part.cpp:2631 part/part.cpp:2632 part/part.cpp:3586
+#: part/signaturepartutils.cpp:321
+#, kde-format
+msgctxt "File type name and pattern"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: part/part.cpp:2639 part/revisionviewer.cpp:44
+#, kde-format
+msgid "Save As"
+msgstr "Boşqaça saqlaş"
+
+#: part/part.cpp:2656
+#, kde-format
+msgid ""
+"You have chosen to save an Okular Archive without the file name ending with "
+"the '%1' extension. That is not allowed, do you want to choose a new name?"
+msgstr ""
+"Siz Okular arxivini '%1' kengaytmasi bilan tugamaydigan fayl nomi bilan "
+"saqlaşni tanladingiz. Bunga ruxsat berilmaydi, yangi nom tanlaşni "
+"xohlaysizmi?"
+
+#: part/part.cpp:2657
+#, kde-format
+msgid "Unsupported extension"
+msgstr "Qöllab-quvvatlanmaydigan kengaytma"
+
+#: part/part.cpp:2658
+#, kde-format
+msgctxt "@action:button"
+msgid "Choose New Name"
+msgstr "Yangi nom tanlaş"
+
+#: part/part.cpp:2701
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"The file <filename>%1</filename> has been modified by another program. If "
+"you save now, any changes made in the other program will be lost. Are you "
+"sure you want to continue?"
+msgstr ""
+"<filename>%1</filename> fayli boşqa dastur tomonidan özgartirilgan. Agar "
+"hozir saqlasangiz, boşqa dasturda qilingan barça özgarişlar yöqoladi. Davom "
+"etişga işonçingiz komilmi?"
+
+#: part/part.cpp:2704 part/part.cpp:2723 part/part.cpp:2775
+#, kde-format
+msgid "Save - Warning"
+msgstr "Saqlaş - Ogohlantiriş"
+
+#: part/part.cpp:2706
+#, kde-format
+msgid "Save a Copy Elsewhere"
+msgstr "Nusxasini boşqa joyga saqlaş"
+
+#: part/part.cpp:2722
+#, kde-format
+msgid ""
+"The current document is protected with a password.<br />In order to save, "
+"the file needs to be reloaded. You will be asked for the password again and "
+"your undo/redo history will be lost.<br />Do you want to continue?"
+msgstr ""
+"Joriy hujjat parol bilan himoyalangan.<br />Saqlaş uçun faylni qayta yuklaş "
+"kerak. Sizdan parol qayta söraladi va bekor qiliş/qayta bajariş tarixi "
+"yöqoladi.<br />Davom etişni xohlaysizmi?"
+
+#: part/part.cpp:2749
+#, kde-format
+msgid "Could not open the temporary file for saving."
+msgstr "Saqlaş uçun vaqtinçalik faylni oçib bölmadi."
+
+#: part/part.cpp:2762
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Could not overwrite <filename>%1</filename> because that file is read-only. "
+"Try saving to another location or changing that file's permissions."
+msgstr ""
+"<filename>%1</filename> fayli faqat öqiş uçun bölganligi sababli uning "
+"ustiga yozib bölmadi. Boşqa joyga saqlab köring yoki fayl ruxsatlarini "
+"özgartiring."
+
+#: part/part.cpp:2774
+#, kde-format
+msgid ""
+"After saving, the current document format requires the file to be reloaded. "
+"Your undo/redo history will be lost.<br />Do you want to continue?"
+msgstr ""
+"Saqlangandan söng, joriy hujjat formati faylni qayta yuklaşni talab qiladi. "
+"Bekor qiliş/qayta bajariş tarixi yöqoladi.<br />Davom etişni xohlaysizmi?"
+
+#: part/part.cpp:2789 part/part.cpp:2858 part/part.cpp:2879 part/part.cpp:3634
+#, kde-format
+msgid "File could not be saved in '%1'. Try to save it to another location."
+msgstr "Faylni '%1' içiga saqlab bölmadi. Uni boşqa joyga saqlab köring."
+
+#: part/part.cpp:2802
+#, kde-format
+msgid "Filled form contents"
+msgstr "Töldirilgan şakl maʼlumotlari"
+
+#: part/part.cpp:2805
+#, kde-format
+msgid "User annotations"
+msgstr "Foydalanuvçi izohlari"
+
+#: part/part.cpp:2810
+#, kde-format
+msgid ""
+"You are about to save changes, but the current file format does not support "
+"saving the following elements. Please use the <i>Okular document archive</i> "
+"format to preserve them."
+msgstr ""
+"Siz özgarişlarni saqlamoqçisiz, biroq joriy fayl formati quyidagi "
+"elementlarni saqlaşni qöllab-quvvatlamaydi. Ularni saqlab qoliş uçun "
+"<i>Okular hujjat arxivi</i> formatidan foydalaning."
+
+#: part/part.cpp:2814 part/part.cpp:2836
+#, kde-format
+msgid "Warning"
+msgstr "Ogohlantiriş"
+
+#: part/part.cpp:2815 part/part.cpp:2837
+#, kde-format
+msgid "Save as Okular document archive…"
+msgstr "Okular hujjat arxivi sifatida saqlaş…"
+
+#: part/part.cpp:2827
+#, kde-format
+msgid ""
+"You are about to save changes, but the current file format does not support "
+"saving the following elements. Please use the <i>Okular document archive</i> "
+"format to preserve them. Click <i>Continue</i> to save the document and "
+"discard these elements."
+msgstr ""
+"Siz özgarişlarni saqlamoqçisiz, biroq joriy fayl formati quyidagi "
+"elementlarni saqlaşni qöllab-quvvatlamaydi. Ularni saqlab qoliş uçun "
+"<i>Okular hujjat arxivi</i> formatidan foydalaning. Hujjatni saqlaş va uşbu "
+"elementlardan voz keçiş uçun <i>Davom etiş</i> tugmasini bosing."
+
+#: part/part.cpp:2830
+#, kde-format
+msgid ""
+"You are about to save changes, but the current file format does not support "
+"saving the following elements. Please use the <i>Okular document archive</i> "
+"format to preserve them. Click <i>Continue</i> to save, but you will lose "
+"these elements as well as the undo/redo history."
+msgstr ""
+"Siz özgarişlarni saqlamoqçisiz, biroq joriy fayl formati quyidagi "
+"elementlarni saqlaşni qöllab-quvvatlamaydi. Ularni saqlab qoliş uçun "
+"<i>Okular hujjat arxivi</i> formatidan foydalaning. Saqlaş uçun <i>Davom "
+"etiş</i> tugmasini bosing, ammo uşbu elementlar hamda bekor qiliş/qayta "
+"bajariş tarixi yöqoladi."
+
+#: part/part.cpp:2832
+#, kde-format
+msgid "Continue"
+msgstr "Davom etiş"
+
+#: part/part.cpp:2832
+#, kde-format
+msgid "Continue losing changes"
+msgstr "Özgarişlarni yöqotib davom etiş"
+
+#: part/part.cpp:2860
+#, kde-format
+msgid "File could not be saved in '%1'. %2"
+msgstr "Faylni '%1' içiga saqlab bölmadi. %2"
+
+#: part/part.cpp:2899
+#, kde-format
+msgid ""
+"Okular cannot copy %1 to the specified location.\n"
+"\n"
+"The document does not exist anymore."
+msgstr ""
+"Okular %1 ni körsatilgan joyga nusxalay olmaydi.\n"
+"\n"
+"Hujjat endi mavjud emas."
+
+#: part/part.cpp:2935
+#, kde-format
+msgid ""
+"File could not be saved in '%1'. Error: '%2'. Try to save it to another "
+"location."
+msgstr ""
+"Faylni '%1' içiga saqlab bölmadi. Xatolik: '%2'. Uni boşqa joyga saqlab "
+"köring."
+
+#: part/part.cpp:3206
+#, kde-format
+msgid "Expand Whole Section"
+msgstr "Butun bölimni yoyiş"
+
+#: part/part.cpp:3207
+#, kde-format
+msgid "Collapse Whole Section"
+msgstr "Butun bölimni yiğib qöyiş"
+
+#: part/part.cpp:3223
+#, kde-format
+msgid "Sync Thumbnail with Page"
+msgstr "Miniatyurani sahifa bilan sinxronlaş"
+
+#: part/part.cpp:3255
+#, kde-format
+msgid "Tools"
+msgstr "Asboblar"
+
+#: part/part.cpp:3443
+#, kde-format
+msgctxt "@action:inmenu menu that contains actions to control text to speach"
+msgid "Speak"
+msgstr "Ovoz çiqarib öqiş"
+
+#: part/part.cpp:3598
+#, kde-format
+msgid "Invalid options have been received."
+msgstr "Yaroqsiz parametrlar qabul qilindi."
+
+#: part/part.cpp:3672
+#, kde-format
+msgctxt "@title:window"
+msgid "Print"
+msgstr "Bosib çiqariş"
+
+#: part/part.cpp:3729
+#, kde-format
+msgid "Printing this document is not allowed."
+msgstr "Uşbu hujjatni çop etişga ruxsat berilmagan."
+
+#: part/part.cpp:3742
+#, kde-format
+msgid ""
+"Could not print the document. Unknown error. Please report to bugs.kde.org"
+msgstr ""
+"Hujjatni çop etib bölmadi. Nomaʼlum xatolik. Iltimos, bugs.kde.org saytiga "
+"xabar bering"
+
+#: part/part.cpp:3744
+#, kde-format
+msgid ""
+"Could not print the document. Detailed error is \"%1\". Please report to "
+"bugs.kde.org"
+msgstr ""
+"Hujjatni çop etib bölmadi. Batafsil xatolik: \"%1\". Iltimos, bugs.kde.org "
+"saytiga xabar bering"
+
+#: part/part.cpp:3834
+#, kde-format
+msgid "Go to the place you were before"
+msgstr "Avvalgi joyga qaytiş"
+
+#: part/part.cpp:3838
+#, kde-format
+msgid "Go to the place you were after"
+msgstr "Keyingi joyga ötiş"
+
+#: part/part.cpp:3863
+#, kde-format
+msgid ""
+"<qt><strong>File Error!</strong> Could not create temporary file "
+"<nobr><strong>%1</strong></nobr>.</qt>"
+msgstr ""
+"<qt><strong>Fayl xatoligi!</strong> <nobr><strong>%1</strong></nobr> "
+"vaqtinçalik faylini yaratib bölmadi.</qt>"
+
+#: part/part.cpp:3875
+#, kde-format
+msgid ""
+"<qt><strong>File Error!</strong> Could not open the file <nobr><strong>%1</"
+"strong></nobr> for uncompression. The file will not be loaded.</qt>"
+msgstr ""
+"<qt><strong>Fayl xatoligi!</strong> Arxivdan çiqariş uçun <nobr><strong>%1</"
+"strong></nobr> faylini oçib bölmadi. Fayl yuklanmaydi.</qt>"
+
+#: part/part.cpp:3879
+#, kde-format
+msgid ""
+"<qt>This error typically occurs if you do not have enough permissions to "
+"read the file. You can check ownership and permissions if you right-click on "
+"the file in the Dolphin file manager, then choose the 'Properties' option, "
+"and select 'Permissions' tab in the opened window.</qt>"
+msgstr ""
+"<qt>Uşbu xatolik odatda faylni öqiş uçun yetarli ruxsatga ega bölmasangiz "
+"yuz beradi. Dolphin fayl boşqaruvçisida fayl ustiga siçqonçaning öng "
+"tugmasini bosib, 'Xossalar' bandini tanlab va oçilgan oynada 'Ruxsatlar' "
+"varaqasiga ötib egalik huquqi va ruxsatlarni tekşirişingiz mumkin.</qt>"
+
+#: part/part.cpp:3901
+#, kde-format
+msgid ""
+"<qt><strong>File Error!</strong> Could not uncompress the file <nobr><strong>"
+"%1</strong></nobr>. The file will not be loaded.</qt>"
+msgstr ""
+"<qt><strong>Fayl xatoligi!</strong> <nobr><strong>%1</strong></nobr> faylini "
+"arxivdan çiqarib bölmadi. Fayl yuklanmaydi.</qt>"
+
+#: part/part.cpp:3905
+#, kde-format
+msgid ""
+"<qt>This error typically occurs if the file is corrupt. If you want to be "
+"sure, try to decompress the file manually using command-line tools.</qt>"
+msgstr ""
+"<qt>Uşbu xatolik odatda fayl buzilgan bölsa yuz beradi. Işonç hosil qiliş "
+"uçun buyruq satri vositalari yordamida faylni qölda arxivdan çiqarib köring."
+"</qt>"
+
+#: part/part.cpp:3931
+#, kde-format
+msgid "No Bookmarks"
+msgstr "Xatçöplar yöq"
+
+#: part/part.cpp:4002
+#, kde-format
+msgid "There was a problem sharing the document: %1"
+msgstr "Hujjatni ulaşişda muammo yuz berdi: %1"
+
+#: part/part.cpp:4002 part/part.cpp:4008
+#, kde-format
+msgid "Share"
+msgstr "Ulaşiş"
+
+#: part/part.cpp:4006
+#, kde-format
+msgid "Document shared successfully"
+msgstr "Hujjat muvaffaqiyatli ulaşildi"
+
+#: part/part.cpp:4008
+#, kde-format
+msgid "You can find the shared document at: <a href=\"%1\">%1</a>"
+msgstr "Ulaşilgan hujjatni bu yerdan topişingiz mumkin: <a href=\"%1\">%1</a>"
+
+#. i18n: ectx: Menu (edit)
+#: part/part.rc:19
+#, kde-format
+msgid "&Edit"
+msgstr "&Tahrirlaş"
+
+#. i18n: ectx: Menu (view)
+#: part/part.rc:34
+#, kde-format
+msgid "&View"
+msgstr "&Köriniş"
+
+#. i18n: ectx: Menu (go)
+#: part/part.rc:55
+#, kde-format
+msgid "&Go"
+msgstr "&Ötiş"
+
+#. i18n: ectx: Menu (tools)
+#: part/part.rc:75
+#, kde-format
+msgid "&Tools"
+msgstr "&Asboblar"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: part/part.rc:104 shell/shell.rc:24
+#, kde-format
+msgid "Main Toolbar"
+msgstr "Asosiy asboblar paneli"
+
+#. i18n: ectx: ToolBar (annotationToolBar)
+#: part/part.rc:125
+#, kde-format
+msgid "Annotation Toolbar"
+msgstr "Izohlar paneli"
+
+#. i18n: ectx: ToolBar (quickAnnotationToolBar)
+#: part/part.rc:149
+#, kde-format
+msgid "Quick Annotation Toolbar"
+msgstr "Tezkor izohlar paneli"
+
+#: part/preferencesdialog.cpp:41
+#, kde-format
+msgid "General Options"
+msgstr "Umumiy parametrlar"
+
+#: part/preferencesdialog.cpp:42
+#, kde-format
+msgid "Accessibility"
+msgstr "Maxsus imkoniyatlar"
+
+#: part/preferencesdialog.cpp:42
+#, kde-format
+msgid "Accessibility Reading Aids"
+msgstr "Öqiş uçun maxsus imkoniyatlar"
+
+#: part/preferencesdialog.cpp:43
+#, kde-format
+msgid "Performance"
+msgstr "Yuqori unumdorlik"
+
+#: part/preferencesdialog.cpp:43
+#, kde-format
+msgid "Performance Tuning"
+msgstr "Unumdorlikni sozlaş"
+
+#: part/preferencesdialog.cpp:45
+#, kde-format
+msgid "Configure Viewer"
+msgstr "Köruvçini sozlaş"
+
+#: part/preferencesdialog.cpp:49
+#, kde-format
+msgid "Presentation"
+msgstr "Taqdimot"
+
+#: part/preferencesdialog.cpp:49
+#, kde-format
+msgid "Options for Presentation Mode"
+msgstr "Taqdimot rejimi parametrlari"
+
+#: part/preferencesdialog.cpp:50
+#, kde-format
+msgid "Annotation Options"
+msgstr "Izoh parametrlari"
+
+#: part/preferencesdialog.cpp:53 part/preferencesdialog.cpp:59
+#, kde-format
+msgid "Editor"
+msgstr "Tahrirlovçi"
+
+#: part/preferencesdialog.cpp:53 part/preferencesdialog.cpp:59
+#, kde-format
+msgid "Editor Options"
+msgstr "Muharrir parametrlari"
+
+#: part/preferencesdialog.cpp:56
+#, kde-format
+msgctxt ""
+"Give the user a hint, that it enabled the option --editor-cmd together with "
+"the current value of the option."
+msgid ""
+"The editor was set by the command line to \n"
+" %1 \n"
+"If you want to use the setting, start okular without the option --editor-cmd"
+msgstr ""
+"Tahrirçi buyruq satri orqali \n"
+" %1 \n"
+" qilib belgilangan. Agar sozlamadan foydalanmoqçi bölsangiz, okular ni --"
+"editor-cmd parametrisiz işga tuşiring"
+
+#: part/presentationsearchbar.cpp:77
+#, kde-format
+msgid "Find Next"
+msgstr "Keyingisini topiş"
+
+#: part/presentationwidget.cpp:174
+#, kde-format
+msgctxt "[document title/filename] – Presentation"
+msgid "%1 – Presentation"
+msgstr "%1 – Taqdimot"
+
+#: part/presentationwidget.cpp:228
+#, kde-format
+msgid "Switch Screen"
+msgstr "Ekranni almaştiriş"
+
+#: part/presentationwidget.cpp:233
+#, kde-format
+msgctxt "%1 is the screen number (0, 1, ...)"
+msgid "Screen %1"
+msgstr "Ekran %1"
+
+#: part/presentationwidget.cpp:240
+#, kde-format
+msgid "Exit Presentation Mode"
+msgstr "Taqdimot rejimidan çiqiş"
+
+#: part/presentationwidget.cpp:407
+#, kde-format
+msgid "Title: %1"
+msgstr "Sarlavha: %1"
+
+#: part/presentationwidget.cpp:412
+#, kde-format
+msgid "Pages: %1"
+msgstr "Sahifalar: %1"
+
+#: part/presentationwidget.cpp:413
+#, kde-format
+msgid "Click to begin"
+msgstr "Boşlaş uçun bosing"
+
+#: part/presentationwidget.cpp:555
+#, kde-format
+msgctxt "For Presentation"
+msgid "Pause"
+msgstr "Pauza"
+
+#: part/presentationwidget.cpp:558
+#, kde-format
+msgctxt "For Presentation"
+msgid "Play"
+msgstr "Ijro"
+
+#: part/presentationwidget.cpp:1675
+#, kde-format
+msgid ""
+"There are two ways of exiting presentation mode, you can press either ESC "
+"key or click with the quit button that appears when placing the mouse in the "
+"top-right corner. Of course you can cycle windows (Alt+TAB by default)"
+msgstr ""
+"Taqdimot rejimidan çiqişning ikki yöli mavjud: ESC tugmasini bosişingiz yoki "
+"siçqonçani yuqori öng burçakka olib borganda paydo böladigan çiqiş tugmasini "
+"bosişingiz mumkin. Albatta, oynalar orasida almaşişingiz ham mumkin "
+"(standart Alt+TAB)"
+
+#: part/presentationwidget.cpp:1771
+#, kde-format
+msgctxt ""
+"Reason for inhibiting the screensaver activation, when the presentation mode "
+"is active"
+msgid "Giving a presentation"
+msgstr "Taqdimot ötkaziş"
+
+#: part/propertiesdialog.cpp:49
+#, kde-format
+msgid "Unknown File"
+msgstr "Nomaʼlum fayl"
+
+#: part/propertiesdialog.cpp:63
+#, kde-format
+msgid "%1 Properties"
+msgstr "%1 xossalari"
+
+#: part/propertiesdialog.cpp:104
+#, kde-format
+msgctxt "mimetype information, example: \"PDF Document (application/pdf)\""
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: part/propertiesdialog.cpp:117
+#, kde-format
+msgid "%1:"
+msgstr "%1:"
+
+#: part/propertiesdialog.cpp:124
+#, kde-format
+msgid "&Fonts"
+msgstr "&Şriftlar"
+
+#: part/propertiesdialog.cpp:145
+#, kde-format
+msgid "Reading font information…"
+msgstr "Şrift maʼlumotlari öqilmoqda…"
+
+#: part/propertiesdialog.cpp:158
+#, kde-format
+msgid "&Page Sizes"
+msgstr "&Sahifa ölçamlari"
+
+#: part/propertiesdialog.cpp:225
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "&Extract Font"
+msgstr "Şriftni &ajratib oliş"
+
+#: part/propertiesdialog.cpp:273
+#, kde-format
+msgid "Type 1"
+msgstr "Type 1"
+
+#: part/propertiesdialog.cpp:276
+#, kde-format
+msgid "Type 1C"
+msgstr "Type 1C"
+
+#: part/propertiesdialog.cpp:279
+#, kde-format
+msgctxt "OT means OpenType"
+msgid "Type 1C (OT)"
+msgstr "Type 1C (OT)"
+
+#: part/propertiesdialog.cpp:282
+#, kde-format
+msgid "Type 3"
+msgstr "Type 3"
+
+#: part/propertiesdialog.cpp:285
+#, kde-format
+msgid "TrueType"
+msgstr "TrueType"
+
+#: part/propertiesdialog.cpp:288
+#, kde-format
+msgctxt "OT means OpenType"
+msgid "TrueType (OT)"
+msgstr "TrueType (OT)"
+
+#: part/propertiesdialog.cpp:291
+#, kde-format
+msgid "CID Type 0"
+msgstr "CID Type 0"
+
+#: part/propertiesdialog.cpp:294
+#, kde-format
+msgid "CID Type 0C"
+msgstr "CID Type 0C"
+
+#: part/propertiesdialog.cpp:297
+#, kde-format
+msgctxt "OT means OpenType"
+msgid "CID Type 0C (OT)"
+msgstr "CID Type 0C (OT)"
+
+#: part/propertiesdialog.cpp:300
+#, kde-format
+msgid "CID TrueType"
+msgstr "CID TrueType"
+
+#: part/propertiesdialog.cpp:303
+#, kde-format
+msgctxt "OT means OpenType"
+msgid "CID TrueType (OT)"
+msgstr "CID TrueType (OT)"
+
+#: part/propertiesdialog.cpp:306
+#, kde-format
+msgid "TeX PK"
+msgstr "TeX PK"
+
+#: part/propertiesdialog.cpp:309
+#, kde-format
+msgid "TeX virtual"
+msgstr "TeX virtual"
+
+#: part/propertiesdialog.cpp:312
+#, kde-format
+msgid "TeX Font Metric"
+msgstr "TeX Font Metric"
+
+#: part/propertiesdialog.cpp:315
+#, kde-format
+msgid "TeX FreeType-handled"
+msgstr "TeX FreeType-handled"
+
+#: part/propertiesdialog.cpp:318
+#, kde-format
+msgctxt "Unknown font type"
+msgid "Unknown"
+msgstr "Nomalum"
+
+#: part/propertiesdialog.cpp:331
+#, kde-format
+msgid "Embedded (subset)"
+msgstr "Içiga joylangan (qism-töplam)"
+
+#: part/propertiesdialog.cpp:334
+#, kde-format
+msgid "Fully embedded"
+msgstr "Töliq içiga joylangan"
+
+#: part/propertiesdialog.cpp:344
+#, kde-format
+msgid "No"
+msgstr "Yöq"
+
+#: part/propertiesdialog.cpp:347
+#, kde-format
+msgid "Yes (subset)"
+msgstr "Ha (qism-töplam)"
+
+#: part/propertiesdialog.cpp:350
+#, kde-format
+msgid "Yes"
+msgstr "Ha"
+
+#: part/propertiesdialog.cpp:370
+#, kde-format
+msgctxt "Replacing missing font with another one"
+msgid "%1 (substituting with %2)"
+msgstr "%1 (%2 bilan almaştirilmoqda)"
+
+#: part/propertiesdialog.cpp:372
+#, kde-format
+msgctxt "font name not available (empty)"
+msgid "[n/a]"
+msgstr "[m/e]"
+
+#: part/propertiesdialog.cpp:385
+#, kde-format
+msgid "Unknown font"
+msgstr "Nomaʼlum şrift"
+
+#: part/propertiesdialog.cpp:391
+#, kde-format
+msgid "Embedded: %1"
+msgstr "Içiga joylangan: %1"
+
+#: part/propertiesdialog.cpp:427
+#, kde-format
+msgid "Type"
+msgstr "Turi"
+
+#: part/propertiesdialog.cpp:430
+#, kde-format
+msgid "File"
+msgstr "Fayl"
+
+#: part/propertiesdialog.cpp:498
+#, kde-format
+msgid "Page"
+msgstr "Sahifa"
+
+#: part/propertiesdialog.cpp:501
+#, kde-format
+msgid "Size"
+msgstr "Ölçami"
+
+#: part/revisionviewer.cpp:41
+#, kde-format
+msgid "Revision Preview"
+msgstr "Tahrirni oldindan köriş"
+
+#: part/revisionviewer.cpp:53
+#, kde-format
+msgid "Where do you want to save this revision?"
+msgstr "Uşbu tahrirni qayerga saqlamoqçisiz?"
+
+#: part/revisionviewer.cpp:56
+#, kde-format
+msgid "Could not save file %1."
+msgstr "%1 faylini saqlab bölmadi."
+
+#: part/revisionviewer.cpp:75
+#, kde-format
+msgid "Could not view revision."
+msgstr "Tahrirni körib bölmadi."
+
+#: part/searchwidget.cpp:39
+#, kde-format
+msgid "Enter at least 3 letters to filter pages"
+msgstr "Sahifalarni saralaş uçun kamida 3 ta harf kiriting"
+
+#: part/searchwidget.cpp:49
+#, kde-format
+msgid "Case Sensitive"
+msgstr "Katta-kiçik harflarni farqlaş"
+
+#: part/searchwidget.cpp:51
+#, kde-format
+msgid "Match Phrase"
+msgstr "Iborani moslaştiriş"
+
+#: part/searchwidget.cpp:52
+#, kde-format
+msgid "Match All Words"
+msgstr "Barça sözlarni moslaştiriş"
+
+#: part/searchwidget.cpp:53
+#, kde-format
+msgid "Match Any Word"
+msgstr "Istalgan sözni moslaştiriş"
+
+#: part/searchwidget.cpp:72
+#, kde-format
+msgid "Filter Options"
+msgstr "Saralaş parametrlari"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, SelectCertificateDialog)
+#: part/selectcertificatedialog.ui:14
+#, kde-format
+msgid "Certificates"
+msgstr "Sertifikatlar"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: part/selectcertificatedialog.ui:20
+#, kde-format
+msgid "Select certificate to sign with:"
+msgstr "Imzolaş uçun sertifikatni tanlang:"
+
+#. i18n: ectx: property (text), widget (QRadioButton, allCertificateOption)
+#: part/selectcertificatedialog.ui:29
+#, kde-format
+msgid "All"
+msgstr "Hammasi"
+
+#. i18n: ectx: property (text), widget (QRadioButton, qesCertificates)
+#: part/selectcertificatedialog.ui:39
+#, kde-format
+msgid "Only QES certificates"
+msgstr "Faqat QES sertifikatlari"
+
+#. i18n: ectx: property (text), widget (QRadioButton, pgpOption)
+#: part/selectcertificatedialog.ui:46
+#, kde-format
+msgctxt "@option:radio"
+msgid "Only PGP keys"
+msgstr "Faqat PGP kalitlari"
+
+#. i18n: ectx: property (text), widget (QLabel, reasonLabel)
+#: part/selectcertificatedialog.ui:70 part/signaturepropertiesdialog.cpp:71
+#, kde-format
+msgid "Reason:"
+msgstr "Sabab:"
+
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, reasonInput)
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, locationInput)
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, backgroundInput)
+#: part/selectcertificatedialog.ui:77 part/selectcertificatedialog.ui:94
+#: part/selectcertificatedialog.ui:113
+#, kde-format
+msgid "optional"
+msgstr "ixtiyoriy"
+
+#. i18n: ectx: property (text), widget (QLabel, locationLabel)
+#: part/selectcertificatedialog.ui:87 part/signaturepropertiesdialog.cpp:73
+#, kde-format
+msgid "Location:"
+msgstr "Manzil:"
+
+#. i18n: ectx: property (text), widget (QLabel, backgroundLabel)
+#: part/selectcertificatedialog.ui:104
+#, kde-format
+msgid "Background:"
+msgstr "Fon:"
+
+#. i18n: ectx: property (text), widget (QPushButton, backgroundButton)
+#: part/selectcertificatedialog.ui:123
+#, kde-format
+msgid "Choose..."
+msgstr "Tanlaş..."
+
+#. i18n: ectx: property (text), widget (QLabel, recentLabel)
+#: part/selectcertificatedialog.ui:136
+#, kde-format
+msgid "Recent backgrounds:"
+msgstr "Yaqinda işlatilgan orqa fonlar:"
+
+#. i18n: ectx: property (text), widget (QLabel, signatureTypeLabel)
+#: part/selectcertificatedialog.ui:152
+#, kde-format
+msgid "Signature Type"
+msgstr "Imzo turi"
+
+#: part/side_reviews.cpp:64
+#, kde-format
+msgid ""
+"<div align=center><h3>No annotations</h3>To create new annotations press F6 "
+"or select <i>Tools -&gt; Annotations</i> from the menu.</div>"
+msgstr ""
+"<div align=center><h3>Izohlar yöq</h3>Yangi izohlar yaratiş uçun F6 "
+"tugmasini bosing yoki menyudan <i>Vositalar -&gt; Izohlar</i> bandini "
+"tanlang.</div>"
+
+#: part/side_reviews.cpp:140
+#, kde-format
+msgid "Group by Page"
+msgstr "Sahifa böyiça guruhlaş"
+
+#: part/side_reviews.cpp:145
+#, kde-format
+msgid "Group by Author"
+msgstr "Muallif böyiça guruhlaş"
+
+#: part/side_reviews.cpp:153
+#, kde-format
+msgid "Show annotations for current page only"
+msgstr "Faqat joriy sahifa uçun izohlarni körsatiş"
+
+#: part/side_reviews.cpp:163
+#, kde-format
+msgid "Expand all elements"
+msgstr "Barça elementlarni yoyiş"
+
+#: part/side_reviews.cpp:165
+#, kde-format
+msgid "Collapse all elements"
+msgstr "Barça elementlarni yiğib qöyiş"
+
+#: part/signaturepanel.cpp:101
+#, kde-format
+msgid "Properties"
+msgstr "Xususiyatlar"
+
+#: part/signaturepartutils.cpp:57
+#, kde-format
+msgctxt ""
+"This string is describing a default entry that generally shouldn't be shown "
+"to the user. To a point where it would be a coding bug somewhere to have it"
+msgid "NONE"
+msgstr "YÖQ"
+
+#: part/signaturepartutils.cpp:59
+#, kde-format
+msgctxt "Signature type"
+msgid "Adobe PKCS7 signature"
+msgstr "Adobe PKCS7 imzosi"
+
+#: part/signaturepartutils.cpp:61
+#, kde-format
+msgctxt "Signature type"
+msgid "Basic eIDAS signature"
+msgstr "Asosiy eIDAS imzosi"
+
+#: part/signaturepartutils.cpp:63
+#, kde-format
+msgctxt "Signature type"
+msgid "eIDAS signature with timestamp"
+msgstr "Vaqt tamğali eIDAS imzosi"
+
+#: part/signaturepartutils.cpp:65
+#, kde-format
+msgctxt "Signature type"
+msgid "eIDAS signature with timestamp for long term validation"
+msgstr "Uzoq muddatli tekşiriş uçun vaqt tamğali eIDAS imzosi"
+
+#: part/signaturepartutils.cpp:67
+#, kde-format
+msgctxt "Signature type"
+msgid ""
+"eIDAS signature with timestamp for long term validation and support for re-"
+"validation"
+msgstr ""
+"Uzoq muddatli tekşiriş va qayta tekşirişni qöllab-quvvatlovçi vaqt tamğali "
+"eIDAS imzosi"
+
+#: part/signaturepartutils.cpp:222
+#, kde-format
+msgctxt "file types in a file open dialog"
+msgid "Images (%1)"
+msgstr "Tasvirlar (%1)"
+
+#: part/signaturepartutils.cpp:223
+#, kde-format
+msgid "Select background image"
+msgstr "Orqa fon tasvirini tanlang"
+
+#: part/signaturepartutils.cpp:228
+#, kde-format
+msgid "Forget image"
+msgstr "Tasvirni unutiş"
+
+#: part/signaturepartutils.cpp:229
+#, kde-format
+msgid "Forget all images"
+msgstr "Barça tasvirlarni unutiş"
+
+#: part/signaturepartutils.cpp:272
+#, kde-format
+msgid "Enter password/pin (if any) to unlock certificate: %1"
+msgstr ""
+"Sertifikatni qulfdan çiqariş uçun parol/PIN-kodni (agar bölsa) kiriting: %1"
+
+#: part/signaturepartutils.cpp:297
+#, kde-format
+msgid "Enter document password"
+msgstr "Hujjat parolini kiriting"
+
+#: part/signaturepartutils.cpp:331
+#, kde-format
+msgid "Save Signed File As"
+msgstr "Imzolangan faylni boşqa nom bilan saqlaş"
+
+#: part/signaturepartutils.cpp:333
+#, kde-format
+msgctxt "Error message"
+msgid ""
+"The original file cannot be overwritten. Please choose a different filename."
+msgstr "Asl fayl ustiga yozib bölmaydi. Iltimos, boşqa fayl nomini tanlang."
+
+#: part/signaturepartutils.h:63
+#, kde-format
+msgctxt ""
+"Used when suggesting a new name for a digitally signed file. %1 is the old "
+"file name and %2 its extension"
+msgid "%1_signed.%2"
+msgstr "%1_imzolangan.%2"
+
+#: part/signaturepropertiesdialog.cpp:56
+#, kde-format
+msgid "Validity Status"
+msgstr "Haqiqiylik holati"
+
+#: part/signaturepropertiesdialog.cpp:59
+#, kde-format
+msgid "Signature Validity:"
+msgstr "Imzo haqiqiyligi:"
+
+#: part/signaturepropertiesdialog.cpp:60
+#, kde-format
+msgid "Document Modifications:"
+msgstr "Hujjat özgarişlari:"
+
+#: part/signaturepropertiesdialog.cpp:63
+#, kde-format
+msgid "Additional Information"
+msgstr "Qöşimça maʼlumot"
+
+#: part/signaturepropertiesdialog.cpp:66
+#, kde-format
+msgid "Signed By:"
+msgstr "Imzoladi:"
+
+#: part/signaturepropertiesdialog.cpp:67
+#, kde-format
+msgid "Signing Time:"
+msgstr "Imzolangan vaqt:"
+
+#: part/signaturepropertiesdialog.cpp:83
+#, kde-format
+msgid "Document Version"
+msgstr "Hujjat versiyasi"
+
+#: part/signaturepropertiesdialog.cpp:86
+#, kde-format
+msgctxt "Document Revision <current> of <total>"
+msgid "Document Revision %1 of %2"
+msgstr "Hujjat tahriri %1 / %2"
+
+#: part/signaturepropertiesdialog.cpp:88
+#, kde-format
+msgid "View Signed Version…"
+msgstr "Imzolangan versiyani köriş…"
+
+#: part/signaturepropertiesdialog.cpp:95
+#, kde-format
+msgid "View Certificate…"
+msgstr "Sertifikatni köriş…"
+
+#: part/signaturepropertiesdialog.cpp:97
+#, kde-format
+msgid "View in Certificate Manager"
+msgstr "Sertifikatlar boşqaruvçisida köriş"
+
+#: part/signaturepropertiesdialog.cpp:101
+#, kde-format
+msgid "KDE Certificate Manager (kleopatra) not found"
+msgstr "KDE Sertifikatlar boşqaruvçisi (kleopatra) topilmadi"
+
+#: part/signingcertificatelistmodel.cpp:102
+#, kde-format
+msgctxt "Qualified electronic signature, see wikipedia"
+msgid "Qualified"
+msgstr "Malakali (Qualified)"
+
+#: part/signingcertificatelistmodel.cpp:105
+#, kde-format
+msgid "PGP"
+msgstr "PGP"
+
+#: part/thumbnaillist.cpp:1013
+#, kde-format
+msgid "Show bookmarked pages only"
+msgstr "Faqat xatçöpli sahifalarni körsatiş"
+
+#: part/videowidget.cpp:187
+#, kde-format
+msgctxt "start the movie playback"
+msgid "Play"
+msgstr "Ijro"
+
+#: part/videowidget.cpp:190
+#, kde-format
+msgctxt "pause the movie playback"
+msgid "Pause"
+msgstr "Pauza"
+
+#: part/videowidget.cpp:324
+#, kde-format
+msgctxt "stop the movie playback"
+msgid "Stop"
+msgstr "Töxtatiş"
+
+#: part/videowidget.cpp:587
+#, kde-format
+msgid "Videos not supported in this okular"
+msgstr "Uşbu okular-da videolar qöllab-quvvatlanmaydi"
+
+#: part/videowidget.cpp:591
+#, kde-format
+msgid "Videos not supported in this Okular"
+msgstr "Uşbu Okular-da videolar qöllab-quvvatlanmaydi"
+
+#: part/widgetconfigurationtoolsbase.cpp:28
+#, kde-format
+msgid "&Add…"
+msgstr "&Qöşiş…"
+
+#: part/widgetconfigurationtoolsbase.cpp:31
+#, kde-format
+msgid "&Edit…"
+msgstr "&Tahrirlaş…"
+
+#: part/widgetconfigurationtoolsbase.cpp:35
+#, kde-format
+msgid "&Remove"
+msgstr "&Olib taşlaş"
+
+#: part/widgetconfigurationtoolsbase.cpp:39
+#, kde-format
+msgid "Move &Up"
+msgstr "&Yuqoriga"
+
+#: part/widgetconfigurationtoolsbase.cpp:43
+#, kde-format
+msgid "Move &Down"
+msgstr "&Pastga"
+
+#: part/widgetdrawingtools.cpp:105
+#, kde-format
+msgid "Default Drawing Tool #%1"
+msgstr "Standart çiziş vositasi #%1"
+
+#: part/widgetdrawingtools.cpp:139 part/widgetdrawingtools.cpp:183
+#, kde-format
+msgid "There's already a tool with that name. Using a default one"
+msgstr "Bunday nomli vosita allaqaçon mavjud. Standart nomdan foydalanilmoqda"
+
+#: part/widgetdrawingtools.cpp:139 part/widgetdrawingtools.cpp:183
+#, kde-format
+msgid "Duplicated Name"
+msgstr "Takroriy nom"
+
+#: shell/main.cpp:114
+#, kde-format
+msgid "Page of the document to be shown"
+msgstr "Körsatiladigan hujjat sahifasi"
+
+#: shell/main.cpp:115
+#, kde-format
+msgid "Start the document in presentation mode"
+msgstr "Hujjatni taqdimot rejimida boşlaş"
+
+#: shell/main.cpp:116
+#, kde-format
+msgid "Start with print dialog"
+msgstr "Çop etiş oynasi bilan boşlaş"
+
+#: shell/main.cpp:117
+#, kde-format
+msgid "Start with print dialog and exit after printing"
+msgstr "Çop etiş oynasi bilan boşlaş va çop etgandan söng çiqiş"
+
+#: shell/main.cpp:118
+#, kde-format
+msgid "\"Unique instance\" control"
+msgstr "\"Yagona nusxa\" nazorati"
+
+#: shell/main.cpp:119
+#, kde-format
+msgid "Not raise window"
+msgstr "Oynani oldinga çiqarmaslik"
+
+#: shell/main.cpp:120
+#, kde-format
+msgid "Find a string on the text"
+msgstr "Matndan satrni topiş"
+
+#: shell/main.cpp:121
+#, kde-format
+msgid "Sets the external editor command"
+msgstr "Taşqi muharrir buyruğini belgilaydi"
+
+#: shell/main.cpp:122
+#, kde-format
+msgid "Documents to open. Specify '-' to read from stdin."
+msgstr "Oçiladigan hujjatlar. stdin-dan öqiş uçun '-' belgisini körsating."
+
+#: shell/okular_main.cpp:66 shell/okular_main.cpp:171
+#, kde-format
+msgid ""
+"You cannot set the editor command in an already running okular instance. "
+"Please disable the tabs and try again. Please note, that unique is also not "
+"supported when setting the editor command at the commandline.\n"
+msgstr ""
+"Allaqaçon işlab turgan okular nusxasida tahrirçi buyruğini belgilay "
+"olmaysiz. Iltimos, varaqlarni öçirib qayta urinib köring. Eʼtibor bering, "
+"buyruq satrida tahrirçi buyruğini belgilaşda unique ham qöllab-"
+"quvvatlanmaydi.\n"
+
+#: shell/okular_main.cpp:192
+#, kde-format
+msgid "Error: Can't open more than one document with the --unique switch"
+msgstr "Xatolik: --unique kaliti bilan bittadan ortiq hujjatni oçib bölmaydi"
+
+#: shell/okular_main.cpp:198
+#, kde-format
+msgid "Error: Can't open more than one document with the --presentation switch"
+msgstr ""
+"Xatolik: --presentation kaliti bilan bittadan ortiq hujjatni oçib bölmaydi"
+
+#: shell/okular_main.cpp:204
+#, kde-format
+msgid "Error: Can't open more than one document with the --print switch"
+msgstr "Xatolik: --print kaliti bilan bittadan ortiq hujjatni oçib bölmaydi"
+
+#: shell/okular_main.cpp:210
+#, kde-format
+msgid "Error: Can't open more than one document with the --page switch"
+msgstr "Xatolik: --page kaliti bilan bittadan ortiq hujjatni oçib bölmaydi"
+
+#: shell/okular_main.cpp:216
+#, kde-format
+msgid "Error: Can't open more than one document with the --find switch"
+msgstr "Xatolik: --find kaliti bilan bittadan ortiq hujjatni oçib bölmaydi"
+
+#: shell/shell.cpp:204
+#, kde-format
+msgid "Unable to find the Okular component: %1"
+msgstr "Okular komponenti topilmadi: %1"
+
+#: shell/shell.cpp:247
+#, kde-format
+msgid "Sidebar"
+msgstr "Yon panel"
+
+#: shell/shell.cpp:283
+#, kde-format
+msgid ""
+"There is already a unique Okular instance running. This instance won't be "
+"the unique one."
+msgstr ""
+"Yagona Okular nusxasi allaqaçon işlab turibdi. Uşbu nusxa yagona bölmaydi."
+
+#: shell/shell.cpp:312
+#, kde-format
+msgid "Unable to find the Okular component."
+msgstr "Okular komponenti topilmadi."
+
+#: shell/shell.cpp:569
+#, kde-format
+msgid ""
+"Click to open a file\n"
+"Click and hold to open a recent file"
+msgstr ""
+"Faylni oçiş uçun bosing\n"
+"Oxirgi faylni oçiş uçun bosib turing"
+
+#: shell/shell.cpp:570
+#, kde-format
+msgid ""
+"<b>Click</b> to open a file or <b>Click and hold</b> to select a recent file"
+msgstr ""
+"Faylni oçiş uçun <b>bosing</b> yoki yaqinda oçilgan faylni tanlaş uçun "
+"<b>bosib turing</b>"
+
+#: shell/shell.cpp:585
+#, kde-format
+msgid "Next Tab"
+msgstr "Keyingi tab"
+
+#: shell/shell.cpp:591
+#, kde-format
+msgid "Previous Tab"
+msgstr "Oldingi tab"
+
+#: shell/shell.cpp:599
+#, kde-format
+msgid "Switch to Tab %1"
+msgstr "%1-varaqaga ötiş"
+
+#: shell/shell.cpp:615
+#, kde-format
+msgid "Undo close tab"
+msgstr "Yopilgan tabni tiklaş"
+
+#: shell/shell.cpp:624
+#, kde-format
+msgid "Lock Sidebar"
+msgstr "Yon panelni mahkamlaş"
+
+#: shell/shell.cpp:724
+#, kde-format
+msgid "All files (*)"
+msgstr "Barça fayllar (*)"
+
+#: shell/shell.cpp:725
+#, kde-format
+msgid "All supported files (%1)"
+msgstr "Barça qöllab-quvvatlanadigan fayllar (%1)"
+
+#: shell/shell.cpp:729
+#, kde-format
+msgid "Open Document"
+msgstr "Hujjatni oçiş"
+
+#: shell/shell.cpp:843
+#, kde-format
+msgid "Confirm Close"
+msgstr "Yopişni tasdiqlaş"
+
+#: shell/shell.cpp:847
+#, kde-format
+msgid "Close Tabs"
+msgstr "Varaqalarni yopiş"
+
+#: shell/shell.cpp:854
+#, kde-format
+msgid "You are about to close %1 tabs. Are you sure you want to continue?"
+msgstr "Siz %1 ta varaqani yopmoqçisiz. Davom etişga işonçingiz komilmi?"
+
+#: shell/shell.cpp:856
+#, kde-format
+msgid "Warn me when I attempt to close multiple tabs"
+msgstr "Bir neçta varaqalarni yopişga uringanimda meni ogohlantir"
+
+#: shell/welcomescreen.cpp:64
+#, kde-format
+msgid "&Copy Path"
+msgstr "Yöldan &nusxa oliş"
+
+#: shell/welcomescreen.cpp:77
+#, kde-format
+msgid "&Open Containing Folder"
+msgstr "&Joylaşgan jildini oçiş"
+
+#: shell/welcomescreen.cpp:89
+#, kde-format
+msgctxt "recent items context menu"
+msgid "&Forget This Item"
+msgstr "Uşbu elementni &unutiş"
+
+#: shell/welcomescreen.cpp:137
+#, kde-format
+msgctxt "on welcome screen"
+msgid "No recent documents"
+msgstr "Yaqinda oçilgan hujjatlar yöq"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: shell/welcomescreen.ui:153
+#, kde-format
+msgid "Welcome to Okular"
+msgstr "Okular dasturiga xuş kelibsiz"
+
+#. i18n: ectx: property (text), widget (QPushButton, openButton)
+#: shell/welcomescreen.ui:232
+#, kde-format
+msgctxt "on welcome screen"
+msgid "Open Document..."
+msgstr "Hujjatni oçiş..."
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: shell/welcomescreen.ui:382
+#, kde-format
+msgctxt "on welcome screen"
+msgid "Recent documents"
+msgstr "Yaqinda oçilgan hujjatlar"
+
+#. i18n: ectx: property (text), widget (QToolButton, forgetAllButton)
+#: shell/welcomescreen.ui:392
+#, kde-format
+msgctxt "on welcome screen (recent document list)"
+msgid "Forget All"
+msgstr "Hammasini unutiş"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, closeButton)
+#: shell/welcomescreen.ui:460
+#, kde-format
+msgid "Hide welcome screen"
+msgstr "Qarşilaş ekranini bekitiş"

@@ -21,7 +21,7 @@ msgstr ""
 "Project-Id-Version: okular\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 00:59+0000\n"
-"PO-Revision-Date: 2026-10-22 19:31+0300\n"
+"PO-Revision-Date: 2026-11-05 13:19+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -593,7 +593,7 @@ msgstr "HTML "
 #: core/generator.cpp:798
 #, kde-format
 msgid "&Image"
-msgstr ""
+msgstr "Ku&va"
 
 #: core/printoptionswidget.cpp:19
 #, kde-format
@@ -2797,7 +2797,7 @@ msgstr ""
 #, kde-format
 msgctxt "@option:check Config dialog, annotations page"
 msgid "Prefill new annotations with the selected text."
-msgstr ""
+msgstr "Esitäytä uudet merkinnät valitulla tekstillä."
 
 #: part/dlgannotations.cpp:56
 #, kde-format
@@ -3083,7 +3083,7 @@ msgstr ""
 #, kde-format
 msgctxt "@label:spinbox Config dialog, general page"
 msgid "Vertical page spacing:"
-msgstr ""
+msgstr "Sivujen pystyvälistys:"
 
 #: part/dlggeneral.cpp:300
 #, kde-format
@@ -3639,92 +3639,81 @@ msgid "&Open…"
 msgstr "A&vaa…"
 
 #: part/exportimagedialog.cpp:41
-#, fuzzy, kde-format
-#| msgid "PGP"
+#, kde-format
 msgid "PNG"
-msgstr "PGP"
+msgstr "PNG"
 
 #: part/exportimagedialog.cpp:44
 #, kde-format
 msgid "Output path:"
-msgstr ""
+msgstr "Tulossijainti:"
 
 #: part/exportimagedialog.cpp:48
-#, fuzzy, kde-format
-#| msgid "Find..."
+#, kde-format
 msgid "..."
-msgstr "Etsi…"
+msgstr "…"
 
 #: part/exportimagedialog.cpp:50
 #, kde-format
 msgid ""
 "The images would be exported in a subfolder in this path of the same name as "
 "the file"
-msgstr ""
+msgstr "Kuvat viedään tämän sijainnin alikansioon, jolla on tiedoston nimi"
 
 #: part/exportimagedialog.cpp:54
-#, fuzzy, kde-format
-#| msgid "E&xport As"
+#, kde-format
 msgid "Export range"
-msgstr "&Vie muodossa"
+msgstr "Vientiala"
 
 #: part/exportimagedialog.cpp:57
-#, fuzzy, kde-format
-#| msgid "E&xport As"
+#, kde-format
 msgid "Export all"
-msgstr "&Vie muodossa"
+msgstr "Vie kaikki"
 
 #: part/exportimagedialog.cpp:59
-#, fuzzy, kde-format
-#| msgid "Pages"
+#, kde-format
 msgid "Pages from"
-msgstr "Sivuja"
+msgstr "Sivut"
 
 #: part/exportimagedialog.cpp:60
-#, fuzzy, kde-format
-#| msgctxt "stop the movie playback"
-#| msgid "Stop"
+#, kde-format
 msgid "to"
-msgstr "Pysäytä"
+msgstr "–"
 
 #: part/exportimagedialog.cpp:111
-#, fuzzy, kde-format
-#| msgid "Export…"
+#, kde-format
 msgid "Export"
-msgstr "Vie…"
+msgstr "Vie"
 
 #: part/exportimagedialog.cpp:130
-#, fuzzy, kde-format
-#| msgid "Forget image"
+#, kde-format
 msgid "Export Image"
-msgstr "Unohda kuva"
+msgstr "Vie kuva"
 
 #: part/exportimagedialog.cpp:225
-#, fuzzy, kde-format
-#| msgid "Could not save file %1."
+#, kde-format
 msgid "Failed to save a file %1"
-msgstr "Tiedostoa %1 ei voitu tallentaa."
+msgstr "Tiedoston %1 tallentaminen epäonnistui"
 
 #: part/exportimagedialog.cpp:225 part/exportimagedialog.cpp:252
 #, kde-format
 msgid "Failed"
-msgstr ""
+msgstr "Epäonnistui"
 
 #: part/exportimagedialog.cpp:252
 #, kde-format
 msgid "Failed creating folder to save images to: %1"
-msgstr ""
+msgstr "Kansion luominen kuvien tallentamiseksi epäonnistui: %1"
 
 #: part/exportimagedialog.cpp:255
-#, fuzzy, kde-format
-#| msgid "Forget image"
+#, kde-format
 msgid "Exporting images"
-msgstr "Unohda kuva"
+msgstr "Viedään kuvia"
 
 #: part/exportimagedialog.cpp:255
 #, kde-format
 msgid "Cancel"
-msgstr ""
+msgstr "Peru"
 
 #: part/fileprinterpreview.cpp:113
 #, kde-format
@@ -5146,7 +5135,7 @@ msgstr "Puhu"
 #: part/part.cpp:3598
 #, kde-format
 msgid "Invalid options have been received."
-msgstr ""
+msgstr "Vastaanotettiin virheellisiä valintoja."
 
 #: part/part.cpp:3672
 #, kde-format

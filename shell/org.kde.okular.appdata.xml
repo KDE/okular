@@ -451,6 +451,7 @@
         <ul>
           <li>Support for creating eIDAS CAdES-B digital signatures in PDF documents.</li>
           <li xml:lang="ar">دعم إنشاء تواقيع رقمية eIDAS CAdES-B في مستندات PDF.</li>
+          <li xml:lang="bg">Поддръжка за създаване на eIDAS CAdES-B цифрови подписи в PDF документи.</li>
           <li xml:lang="ca">Implementació per a la creació de signatures digitals eIDAS CAdES-B en documents PDF.</li>
           <li xml:lang="cs">Podpora vytváření digitálních podpisů typu eIDAS CAdES-B v dokumentech PDF.</li>
           <li xml:lang="es">Compatibilidad con la creación de firmas digitales eIDAS CAdES-B en documentos PDF.</li>
@@ -465,6 +466,7 @@
           <li xml:lang="uz">PDF hujjatlarida eIDAS CAdES-B raqamli imzolarini yaratişni qöllab-quvvatlaş.</li>
           <li>Export document pages as images.</li>
           <li xml:lang="ar">صدّر صفحات المستند كصور.</li>
+          <li xml:lang="bg">Експорт на страниците на документа като изображения.</li>
           <li xml:lang="ca">Exportació de pàgines de documents com a imatges.</li>
           <li xml:lang="cs">Export stránek dokumentu jako obrázky.</li>
           <li xml:lang="es">Exportar páginas del documento como imágenes.</li>
@@ -479,6 +481,7 @@
           <li xml:lang="uz">Hujjat sahifalarini tasvir sifatida eksport qiliş.</li>
           <li>Support for PDF files using Brotli compression.</li>
           <li xml:lang="ar">دعم ملفات PDF التي تستخدم ضغط Brotli.</li>
+          <li xml:lang="bg">Поддръжка на PDF файлове с компресия Brotli.</li>
           <li xml:lang="ca">Implementació per a fitxers PDF que utilitzen compressió Brotli.</li>
           <li xml:lang="cs">Podpora souborů PDF využívajících kompresi Brotli.</li>
           <li xml:lang="es">Compatibilidad con archivos PDF que usan compresión Brotli.</li>
@@ -493,6 +496,7 @@
           <li xml:lang="uz">Brotli siqişidan foydalanadigan PDF fayllarini qöllab-quvvatlaş.</li>
           <li>Improved digital signing workflow, including password prompts and saving signed documents.</li>
           <li xml:lang="ar">تحسين سير عمل التوقيع الرقمي، بما في ذلك مطالبات كلمة السر وحفظ المستندات الموقعة.</li>
+          <li xml:lang="bg">Подобрен работен процес за цифрово подписване, включително заявки за парола и запазване на подписани документи.</li>
           <li xml:lang="ca">S'ha millorat el flux de treball de signatura digital, incloent-hi les peticions de contrasenya i desar els documents signats.</li>
           <li xml:lang="cs">Vylepšený pracovní postup digitálního podepisování, včetně výzev k zadání hesla a ukládání podepsaných dokumentů.</li>
           <li xml:lang="es">Procedimiento de firma digital mejorado, que incluye solicitud de contraseña y permite guardar los documentos firmados.</li>
@@ -507,6 +511,7 @@
           <li xml:lang="uz">Parol sörövlari va imzolangan hujjatlarni saqlaşni öz içiga olgan raqamli imzolaş jarayoni yaxşilangan.</li>
           <li>More reliable links to headings within Markdown documents.</li>
           <li xml:lang="ar">روابط أكثر موثوقية إلى العناوين داخل مستندات Markdown.</li>
+          <li xml:lang="bg">По-надеждни връзки към заглавията в Markdown документи.</li>
           <li xml:lang="ca">Enllaços més fiables a encapçalaments dins de documents Markdown.</li>
           <li xml:lang="cs">Spolehlivější odkazy na nadpisy v dokumentech ve formátu Markdown.</li>
           <li xml:lang="es">Enlaces más fiables a encabezados de documentos Markdown.</li>
@@ -521,6 +526,7 @@
           <li xml:lang="uz">Markdown hujjatlari içidagi sarlavhalarga yanada işonçli havolalar.</li>
           <li>Configurable spacing between pages in continuous mode, including seamless viewing with no gaps.</li>
           <li xml:lang="ar">تباعد قابل للضبط بين الصفحات في الوضع المتواصل، بما في ذلك عرض سلس بلا فجوات.</li>
+          <li xml:lang="bg">Възможност за настройване на разстоянието между страниците в непрекъснат режим, включително  преглеждане без прекъсване на страниците.</li>
           <li xml:lang="ca">Espaiat configurable entre pàgines en mode continu, incloent-hi una visualització contínua sense espais.</li>
           <li xml:lang="cs">Nastavitelná vzdálenost mezi stránkami v režimu nepřetržitého tisku, včetně plynulého prohlížení bez mezer.</li>
           <li xml:lang="es">Se puede configurar el espacio entre páginas en el modo continuo, incluida la visualización continua sin huecos.</li>
@@ -535,6 +541,7 @@
           <li xml:lang="uz">Uzluksiz rejimda sahifalar orasidagi moslanadigan masofa, jumladan böşliqlarsiz uzviy köriş.</li>
           <li>Improved embedded audio and video playback with a new backend.</li>
           <li xml:lang="ar">تحسين تشغيل الصوت والفيديو المضمّنين بواجهة خلفية جديدة.</li>
+          <li xml:lang="bg">Подобрено възпроизвеждане на вградено аудио и видео с нов бекенд.</li>
           <li xml:lang="ca">S'ha millorat la reproducció d'àudio i vídeo incrustats amb un dorsal nou.</li>
           <li xml:lang="cs">Vylepšené přehrávání zvukových a video souborů díky nové podpůrné vrstvě.</li>
           <li xml:lang="es">Se ha mejorado la reproducción integrada de audio y vídeo con un nuevo motor.</li>

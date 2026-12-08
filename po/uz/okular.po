@@ -2,7 +2,7 @@
 # Copyright (C) 2026 KDE Community
 # This file is distributed under the same license as the package.
 #
-# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: okular\n"
@@ -912,7 +912,7 @@ msgstr "Izoh"
 #, kde-format
 msgctxt "Unknown author"
 msgid "Unknown"
-msgstr "Nomalum"
+msgstr "Nomaʼlum"
 
 #: gui/guiutils.cpp:189 part/presentationwidget.cpp:410
 #, kde-format
@@ -1222,7 +1222,7 @@ msgstr "ETSI CAdES"
 #, kde-format
 msgctxt "Digital signature type"
 msgid "Unknown"
-msgstr "Nomalum"
+msgstr "Nomaʼlum"
 
 #: gui/signaturemodel.cpp:195
 #, kde-format
@@ -2340,7 +2340,7 @@ msgstr "Barçasini yoyiş"
 #: part/bookmarklist.cpp:260 part/bookmarklist.cpp:294 part/part.cpp:3209
 #, kde-format
 msgid "Collapse All"
-msgstr "Hammasini yo&piş"
+msgstr "Hammasini yopiş"
 
 #: part/bookmarklist.cpp:261
 #, kde-format
@@ -3534,7 +3534,7 @@ msgstr "Çiziş vositasini tahrirlaş"
 #, kde-format
 msgctxt "Unknown date"
 msgid "Unknown"
-msgstr "Nomalum"
+msgstr "Nomaʼlum"
 
 #: part/embeddedfilesdialog.cpp:47
 #, kde-format
@@ -5529,7 +5529,7 @@ msgstr "TeX FreeType-handled"
 #, kde-format
 msgctxt "Unknown font type"
 msgid "Unknown"
-msgstr "Nomalum"
+msgstr "Nomaʼlum"
 
 #: part/propertiesdialog.cpp:331
 #, kde-format

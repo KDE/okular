@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: okular\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 00:59+0000\n"
+"POT-Creation-Date: 2026-12-09 01:02+0000\n"
 "PO-Revision-Date: 2026-11-29 12:23+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -387,7 +387,7 @@ msgstr ""
 msgid "The page print size is invalid"
 msgstr "Размерът на страницата за печат е невалиден"
 
-#: core/document.cpp:5459 part/part.cpp:1141
+#: core/document.cpp:5459 part/part.cpp:1140
 #, kde-format
 msgid "Could not open '%1'. File does not exist"
 msgstr "„%1“ не може да бъде отворен. Файлът не съществува."
@@ -1686,7 +1686,7 @@ msgctxt "Page label (number)"
 msgid "Page %1 (%2)"
 msgstr "Страница %1 (%2)"
 
-#: part/annotationmodel.cpp:324 part/part.cpp:3220
+#: part/annotationmodel.cpp:324 part/part.cpp:3219
 #, kde-format
 msgid "Page %1"
 msgstr "Страница %1"
@@ -1705,12 +1705,12 @@ msgid "&Open Pop-up Note"
 msgstr "&Отваряне на бележка"
 
 #: part/annotationpopup.cpp:138 part/annotationpopup.cpp:207
-#: part/bookmarklist.cpp:263 part/part.cpp:2301 part/part.cpp:3226
+#: part/bookmarklist.cpp:263 part/part.cpp:2300 part/part.cpp:3225
 #, kde-format
 msgid "Remove Bookmark"
 msgstr "Премахване на отметка"
 
-#: part/annotationpopup.cpp:142 part/annotationpopup.cpp:210 part/part.cpp:3228
+#: part/annotationpopup.cpp:142 part/annotationpopup.cpp:210 part/part.cpp:3227
 #, kde-format
 msgid "Add Bookmark"
 msgstr "Добавяне на отметка"
@@ -1743,7 +1743,7 @@ msgstr "Копирането забранено поради DRM"
 msgid "&Delete"
 msgstr "&Изтриване"
 
-#: part/annotationpopup.cpp:179 part/annotationpopup.cpp:236 part/part.cpp:747
+#: part/annotationpopup.cpp:179 part/annotationpopup.cpp:236 part/part.cpp:746
 #: part/propertiesdialog.cpp:54
 #, kde-format
 msgid "&Properties"
@@ -2325,7 +2325,7 @@ msgstr[1] ""
 "\n"
 "%2 отметки"
 
-#: part/bookmarklist.cpp:130 part/part.cpp:417
+#: part/bookmarklist.cpp:130 part/part.cpp:416
 #, kde-format
 msgid "Bookmarks"
 msgstr "Отметки"
@@ -2341,12 +2341,12 @@ msgstr "Показване на всички документи"
 msgid "Search…"
 msgstr "Търсене…"
 
-#: part/bookmarklist.cpp:259 part/bookmarklist.cpp:293 part/part.cpp:3208
+#: part/bookmarklist.cpp:259 part/bookmarklist.cpp:293 part/part.cpp:3207
 #, kde-format
 msgid "Expand All"
 msgstr "Разгъване на всички"
 
-#: part/bookmarklist.cpp:260 part/bookmarklist.cpp:294 part/part.cpp:3209
+#: part/bookmarklist.cpp:260 part/bookmarklist.cpp:294 part/part.cpp:3208
 #, kde-format
 msgid "Collapse All"
 msgstr "Свиване на всички"
@@ -2356,8 +2356,8 @@ msgstr "Свиване на всички"
 msgid "Go to This Bookmark"
 msgstr "Към тази отметка"
 
-#: part/bookmarklist.cpp:262 part/bookmarklist.cpp:299 part/part.cpp:689
-#: part/part.cpp:2496
+#: part/bookmarklist.cpp:262 part/bookmarklist.cpp:299 part/part.cpp:688
+#: part/part.cpp:2495
 #, kde-format
 msgid "Rename Bookmark"
 msgstr "Преименуване на отметка"
@@ -3798,7 +3798,7 @@ msgctxt "Enable regular expression search in the side navigation panels"
 msgid "Regular Expression"
 msgstr "Регулярен израз"
 
-#: part/layers.cpp:33 part/part.cpp:2344
+#: part/layers.cpp:33 part/part.cpp:2343
 #, kde-format
 msgid "Layers"
 msgstr "Слоеве"
@@ -4036,7 +4036,7 @@ msgstr[1] "Текст (%1 знака)"
 msgid "Copy to Clipboard"
 msgstr "Копиране в системния буфер"
 
-#: part/pageview.cpp:3145 part/pageview.cpp:3364 part/part.cpp:842
+#: part/pageview.cpp:3145 part/pageview.cpp:3364 part/part.cpp:841
 #, kde-format
 msgid "Copy Text (Without line breaks)"
 msgstr "Копиране на текст (без прехвърляне на нов ред)"
@@ -4091,7 +4091,7 @@ msgstr "Копиране на текст"
 msgid "Go to '%1'"
 msgstr "Отиване до „%1“"
 
-#: part/pageview.cpp:4433 part/part.cpp:3231
+#: part/pageview.cpp:4433 part/part.cpp:3230
 #, kde-format
 msgid "Fit Width"
 msgstr "До широчината на страницата"
@@ -4404,17 +4404,17 @@ msgstr "&Отметки"
 msgid "Viewer Toolbar"
 msgstr "Лента с инструменти за преглед"
 
-#: part/part.cpp:407 part/thumbnaillist.cpp:46
+#: part/part.cpp:406 part/thumbnaillist.cpp:46
 #, kde-format
 msgid "Thumbnails"
 msgstr "Умалени копия"
 
-#: part/part.cpp:413 part/preferencesdialog.cpp:50 part/side_reviews.cpp:97
+#: part/part.cpp:412 part/preferencesdialog.cpp:50 part/side_reviews.cpp:97
 #, kde-format
 msgid "Annotations"
 msgstr "Бележки"
 
-#: part/part.cpp:437
+#: part/part.cpp:436
 #, kde-format
 msgid ""
 "This document contains annotations or form data that were saved internally "
@@ -4427,7 +4427,7 @@ msgstr ""
 "вече не се поддържа </b>. <br/> Моля, запазете във файл, за да ги "
 "преместите, ако искате продължете да редактирате документа."
 
-#: part/part.cpp:445
+#: part/part.cpp:444
 #, kde-format
 msgid ""
 "This document has embedded files. <a href=\"okular:/embeddedfiles\">Click "
@@ -4436,7 +4436,7 @@ msgstr ""
 "Документа съдържа вградени файлове. <a href=\"okular:/embeddedfiles"
 "\">Щракнете тук за да ги видите</a> или отидете на Файл -> Вградени файлове."
 
-#: part/part.cpp:469
+#: part/part.cpp:468
 #, kde-format
 msgctxt "This is a normal pdf feature, but can be abused by hostile parties"
 msgid ""
@@ -4446,213 +4446,213 @@ msgstr ""
 "Този документ съдържа елементи, които може да са скрити или показват по "
 "различен начин при печатане. За важни документи, моля, извършете проверка."
 
-#: part/part.cpp:480
+#: part/part.cpp:479
 #, kde-format
 msgid ""
 "Signing in progress. You can adjust the position and size of the signature"
 msgstr ""
 "Подписването е в ход. Можете да регулирате позицията и размера на подписа"
 
-#: part/part.cpp:482
+#: part/part.cpp:481
 #, kde-format
 msgctxt "@action:button finish the signing process"
 msgid "Finish Signing"
 msgstr "Завършване на подписването"
 
-#: part/part.cpp:652
+#: part/part.cpp:651
 #, kde-format
 msgctxt "Previous page"
 msgid "Previous"
 msgstr "Предишна"
 
-#: part/part.cpp:653
+#: part/part.cpp:652
 #, kde-format
 msgid "Go back to the Previous Page"
 msgstr "Към предишната страница"
 
-#: part/part.cpp:654
+#: part/part.cpp:653
 #, kde-format
 msgid "Moves to the previous page of the document"
 msgstr "Отиване на предишната страница на документа"
 
-#: part/part.cpp:661
+#: part/part.cpp:660
 #, kde-format
 msgctxt "Next page"
 msgid "Next"
 msgstr "Следваща"
 
-#: part/part.cpp:662
+#: part/part.cpp:661
 #, kde-format
 msgid "Advance to the Next Page"
 msgstr "Към следващата страница"
 
-#: part/part.cpp:663
+#: part/part.cpp:662
 #, kde-format
 msgid "Moves to the next page of the document"
 msgstr "Отиване на следващата страница на документа"
 
-#: part/part.cpp:671
+#: part/part.cpp:670
 #, kde-format
 msgid "Beginning of the document"
 msgstr "Начало на документа"
 
-#: part/part.cpp:672
+#: part/part.cpp:671
 #, kde-format
 msgid "Moves to the beginning of the document"
 msgstr "Отиване в началото на документа"
 
-#: part/part.cpp:676
+#: part/part.cpp:675
 #, kde-format
 msgid "End of the document"
 msgstr "Край на документа"
 
-#: part/part.cpp:677
+#: part/part.cpp:676
 #, kde-format
 msgid "Moves to the end of the document"
 msgstr "Отиване в края на документа"
 
-#: part/part.cpp:691
+#: part/part.cpp:690
 #, kde-format
 msgid "Rename the current bookmark"
 msgstr "Преименуване на текущата отметка"
 
-#: part/part.cpp:695
+#: part/part.cpp:694
 #, kde-format
 msgid "Previous Bookmark"
 msgstr "Предишна отметка"
 
-#: part/part.cpp:697
+#: part/part.cpp:696
 #, kde-format
 msgid "Go to the previous bookmark"
 msgstr "Към предишната отметка"
 
-#: part/part.cpp:701
+#: part/part.cpp:700
 #, kde-format
 msgid "Next Bookmark"
 msgstr "Следваща отметка"
 
-#: part/part.cpp:703
+#: part/part.cpp:702
 #, kde-format
 msgid "Go to the next bookmark"
 msgstr "Към следващата отметка"
 
-#: part/part.cpp:733
+#: part/part.cpp:732
 #, kde-format
 msgid "Configure Okular…"
 msgstr "Настройки на Okular…"
 
-#: part/part.cpp:736
+#: part/part.cpp:735
 #, kde-format
 msgid "Configure Viewer…"
 msgstr "Настройки на прегледа…"
 
-#: part/part.cpp:772
+#: part/part.cpp:771
 #, kde-format
 msgid "About Backend"
 msgstr "Относно бекенда"
 
-#: part/part.cpp:777
+#: part/part.cpp:776
 #, kde-format
 msgid "Reloa&d"
 msgstr "Презареж&дане"
 
-#: part/part.cpp:779
+#: part/part.cpp:778
 #, kde-format
 msgid "Reload the current document from disk."
 msgstr "Презареждане текущия документ от диска."
 
-#: part/part.cpp:785
+#: part/part.cpp:784
 #, kde-format
 msgid "Close &Find Bar"
 msgstr "Затваряне &лентата за търсене"
 
-#: part/part.cpp:790
+#: part/part.cpp:789
 #, kde-format
 msgid "Page Number"
 msgstr "Номер на страница"
 
-#: part/part.cpp:794
+#: part/part.cpp:793
 #, kde-format
 msgctxt "@action"
 msgid "Configure Color Modes…"
 msgstr "Конфигуриране на цветовите режими…"
 
-#: part/part.cpp:834 part/part.cpp:3236
+#: part/part.cpp:833 part/part.cpp:3235
 #, kde-format
 msgid "Paste Annotation"
 msgstr "Поставяне на анотация"
 
-#: part/part.cpp:852
+#: part/part.cpp:851
 #, kde-format
 msgid "Select All Text on Current Page"
 msgstr "Избор на целия текст на текущата страница"
 
-#: part/part.cpp:865
+#: part/part.cpp:864
 #, kde-format
 msgid "Show S&idebar"
 msgstr "Показване на &страничния панел"
 
-#: part/part.cpp:874
+#: part/part.cpp:873
 #, kde-format
 msgid "Show &Page Bar"
 msgstr "Показване на лента за &страниците"
 
-#: part/part.cpp:880
+#: part/part.cpp:879
 #, kde-format
 msgid "Show &Signatures Panel"
 msgstr "Панел за показване и подписи"
 
-#: part/part.cpp:891
+#: part/part.cpp:890
 #, kde-format
 msgid "&Embedded Files"
 msgstr "&Вградени файлове"
 
-#: part/part.cpp:897
+#: part/part.cpp:896
 #, kde-format
 msgid "E&xport As"
 msgstr "Е&кспортиране като"
 
-#: part/part.cpp:914
+#: part/part.cpp:913
 #, kde-format
 msgid "S&hare"
 msgstr "&Споделяне"
 
-#: part/part.cpp:923
+#: part/part.cpp:922
 #, kde-format
 msgid "P&resentation"
 msgstr "П&резентация"
 
-#: part/part.cpp:930
+#: part/part.cpp:929
 #, kde-format
 msgid "Open Con&taining Folder"
 msgstr "Отваряне на съдържащата папка"
 
-#: part/part.cpp:944
+#: part/part.cpp:943
 #, kde-format
 msgid "&Import PostScript as PDF…"
 msgstr "&Внасяне на Postscript като PDF…"
 
-#: part/part.cpp:948
+#: part/part.cpp:947
 #, kde-format
 msgid "Switch Blackscreen Mode"
 msgstr "Превключване към черен екран"
 
-#: part/part.cpp:956
+#: part/part.cpp:955
 #, kde-format
 msgid "Erase Drawing"
 msgstr "Изтриване на рисунка"
 
-#: part/part.cpp:961
+#: part/part.cpp:960
 #, kde-format
 msgid "Configure Annotations…"
 msgstr "Настройки на анотациите…"
 
-#: part/part.cpp:966
+#: part/part.cpp:965
 #, kde-format
 msgid "Play/Pause Presentation"
 msgstr "Възпроизвеждане/пауза на презентация"
 
-#: part/part.cpp:1118
+#: part/part.cpp:1117
 #, kde-format
 msgid ""
 "You have just modified the open document, but this kind of document can not "
@@ -4663,27 +4663,27 @@ msgstr ""
 "бъде запазен.\n"
 "Всяка промяна ще бъде изгубена, след като Okular бъде затворен."
 
-#: part/part.cpp:1119
+#: part/part.cpp:1118
 #, kde-format
 msgid "Document can't be saved"
 msgstr "Документът не може да бъде записан"
 
-#: part/part.cpp:1148
+#: part/part.cpp:1147
 #, kde-format
 msgid "Could not open '%1' (%2) "
 msgstr "Не можа да се отвори „%1“ (%2) "
 
-#: part/part.cpp:1201
+#: part/part.cpp:1200
 #, kde-format
 msgid "The loading of %1 has been canceled."
 msgstr "Зареждането на %1 беше прекъснато."
 
-#: part/part.cpp:1217
+#: part/part.cpp:1216
 #, kde-format
 msgid "Could not open %1. Reason: %2"
 msgstr "Грешка при отваряне на %1. Причина: %2"
 
-#: part/part.cpp:1311
+#: part/part.cpp:1310
 #, kde-format
 msgid ""
 "The program \"ps2pdf\" was not found, so Okular can not import PS files "
@@ -4691,45 +4691,45 @@ msgid ""
 msgstr ""
 "Програмата \"ps2pdf\" не е открита. Оkular не може да импортира PS файлове."
 
-#: part/part.cpp:1311
+#: part/part.cpp:1310
 #, kde-format
 msgid "ps2pdf not found"
 msgstr "ps2pdf не е открита"
 
-#: part/part.cpp:1316
+#: part/part.cpp:1315
 #, kde-format
 msgid "PostScript files (%1)"
 msgstr "PostScript файлове (%1)"
 
-#: part/part.cpp:1331
+#: part/part.cpp:1330
 #, kde-format
 msgid "Importing PS file as PDF (this may take a while)…"
 msgstr "Импортиране на PS файла като PDF (може да отнеме известно време)…"
 
-#: part/part.cpp:1463
+#: part/part.cpp:1462
 #, kde-format
 msgctxt "%1 is filename of the file to open"
 msgid "Please enter the password to read the document: %1"
 msgstr "Моля, въведете паролата, за да прочетете документа: %1"
 
-#: part/part.cpp:1465
+#: part/part.cpp:1464
 #, kde-format
 msgctxt "%1 is filename of the file to open"
 msgid "Incorrect password. Try again: %1"
 msgstr "Неправилна парола. Опитайте отново: %1"
 
-#: part/part.cpp:1476
+#: part/part.cpp:1475
 #, kde-format
 msgid "Document Password"
 msgstr "Парола за документ"
 
-#: part/part.cpp:1599
+#: part/part.cpp:1598
 #, kde-format
 msgid "This document has XFA forms, which are currently <b>unsupported</b>."
 msgstr ""
 "Този ​​документ има XFA формуляри, които в момента <b> не се поддържат </b>."
 
-#: part/part.cpp:1606
+#: part/part.cpp:1605
 #, kde-format
 msgid ""
 "This document has forms. Click on the button to interact with them, or use "
@@ -4738,7 +4738,7 @@ msgstr ""
 "Документа съдържа формуляри. Натиснете бутона за да работите с тях или "
 "използвайте Изглед -> Показване на формуляри."
 
-#: part/part.cpp:1623
+#: part/part.cpp:1622
 #, kde-format
 msgid ""
 "All editing and interactive features for this document are disabled. Please "
@@ -4748,7 +4748,7 @@ msgstr ""
 "деактивирани. Моля, запазете копие и отворете отново, за да редактирате този "
 "документ."
 
-#: part/part.cpp:1755
+#: part/part.cpp:1754
 #, kde-format
 msgid ""
 "This document wants to be shown full screen.\n"
@@ -4757,27 +4757,27 @@ msgstr ""
 "Този документ иска да се показва на цял екран. \n"
 "Да се ​​излезе ли от нормалния режим и да се влезе в режим на презентация?"
 
-#: part/part.cpp:1757
+#: part/part.cpp:1756
 #, kde-format
 msgid "Request to Change Viewing Mode"
 msgstr "Искане за промяна на режима на гледане"
 
-#: part/part.cpp:1758
+#: part/part.cpp:1757
 #, kde-format
 msgid "Enter Presentation Mode"
 msgstr "Влезте в режим на презентация"
 
-#: part/part.cpp:1759
+#: part/part.cpp:1758
 #, kde-format
 msgid "Deny Request"
 msgstr "Отхвърляне на заявка"
 
-#: part/part.cpp:1849
+#: part/part.cpp:1848
 #, kde-format
 msgid "Could not open %1. %2"
 msgstr "Не може да се отвори %1. %2"
 
-#: part/part.cpp:1879
+#: part/part.cpp:1878
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4791,22 +4791,22 @@ msgstr ""
 "направените промени от другата програма.<nl/><nl/>Искате ли да продължите "
 "презареждането на файла?"
 
-#: part/part.cpp:1883 part/part.cpp:1893
+#: part/part.cpp:1882 part/part.cpp:1892
 #, kde-format
 msgid "File Changed"
 msgstr "Файлът е променен"
 
-#: part/part.cpp:1884
+#: part/part.cpp:1883
 #, kde-format
 msgid "Continue Reloading"
 msgstr "Продължи презареждане"
 
-#: part/part.cpp:1885
+#: part/part.cpp:1884
 #, kde-format
 msgid "Abort Reloading"
 msgstr "Прекъсване на презареждането"
 
-#: part/part.cpp:1889
+#: part/part.cpp:1888
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4820,27 +4820,27 @@ msgstr ""
 "промените, направени в другата програма.<nl/><nl/>Искате ли да затворите "
 "файла?"
 
-#: part/part.cpp:1894
+#: part/part.cpp:1893
 #, kde-format
 msgid "Continue Closing"
 msgstr "Продължаване на затварянето"
 
-#: part/part.cpp:1895
+#: part/part.cpp:1894
 #, kde-format
 msgid "Abort Closing"
 msgstr "Прекъсване на затварянето"
 
-#: part/part.cpp:1902
+#: part/part.cpp:1901
 #, kde-format
 msgid "Do you want to save your changes to \"%1\" or discard them?"
 msgstr "Искате ли да запазите промените си в „%1“ или да ги отхвърлите?"
 
-#: part/part.cpp:1902
+#: part/part.cpp:1901
 #, kde-format
 msgid "Close Document"
 msgstr "Затваряне на документа"
 
-#: part/part.cpp:2037
+#: part/part.cpp:2036
 #, kde-format
 msgid ""
 "This link points to a close document action that does not work when using "
@@ -4849,7 +4849,7 @@ msgstr ""
 "Връзката сочи към операция от затворен документ, която не работи с вграден "
 "визуализатор."
 
-#: part/part.cpp:2043
+#: part/part.cpp:2042
 #, kde-format
 msgid ""
 "This link points to a quit application action that does not work when using "
@@ -4858,59 +4858,59 @@ msgstr ""
 "Връзката сочи към операция от затворена програма, която не работи с вграден "
 "визуализатор."
 
-#: part/part.cpp:2135 part/part.cpp:2155
+#: part/part.cpp:2134 part/part.cpp:2154
 #, kde-format
 msgid "Reloading the document…"
 msgstr "Презареждане на документа…"
 
-#: part/part.cpp:2324 part/toc.cpp:36
+#: part/part.cpp:2323 part/toc.cpp:36
 #, kde-format
 msgid "Contents"
 msgstr "Съдържание"
 
-#: part/part.cpp:2353 part/signaturepanel.cpp:45
+#: part/part.cpp:2352 part/signaturepanel.cpp:45
 #, kde-format
 msgid "Signatures"
 msgstr "Подпис"
 
-#: part/part.cpp:2380
+#: part/part.cpp:2379
 #, kde-format
 msgid "Go to Page"
 msgstr "Към страница"
 
-#: part/part.cpp:2403
+#: part/part.cpp:2402
 #, kde-format
 msgid "&Page:"
 msgstr "&Страница:"
 
-#: part/part.cpp:2496
+#: part/part.cpp:2495
 #, kde-format
 msgid "Enter the new name of the bookmark:"
 msgstr "Въведете ново име за отметката:"
 
-#: part/part.cpp:2542
+#: part/part.cpp:2541
 #, kde-format
 msgid "Rename this Bookmark"
 msgstr "Преименуване на отметката"
 
-#: part/part.cpp:2545
+#: part/part.cpp:2544
 #, kde-format
 msgid "Remove this Bookmark"
 msgstr "Премахване на тази отметка"
 
-#: part/part.cpp:2631 part/part.cpp:2632 part/part.cpp:3586
+#: part/part.cpp:2630 part/part.cpp:2631 part/part.cpp:3585
 #: part/signaturepartutils.cpp:321
 #, kde-format
 msgctxt "File type name and pattern"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: part/part.cpp:2639 part/revisionviewer.cpp:44
+#: part/part.cpp:2638 part/revisionviewer.cpp:44
 #, kde-format
 msgid "Save As"
 msgstr "Запазване като"
 
-#: part/part.cpp:2656
+#: part/part.cpp:2655
 #, kde-format
 msgid ""
 "You have chosen to save an Okular Archive without the file name ending with "
@@ -4919,18 +4919,18 @@ msgstr ""
 "Избрахте да запазите архив на Okular без разширение на файл  „%1“. Това не е "
 "разрешено. Искате ли да изберете друго име?"
 
-#: part/part.cpp:2657
+#: part/part.cpp:2656
 #, kde-format
 msgid "Unsupported extension"
 msgstr "Неподдържано разширение"
 
-#: part/part.cpp:2658
+#: part/part.cpp:2657
 #, kde-format
 msgctxt "@action:button"
 msgid "Choose New Name"
 msgstr "Избиране на ново име"
 
-#: part/part.cpp:2701
+#: part/part.cpp:2700
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4942,17 +4942,17 @@ msgstr ""
 "запишете сега, всички промени, направени в другата програма, ще бъдат "
 "загубени. Сигурни ли сте, че искате да продължите?"
 
-#: part/part.cpp:2704 part/part.cpp:2723 part/part.cpp:2775
+#: part/part.cpp:2703 part/part.cpp:2722 part/part.cpp:2774
 #, kde-format
 msgid "Save - Warning"
 msgstr "Запазване - предупреждение"
 
-#: part/part.cpp:2706
+#: part/part.cpp:2705
 #, kde-format
 msgid "Save a Copy Elsewhere"
 msgstr "Запазване на колие на друго място"
 
-#: part/part.cpp:2722
+#: part/part.cpp:2721
 #, kde-format
 msgid ""
 "The current document is protected with a password.<br />In order to save, "
@@ -4963,12 +4963,12 @@ msgstr ""
 "да бъде презареден. Пак ще бъдете помолени за паролата и вашата история на "
 "отмените/повторенията ще бъде загубена. <br /> искате да продължите?"
 
-#: part/part.cpp:2749
+#: part/part.cpp:2748
 #, kde-format
 msgid "Could not open the temporary file for saving."
 msgstr "Временният файл не може да бъде отворен за запис."
 
-#: part/part.cpp:2762
+#: part/part.cpp:2761
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4979,7 +4979,7 @@ msgstr ""
 "четене. Опитайте да го запазите на друго място или променете разрешенията на "
 "този файл."
 
-#: part/part.cpp:2774
+#: part/part.cpp:2773
 #, kde-format
 msgid ""
 "After saving, the current document format requires the file to be reloaded. "
@@ -4989,24 +4989,24 @@ msgstr ""
 "презареден. Историята ви за отмяна/повторение ще бъде загубена. <br /> "
 "Искате ли да продължите?"
 
-#: part/part.cpp:2789 part/part.cpp:2858 part/part.cpp:2879 part/part.cpp:3634
+#: part/part.cpp:2788 part/part.cpp:2857 part/part.cpp:2878 part/part.cpp:3633
 #, kde-format
 msgid "File could not be saved in '%1'. Try to save it to another location."
 msgstr ""
 "Файлът не може да бъде записан в „%1“. Пробвайте да го запишете в друга "
 "директория."
 
-#: part/part.cpp:2802
+#: part/part.cpp:2801
 #, kde-format
 msgid "Filled form contents"
 msgstr "Попълнено съдържание"
 
-#: part/part.cpp:2805
+#: part/part.cpp:2804
 #, kde-format
 msgid "User annotations"
 msgstr "Потребителски анотации"
 
-#: part/part.cpp:2810
+#: part/part.cpp:2809
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -5017,17 +5017,17 @@ msgstr ""
 "запазване на следните елементи. Моля, използвайте формата <i> архив на "
 "документи Okular </i>, за да ги запазите."
 
-#: part/part.cpp:2814 part/part.cpp:2836
+#: part/part.cpp:2813 part/part.cpp:2835
 #, kde-format
 msgid "Warning"
 msgstr "Внимание"
 
-#: part/part.cpp:2815 part/part.cpp:2837
+#: part/part.cpp:2814 part/part.cpp:2836
 #, kde-format
 msgid "Save as Okular document archive…"
 msgstr "Запазване като архив на документи на Okular…"
 
-#: part/part.cpp:2827
+#: part/part.cpp:2826
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -5040,7 +5040,7 @@ msgstr ""
 "документи Okular </i>, за да ги запазите. Щракнете върху <i> Напред </i>, за "
 "да запазите документа и изхвърлете тези елементи."
 
-#: part/part.cpp:2830
+#: part/part.cpp:2829
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -5054,22 +5054,22 @@ msgstr ""
 "да запазите, но ще загубите тези елементи, както и историята на отмените/"
 "повторенията."
 
-#: part/part.cpp:2832
+#: part/part.cpp:2831
 #, kde-format
 msgid "Continue"
 msgstr "Продължаване"
 
-#: part/part.cpp:2832
+#: part/part.cpp:2831
 #, kde-format
 msgid "Continue losing changes"
 msgstr "Продължаване на загуба на промени"
 
-#: part/part.cpp:2860
+#: part/part.cpp:2859
 #, kde-format
 msgid "File could not be saved in '%1'. %2"
 msgstr "Файлът не може да бъде записан в „%1“. %2"
 
-#: part/part.cpp:2899
+#: part/part.cpp:2898
 #, kde-format
 msgid ""
 "Okular cannot copy %1 to the specified location.\n"
@@ -5080,7 +5080,7 @@ msgstr ""
 "\n"
 "Документът вече не съществува."
 
-#: part/part.cpp:2935
+#: part/part.cpp:2934
 #, kde-format
 msgid ""
 "File could not be saved in '%1'. Error: '%2'. Try to save it to another "
@@ -5089,49 +5089,49 @@ msgstr ""
 "Файлът не можа да бъде запазен в „%1“ . Грешка: „%2“. Опитайте да го "
 "запазите на друго място."
 
-#: part/part.cpp:3206
+#: part/part.cpp:3205
 #, kde-format
 msgid "Expand Whole Section"
 msgstr "Разгъване на целия раздел"
 
-#: part/part.cpp:3207
+#: part/part.cpp:3206
 #, kde-format
 msgid "Collapse Whole Section"
 msgstr "Свиване на целия раздел"
 
-#: part/part.cpp:3223
+#: part/part.cpp:3222
 #, kde-format
 msgid "Sync Thumbnail with Page"
 msgstr "Синхронизиране на миниатюрите със страницата"
 
-#: part/part.cpp:3255
+#: part/part.cpp:3254
 #, kde-format
 msgid "Tools"
 msgstr "Инструменти"
 
-#: part/part.cpp:3443
+#: part/part.cpp:3442
 #, kde-format
 msgctxt "@action:inmenu menu that contains actions to control text to speach"
 msgid "Speak"
 msgstr "Изговаряне на текст"
 
-#: part/part.cpp:3598
+#: part/part.cpp:3597
 #, kde-format
 msgid "Invalid options have been received."
 msgstr "Получени невалидни опции."
 
-#: part/part.cpp:3672
+#: part/part.cpp:3671
 #, kde-format
 msgctxt "@title:window"
 msgid "Print"
 msgstr "Отпечатване"
 
-#: part/part.cpp:3729
+#: part/part.cpp:3728
 #, kde-format
 msgid "Printing this document is not allowed."
 msgstr "Печатането на документа не е разрешено."
 
-#: part/part.cpp:3742
+#: part/part.cpp:3741
 #, kde-format
 msgid ""
 "Could not print the document. Unknown error. Please report to bugs.kde.org"
@@ -5139,7 +5139,7 @@ msgstr ""
 "Грешка при печат на документа. Непозната грешка. Моля, съобщете за грешка на "
 "bugs.kde.org"
 
-#: part/part.cpp:3744
+#: part/part.cpp:3743
 #, kde-format
 msgid ""
 "Could not print the document. Detailed error is \"%1\". Please report to "
@@ -5148,17 +5148,17 @@ msgstr ""
 "Грешка при печат на документа. Подробната грешка е „%1“. Моля, съобщете за "
 "грешка на bugs.kde.org"
 
-#: part/part.cpp:3834
+#: part/part.cpp:3833
 #, kde-format
 msgid "Go to the place you were before"
 msgstr "Назад една стъпка"
 
-#: part/part.cpp:3838
+#: part/part.cpp:3837
 #, kde-format
 msgid "Go to the place you were after"
 msgstr "Напред една стъпка"
 
-#: part/part.cpp:3863
+#: part/part.cpp:3862
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not create temporary file "
@@ -5167,7 +5167,7 @@ msgstr ""
 "<qt><strong>Грешка!</strong> Не може да бъде създаден временен файл "
 "<nobr><strong>%1</strong></nobr>.</qt>"
 
-#: part/part.cpp:3875
+#: part/part.cpp:3874
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not open the file <nobr><strong>%1</"
@@ -5176,7 +5176,7 @@ msgstr ""
 "<qt><strong>Грешка!</strong> Файлът <nobr><strong>%1</strong></nobr> не може "
 "да бъде отворен за разкомпресиране и няма да бъде зареден.</qt>"
 
-#: part/part.cpp:3879
+#: part/part.cpp:3878
 #, kde-format
 msgid ""
 "<qt>This error typically occurs if you do not have enough permissions to "
@@ -5190,7 +5190,7 @@ msgstr ""
 "това изберете опцията „Свойства“ и изберете Раздел „Разрешения“ в отворения "
 "прозорец.</qt>"
 
-#: part/part.cpp:3901
+#: part/part.cpp:3900
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not uncompress the file <nobr><strong>"
@@ -5199,7 +5199,7 @@ msgstr ""
 "<qt><strong>Грешка!</strong> Файлът <nobr><strong>%1</strong></nobr> не може "
 "да бъде разкомпресиран и няма да бъде зареден.</qt>"
 
-#: part/part.cpp:3905
+#: part/part.cpp:3904
 #, kde-format
 msgid ""
 "<qt>This error typically occurs if the file is corrupt. If you want to be "
@@ -5209,27 +5209,27 @@ msgstr ""
 "опитайте се да го разкомпресирате ръчно използвайки програма от командния "
 "ред.</qt>"
 
-#: part/part.cpp:3931
+#: part/part.cpp:3930
 #, kde-format
 msgid "No Bookmarks"
 msgstr "Няма отметки"
 
-#: part/part.cpp:4002
+#: part/part.cpp:4001
 #, kde-format
 msgid "There was a problem sharing the document: %1"
 msgstr "Възникна проблем при споделянето на документа: %1"
 
-#: part/part.cpp:4002 part/part.cpp:4008
+#: part/part.cpp:4001 part/part.cpp:4007
 #, kde-format
 msgid "Share"
 msgstr "Споделени"
 
-#: part/part.cpp:4006
+#: part/part.cpp:4005
 #, kde-format
 msgid "Document shared successfully"
 msgstr "Документът е споделен успешно"
 
-#: part/part.cpp:4008
+#: part/part.cpp:4007
 #, kde-format
 msgid "You can find the shared document at: <a href=\"%1\">%1</a>"
 msgstr "Можете да намерите споделения документ на адрес: <a href=„%1“> %1 </a>"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: okular\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 00:59+0000\n"
+"POT-Creation-Date: 2026-12-09 01:02+0000\n"
 "PO-Revision-Date: 2026-11-21 20:08+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -383,7 +383,7 @@ msgstr ""
 msgid "The page print size is invalid"
 msgstr "Sahifani çop etiş ölçami yaroqsiz"
 
-#: core/document.cpp:5459 part/part.cpp:1141
+#: core/document.cpp:5459 part/part.cpp:1140
 #, kde-format
 msgid "Could not open '%1'. File does not exist"
 msgstr "'%1' ni oçib bölmadi. Fayl mavjud emas"
@@ -1677,7 +1677,7 @@ msgctxt "Page label (number)"
 msgid "Page %1 (%2)"
 msgstr "Sahifa %1 (%2)"
 
-#: part/annotationmodel.cpp:324 part/part.cpp:3220
+#: part/annotationmodel.cpp:324 part/part.cpp:3219
 #, kde-format
 msgid "Page %1"
 msgstr "Sahifa %1"
@@ -1696,12 +1696,12 @@ msgid "&Open Pop-up Note"
 msgstr "Qalqib çiquvçi eslatmani &oçiş"
 
 #: part/annotationpopup.cpp:138 part/annotationpopup.cpp:207
-#: part/bookmarklist.cpp:263 part/part.cpp:2301 part/part.cpp:3226
+#: part/bookmarklist.cpp:263 part/part.cpp:2300 part/part.cpp:3225
 #, kde-format
 msgid "Remove Bookmark"
 msgstr "Xatçöpni olib taşlaş"
 
-#: part/annotationpopup.cpp:142 part/annotationpopup.cpp:210 part/part.cpp:3228
+#: part/annotationpopup.cpp:142 part/annotationpopup.cpp:210 part/part.cpp:3227
 #, kde-format
 msgid "Add Bookmark"
 msgstr "Xatçöp qöşiş"
@@ -1734,7 +1734,7 @@ msgstr "DRM tomonidan nusxa oliş taqiqlangan"
 msgid "&Delete"
 msgstr "&Öçiriş"
 
-#: part/annotationpopup.cpp:179 part/annotationpopup.cpp:236 part/part.cpp:747
+#: part/annotationpopup.cpp:179 part/annotationpopup.cpp:236 part/part.cpp:746
 #: part/propertiesdialog.cpp:54
 #, kde-format
 msgid "&Properties"
@@ -2316,7 +2316,7 @@ msgstr[1] ""
 "\n"
 "%2 ta xatçöp"
 
-#: part/bookmarklist.cpp:130 part/part.cpp:417
+#: part/bookmarklist.cpp:130 part/part.cpp:416
 #, kde-format
 msgid "Bookmarks"
 msgstr "Xatçöplar"
@@ -2332,12 +2332,12 @@ msgstr "Barça hujjatlar uçun körsatiş"
 msgid "Search…"
 msgstr "Qidiriş…"
 
-#: part/bookmarklist.cpp:259 part/bookmarklist.cpp:293 part/part.cpp:3208
+#: part/bookmarklist.cpp:259 part/bookmarklist.cpp:293 part/part.cpp:3207
 #, kde-format
 msgid "Expand All"
 msgstr "Barçasini yoyiş"
 
-#: part/bookmarklist.cpp:260 part/bookmarklist.cpp:294 part/part.cpp:3209
+#: part/bookmarklist.cpp:260 part/bookmarklist.cpp:294 part/part.cpp:3208
 #, kde-format
 msgid "Collapse All"
 msgstr "Hammasini yopiş"
@@ -2347,8 +2347,8 @@ msgstr "Hammasini yopiş"
 msgid "Go to This Bookmark"
 msgstr "Uşbu xatçöpga ötiş"
 
-#: part/bookmarklist.cpp:262 part/bookmarklist.cpp:299 part/part.cpp:689
-#: part/part.cpp:2496
+#: part/bookmarklist.cpp:262 part/bookmarklist.cpp:299 part/part.cpp:688
+#: part/part.cpp:2495
 #, kde-format
 msgid "Rename Bookmark"
 msgstr "Xatçöp nomini özgartiriş"
@@ -3787,7 +3787,7 @@ msgctxt "Enable regular expression search in the side navigation panels"
 msgid "Regular Expression"
 msgstr "Muntazam ifoda"
 
-#: part/layers.cpp:33 part/part.cpp:2344
+#: part/layers.cpp:33 part/part.cpp:2343
 #, kde-format
 msgid "Layers"
 msgstr "Qatlamlar"
@@ -4025,7 +4025,7 @@ msgstr[1] "Matn (%1 ta belgi)"
 msgid "Copy to Clipboard"
 msgstr "Almaşiş buferiga nusxalaş"
 
-#: part/pageview.cpp:3145 part/pageview.cpp:3364 part/part.cpp:842
+#: part/pageview.cpp:3145 part/pageview.cpp:3364 part/part.cpp:841
 #, kde-format
 msgid "Copy Text (Without line breaks)"
 msgstr "Matndan nusxa oliş (qator uzilişlarisiz)"
@@ -4080,7 +4080,7 @@ msgstr "Matnni nusxalaş"
 msgid "Go to '%1'"
 msgstr "'%1' ga ötiş"
 
-#: part/pageview.cpp:4433 part/part.cpp:3231
+#: part/pageview.cpp:4433 part/part.cpp:3230
 #, kde-format
 msgid "Fit Width"
 msgstr "Kenglik böyiça moslaştiriş"
@@ -4389,17 +4389,17 @@ msgstr "&Xatçöplar"
 msgid "Viewer Toolbar"
 msgstr "Köruvçi asboblar paneli"
 
-#: part/part.cpp:407 part/thumbnaillist.cpp:46
+#: part/part.cpp:406 part/thumbnaillist.cpp:46
 #, kde-format
 msgid "Thumbnails"
 msgstr "Eskizlar"
 
-#: part/part.cpp:413 part/preferencesdialog.cpp:50 part/side_reviews.cpp:97
+#: part/part.cpp:412 part/preferencesdialog.cpp:50 part/side_reviews.cpp:97
 #, kde-format
 msgid "Annotations"
 msgstr "Izohlar"
 
-#: part/part.cpp:437
+#: part/part.cpp:436
 #, kde-format
 msgid ""
 "This document contains annotations or form data that were saved internally "
@@ -4412,7 +4412,7 @@ msgstr ""
 ">Agar hujjatni tahrirlaşni davom ettirmoqçi bölsangiz, ularni köçiriş uçun "
 "faylga saqlang."
 
-#: part/part.cpp:445
+#: part/part.cpp:444
 #, kde-format
 msgid ""
 "This document has embedded files. <a href=\"okular:/embeddedfiles\">Click "
@@ -4422,7 +4422,7 @@ msgstr ""
 "\">Ularni köriş uçun bu yerga bosing</a> yoki Fayl -> Içiga joylangan "
 "fayllar menyusiga öting."
 
-#: part/part.cpp:469
+#: part/part.cpp:468
 #, kde-format
 msgctxt "This is a normal pdf feature, but can be abused by hostile parties"
 msgid ""
@@ -4432,213 +4432,213 @@ msgstr ""
 "Uşbu hujjatda çop etilganda yaşirin bölişi yoki boşqaça körinişi mumkin "
 "bölgan elementlar mavjud. Muhim hujjatlar uçun ikkalasini ham tekşiring."
 
-#: part/part.cpp:480
+#: part/part.cpp:479
 #, kde-format
 msgid ""
 "Signing in progress. You can adjust the position and size of the signature"
 msgstr ""
 "Imzolaş davom etmoqda. Imzoning joylaşuvi va ölçamini moslaştirişingiz mumkin"
 
-#: part/part.cpp:482
+#: part/part.cpp:481
 #, kde-format
 msgctxt "@action:button finish the signing process"
 msgid "Finish Signing"
 msgstr "Imzolaşni yakunlaş"
 
-#: part/part.cpp:652
+#: part/part.cpp:651
 #, kde-format
 msgctxt "Previous page"
 msgid "Previous"
 msgstr "Oldingi"
 
-#: part/part.cpp:653
+#: part/part.cpp:652
 #, kde-format
 msgid "Go back to the Previous Page"
 msgstr "Oldingi sahifaga qaytiş"
 
-#: part/part.cpp:654
+#: part/part.cpp:653
 #, kde-format
 msgid "Moves to the previous page of the document"
 msgstr "Hujjatning oldingi sahifasiga ötadi"
 
-#: part/part.cpp:661
+#: part/part.cpp:660
 #, kde-format
 msgctxt "Next page"
 msgid "Next"
 msgstr "Keyingi"
 
-#: part/part.cpp:662
+#: part/part.cpp:661
 #, kde-format
 msgid "Advance to the Next Page"
 msgstr "Keyingi sahifaga ötiş"
 
-#: part/part.cpp:663
+#: part/part.cpp:662
 #, kde-format
 msgid "Moves to the next page of the document"
 msgstr "Hujjatning keyingi sahifasiga ötadi"
 
-#: part/part.cpp:671
+#: part/part.cpp:670
 #, kde-format
 msgid "Beginning of the document"
 msgstr "Hujjatning boşi"
 
-#: part/part.cpp:672
+#: part/part.cpp:671
 #, kde-format
 msgid "Moves to the beginning of the document"
 msgstr "Hujjatning boşiga ötadi"
 
-#: part/part.cpp:676
+#: part/part.cpp:675
 #, kde-format
 msgid "End of the document"
 msgstr "Hujjatning oxiri"
 
-#: part/part.cpp:677
+#: part/part.cpp:676
 #, kde-format
 msgid "Moves to the end of the document"
 msgstr "Hujjatning oxiriga ötadi"
 
-#: part/part.cpp:691
+#: part/part.cpp:690
 #, kde-format
 msgid "Rename the current bookmark"
 msgstr "Joriy xatçöp nomini özgartiriş"
 
-#: part/part.cpp:695
+#: part/part.cpp:694
 #, kde-format
 msgid "Previous Bookmark"
 msgstr "Oldingi xatçöp"
 
-#: part/part.cpp:697
+#: part/part.cpp:696
 #, kde-format
 msgid "Go to the previous bookmark"
 msgstr "Oldingi xatçöpga ötiş"
 
-#: part/part.cpp:701
+#: part/part.cpp:700
 #, kde-format
 msgid "Next Bookmark"
 msgstr "Keyingi xatçöp"
 
-#: part/part.cpp:703
+#: part/part.cpp:702
 #, kde-format
 msgid "Go to the next bookmark"
 msgstr "Keyingi xatçöpga ötiş"
 
-#: part/part.cpp:733
+#: part/part.cpp:732
 #, kde-format
 msgid "Configure Okular…"
 msgstr "Okular sozlamalari…"
 
-#: part/part.cpp:736
+#: part/part.cpp:735
 #, kde-format
 msgid "Configure Viewer…"
 msgstr "Köruvçi sozlamalari…"
 
-#: part/part.cpp:772
+#: part/part.cpp:771
 #, kde-format
 msgid "About Backend"
 msgstr "Bekend haqida"
 
-#: part/part.cpp:777
+#: part/part.cpp:776
 #, kde-format
 msgid "Reloa&d"
 msgstr "&Qaytadan yuklaş"
 
-#: part/part.cpp:779
+#: part/part.cpp:778
 #, kde-format
 msgid "Reload the current document from disk."
 msgstr "Joriy hujjatni diskdan qayta yuklaş."
 
-#: part/part.cpp:785
+#: part/part.cpp:784
 #, kde-format
 msgid "Close &Find Bar"
 msgstr "&Qidiruv panelini yopiş"
 
-#: part/part.cpp:790
+#: part/part.cpp:789
 #, kde-format
 msgid "Page Number"
 msgstr "Sahifa raqami"
 
-#: part/part.cpp:794
+#: part/part.cpp:793
 #, kde-format
 msgctxt "@action"
 msgid "Configure Color Modes…"
 msgstr "Rang rejimlarini sozlaş…"
 
-#: part/part.cpp:834 part/part.cpp:3236
+#: part/part.cpp:833 part/part.cpp:3235
 #, kde-format
 msgid "Paste Annotation"
 msgstr "Izohni qöyiş"
 
-#: part/part.cpp:852
+#: part/part.cpp:851
 #, kde-format
 msgid "Select All Text on Current Page"
 msgstr "Joriy sahifadagi barça matnni tanlaş"
 
-#: part/part.cpp:865
+#: part/part.cpp:864
 #, kde-format
 msgid "Show S&idebar"
 msgstr "&Yon panelni körsatiş"
 
-#: part/part.cpp:874
+#: part/part.cpp:873
 #, kde-format
 msgid "Show &Page Bar"
 msgstr "&Sahifalar panelini körsatiş"
 
-#: part/part.cpp:880
+#: part/part.cpp:879
 #, kde-format
 msgid "Show &Signatures Panel"
 msgstr "&Imzolar panelini körsatiş"
 
-#: part/part.cpp:891
+#: part/part.cpp:890
 #, kde-format
 msgid "&Embedded Files"
 msgstr "&Içiga joylangan fayllar"
 
-#: part/part.cpp:897
+#: part/part.cpp:896
 #, kde-format
 msgid "E&xport As"
 msgstr "Şu sifatida &eksport qiliş"
 
-#: part/part.cpp:914
+#: part/part.cpp:913
 #, kde-format
 msgid "S&hare"
 msgstr "&Ulaşiş"
 
-#: part/part.cpp:923
+#: part/part.cpp:922
 #, kde-format
 msgid "P&resentation"
 msgstr "&Taqdimot"
 
-#: part/part.cpp:930
+#: part/part.cpp:929
 #, kde-format
 msgid "Open Con&taining Folder"
 msgstr "Fayl joylaşgan &jildni oçiş"
 
-#: part/part.cpp:944
+#: part/part.cpp:943
 #, kde-format
 msgid "&Import PostScript as PDF…"
 msgstr "PostScript-ni PDF sifatida &import qiliş…"
 
-#: part/part.cpp:948
+#: part/part.cpp:947
 #, kde-format
 msgid "Switch Blackscreen Mode"
 msgstr "Qora ekran rejimiga ötiş"
 
-#: part/part.cpp:956
+#: part/part.cpp:955
 #, kde-format
 msgid "Erase Drawing"
 msgstr "Çizmani öçiriş"
 
-#: part/part.cpp:961
+#: part/part.cpp:960
 #, kde-format
 msgid "Configure Annotations…"
 msgstr "Izohlarni sozlaş…"
 
-#: part/part.cpp:966
+#: part/part.cpp:965
 #, kde-format
 msgid "Play/Pause Presentation"
 msgstr "Taqdimotni ijro etiş/vaqtinça töxtatiş"
 
-#: part/part.cpp:1118
+#: part/part.cpp:1117
 #, kde-format
 msgid ""
 "You have just modified the open document, but this kind of document can not "
@@ -4649,27 +4649,27 @@ msgstr ""
 "saqlab bölmaydi.\n"
 "Okular yopilgandan söng barça özgartirişlar yöqoladi."
 
-#: part/part.cpp:1119
+#: part/part.cpp:1118
 #, kde-format
 msgid "Document can't be saved"
 msgstr "Hujjatni saqlab bölmaydi"
 
-#: part/part.cpp:1148
+#: part/part.cpp:1147
 #, kde-format
 msgid "Could not open '%1' (%2) "
 msgstr "'%1' (%2) ni oçib bölmadi "
 
-#: part/part.cpp:1201
+#: part/part.cpp:1200
 #, kde-format
 msgid "The loading of %1 has been canceled."
 msgstr "%1 yuklanişi bekor qilindi."
 
-#: part/part.cpp:1217
+#: part/part.cpp:1216
 #, kde-format
 msgid "Could not open %1. Reason: %2"
 msgstr "%1 ni oçib bölmadi. Sababi: %2"
 
-#: part/part.cpp:1311
+#: part/part.cpp:1310
 #, kde-format
 msgid ""
 "The program \"ps2pdf\" was not found, so Okular can not import PS files "
@@ -4678,45 +4678,45 @@ msgstr ""
 "\"ps2pdf\" dasturi topilmadi, şuning uçun Okular uning yordamida PS "
 "fayllarini import qila olmaydi."
 
-#: part/part.cpp:1311
+#: part/part.cpp:1310
 #, kde-format
 msgid "ps2pdf not found"
 msgstr "ps2pdf topilmadi"
 
-#: part/part.cpp:1316
+#: part/part.cpp:1315
 #, kde-format
 msgid "PostScript files (%1)"
 msgstr "PostScript fayllari (%1)"
 
-#: part/part.cpp:1331
+#: part/part.cpp:1330
 #, kde-format
 msgid "Importing PS file as PDF (this may take a while)…"
 msgstr "PS fayli PDF sifatida import qilinmoqda (bu biroz vaqt olişi mumkin)…"
 
-#: part/part.cpp:1463
+#: part/part.cpp:1462
 #, kde-format
 msgctxt "%1 is filename of the file to open"
 msgid "Please enter the password to read the document: %1"
 msgstr "Hujjatni öqiş uçun parolni kiriting: %1"
 
-#: part/part.cpp:1465
+#: part/part.cpp:1464
 #, kde-format
 msgctxt "%1 is filename of the file to open"
 msgid "Incorrect password. Try again: %1"
 msgstr "Notöğri parol. Qayta urinib köring: %1"
 
-#: part/part.cpp:1476
+#: part/part.cpp:1475
 #, kde-format
 msgid "Document Password"
 msgstr "Hujjat paroli"
 
-#: part/part.cpp:1599
+#: part/part.cpp:1598
 #, kde-format
 msgid "This document has XFA forms, which are currently <b>unsupported</b>."
 msgstr ""
 "Uşbu hujjatda hozirda <b>qöllab-quvvatlanmaydigan</b> XFA şakllari mavjud."
 
-#: part/part.cpp:1606
+#: part/part.cpp:1605
 #, kde-format
 msgid ""
 "This document has forms. Click on the button to interact with them, or use "
@@ -4725,7 +4725,7 @@ msgstr ""
 "Uşbu hujjatda şakllar (formalar) mavjud. Ular bilan işlaş uçun tugmani "
 "bosing yoki Köriş -> Şakllarni körsatiş menyusidan foydalaning."
 
-#: part/part.cpp:1623
+#: part/part.cpp:1622
 #, kde-format
 msgid ""
 "All editing and interactive features for this document are disabled. Please "
@@ -4734,7 +4734,7 @@ msgstr ""
 "Uşbu hujjat uçun barça tahrirlaş va interaktiv imkoniyatlar öçirilgan. "
 "Hujjatni tahrirlaş uçun uning nusxasini saqlang va qayta oçing."
 
-#: part/part.cpp:1755
+#: part/part.cpp:1754
 #, kde-format
 msgid ""
 "This document wants to be shown full screen.\n"
@@ -4743,27 +4743,27 @@ msgstr ""
 "Uşbu hujjat töliq ekranda körsatilişini xohlaydi.\n"
 "Oddiy rejimdan çiqib, taqdimot rejimiga ötasizmi?"
 
-#: part/part.cpp:1757
+#: part/part.cpp:1756
 #, kde-format
 msgid "Request to Change Viewing Mode"
 msgstr "Köriş rejimini özgartiriş sörovi"
 
-#: part/part.cpp:1758
+#: part/part.cpp:1757
 #, kde-format
 msgid "Enter Presentation Mode"
 msgstr "Taqdimot rejimiga ötiş"
 
-#: part/part.cpp:1759
+#: part/part.cpp:1758
 #, kde-format
 msgid "Deny Request"
 msgstr "Sörovni rad etiş"
 
-#: part/part.cpp:1849
+#: part/part.cpp:1848
 #, kde-format
 msgid "Could not open %1. %2"
 msgstr "%1 ni oçib bölmadi. %2"
 
-#: part/part.cpp:1879
+#: part/part.cpp:1878
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4777,22 +4777,22 @@ msgstr ""
 "boşqa dasturda qilingan özgarişlar bilan almaştiradi.<nl/><nl/>Faylni qayta "
 "yuklaşni davom ettirişni xohlaysizmi?"
 
-#: part/part.cpp:1883 part/part.cpp:1893
+#: part/part.cpp:1882 part/part.cpp:1892
 #, kde-format
 msgid "File Changed"
 msgstr "Fayl özgardi"
 
-#: part/part.cpp:1884
+#: part/part.cpp:1883
 #, kde-format
 msgid "Continue Reloading"
 msgstr "Qayta yuklaşni davom ettiriş"
 
-#: part/part.cpp:1885
+#: part/part.cpp:1884
 #, kde-format
 msgid "Abort Reloading"
 msgstr "Qayta yuklaşni töxtatiş"
 
-#: part/part.cpp:1889
+#: part/part.cpp:1888
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4806,28 +4806,28 @@ msgstr ""
 "dasturda qilingan özgarişlar bilan almaştiradi.<nl/><nl/>Faylni yopişni "
 "davom ettirişni xohlaysizmi?"
 
-#: part/part.cpp:1894
+#: part/part.cpp:1893
 #, kde-format
 msgid "Continue Closing"
 msgstr "Yopişni davom ettiriş"
 
-#: part/part.cpp:1895
+#: part/part.cpp:1894
 #, kde-format
 msgid "Abort Closing"
 msgstr "Yopişni töxtatiş"
 
-#: part/part.cpp:1902
+#: part/part.cpp:1901
 #, kde-format
 msgid "Do you want to save your changes to \"%1\" or discard them?"
 msgstr ""
 "\"%1\" faylidagi özgarişlarni saqlaşni xohlaysizmi yoki ularni rad etasizmi?"
 
-#: part/part.cpp:1902
+#: part/part.cpp:1901
 #, kde-format
 msgid "Close Document"
 msgstr "Hujjatni yopiş"
 
-#: part/part.cpp:2037
+#: part/part.cpp:2036
 #, kde-format
 msgid ""
 "This link points to a close document action that does not work when using "
@@ -4836,7 +4836,7 @@ msgstr ""
 "Uşbu havola içki örnatilgan köruvçidan foydalanilganda işlamaydigan hujjatni "
 "yopiş amaliga işora qiladi."
 
-#: part/part.cpp:2043
+#: part/part.cpp:2042
 #, kde-format
 msgid ""
 "This link points to a quit application action that does not work when using "
@@ -4845,59 +4845,59 @@ msgstr ""
 "Uşbu havola içki örnatilgan köruvçidan foydalanilganda işlamaydigan "
 "dasturdan çiqiş amaliga işora qiladi."
 
-#: part/part.cpp:2135 part/part.cpp:2155
+#: part/part.cpp:2134 part/part.cpp:2154
 #, kde-format
 msgid "Reloading the document…"
 msgstr "Hujjat qayta yuklanmoqda…"
 
-#: part/part.cpp:2324 part/toc.cpp:36
+#: part/part.cpp:2323 part/toc.cpp:36
 #, kde-format
 msgid "Contents"
 msgstr "Mundarija"
 
-#: part/part.cpp:2353 part/signaturepanel.cpp:45
+#: part/part.cpp:2352 part/signaturepanel.cpp:45
 #, kde-format
 msgid "Signatures"
 msgstr "Imzolar"
 
-#: part/part.cpp:2380
+#: part/part.cpp:2379
 #, kde-format
 msgid "Go to Page"
 msgstr "Sahifaga ötiş"
 
-#: part/part.cpp:2403
+#: part/part.cpp:2402
 #, kde-format
 msgid "&Page:"
 msgstr "&Sahifa:"
 
-#: part/part.cpp:2496
+#: part/part.cpp:2495
 #, kde-format
 msgid "Enter the new name of the bookmark:"
 msgstr "Xatçöpning yangi nomini kiriting:"
 
-#: part/part.cpp:2542
+#: part/part.cpp:2541
 #, kde-format
 msgid "Rename this Bookmark"
 msgstr "Uşbu xatçöp nomini özgartiriş"
 
-#: part/part.cpp:2545
+#: part/part.cpp:2544
 #, kde-format
 msgid "Remove this Bookmark"
 msgstr "Uşbu xatçöpni olib taşlaş"
 
-#: part/part.cpp:2631 part/part.cpp:2632 part/part.cpp:3586
+#: part/part.cpp:2630 part/part.cpp:2631 part/part.cpp:3585
 #: part/signaturepartutils.cpp:321
 #, kde-format
 msgctxt "File type name and pattern"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: part/part.cpp:2639 part/revisionviewer.cpp:44
+#: part/part.cpp:2638 part/revisionviewer.cpp:44
 #, kde-format
 msgid "Save As"
 msgstr "Boşqaça saqlaş"
 
-#: part/part.cpp:2656
+#: part/part.cpp:2655
 #, kde-format
 msgid ""
 "You have chosen to save an Okular Archive without the file name ending with "
@@ -4907,18 +4907,18 @@ msgstr ""
 "saqlaşni tanladingiz. Bunga ruxsat berilmaydi, yangi nom tanlaşni "
 "xohlaysizmi?"
 
-#: part/part.cpp:2657
+#: part/part.cpp:2656
 #, kde-format
 msgid "Unsupported extension"
 msgstr "Qöllab-quvvatlanmaydigan kengaytma"
 
-#: part/part.cpp:2658
+#: part/part.cpp:2657
 #, kde-format
 msgctxt "@action:button"
 msgid "Choose New Name"
 msgstr "Yangi nom tanlaş"
 
-#: part/part.cpp:2701
+#: part/part.cpp:2700
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4930,17 +4930,17 @@ msgstr ""
 "hozir saqlasangiz, boşqa dasturda qilingan barça özgarişlar yöqoladi. Davom "
 "etişga işonçingiz komilmi?"
 
-#: part/part.cpp:2704 part/part.cpp:2723 part/part.cpp:2775
+#: part/part.cpp:2703 part/part.cpp:2722 part/part.cpp:2774
 #, kde-format
 msgid "Save - Warning"
 msgstr "Saqlaş - Ogohlantiriş"
 
-#: part/part.cpp:2706
+#: part/part.cpp:2705
 #, kde-format
 msgid "Save a Copy Elsewhere"
 msgstr "Nusxasini boşqa joyga saqlaş"
 
-#: part/part.cpp:2722
+#: part/part.cpp:2721
 #, kde-format
 msgid ""
 "The current document is protected with a password.<br />In order to save, "
@@ -4951,12 +4951,12 @@ msgstr ""
 "kerak. Sizdan parol qayta söraladi va bekor qiliş/qayta bajariş tarixi "
 "yöqoladi.<br />Davom etişni xohlaysizmi?"
 
-#: part/part.cpp:2749
+#: part/part.cpp:2748
 #, kde-format
 msgid "Could not open the temporary file for saving."
 msgstr "Saqlaş uçun vaqtinçalik faylni oçib bölmadi."
 
-#: part/part.cpp:2762
+#: part/part.cpp:2761
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4967,7 +4967,7 @@ msgstr ""
 "ustiga yozib bölmadi. Boşqa joyga saqlab köring yoki fayl ruxsatlarini "
 "özgartiring."
 
-#: part/part.cpp:2774
+#: part/part.cpp:2773
 #, kde-format
 msgid ""
 "After saving, the current document format requires the file to be reloaded. "
@@ -4976,22 +4976,22 @@ msgstr ""
 "Saqlangandan söng, joriy hujjat formati faylni qayta yuklaşni talab qiladi. "
 "Bekor qiliş/qayta bajariş tarixi yöqoladi.<br />Davom etişni xohlaysizmi?"
 
-#: part/part.cpp:2789 part/part.cpp:2858 part/part.cpp:2879 part/part.cpp:3634
+#: part/part.cpp:2788 part/part.cpp:2857 part/part.cpp:2878 part/part.cpp:3633
 #, kde-format
 msgid "File could not be saved in '%1'. Try to save it to another location."
 msgstr "Faylni '%1' içiga saqlab bölmadi. Uni boşqa joyga saqlab köring."
 
-#: part/part.cpp:2802
+#: part/part.cpp:2801
 #, kde-format
 msgid "Filled form contents"
 msgstr "Töldirilgan şakl maʼlumotlari"
 
-#: part/part.cpp:2805
+#: part/part.cpp:2804
 #, kde-format
 msgid "User annotations"
 msgstr "Foydalanuvçi izohlari"
 
-#: part/part.cpp:2810
+#: part/part.cpp:2809
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -5002,17 +5002,17 @@ msgstr ""
 "elementlarni saqlaşni qöllab-quvvatlamaydi. Ularni saqlab qoliş uçun "
 "<i>Okular hujjat arxivi</i> formatidan foydalaning."
 
-#: part/part.cpp:2814 part/part.cpp:2836
+#: part/part.cpp:2813 part/part.cpp:2835
 #, kde-format
 msgid "Warning"
 msgstr "Ogohlantiriş"
 
-#: part/part.cpp:2815 part/part.cpp:2837
+#: part/part.cpp:2814 part/part.cpp:2836
 #, kde-format
 msgid "Save as Okular document archive…"
 msgstr "Okular hujjat arxivi sifatida saqlaş…"
 
-#: part/part.cpp:2827
+#: part/part.cpp:2826
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -5025,7 +5025,7 @@ msgstr ""
 "<i>Okular hujjat arxivi</i> formatidan foydalaning. Hujjatni saqlaş va uşbu "
 "elementlardan voz keçiş uçun <i>Davom etiş</i> tugmasini bosing."
 
-#: part/part.cpp:2830
+#: part/part.cpp:2829
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -5039,22 +5039,22 @@ msgstr ""
 "etiş</i> tugmasini bosing, ammo uşbu elementlar hamda bekor qiliş/qayta "
 "bajariş tarixi yöqoladi."
 
-#: part/part.cpp:2832
+#: part/part.cpp:2831
 #, kde-format
 msgid "Continue"
 msgstr "Davom etiş"
 
-#: part/part.cpp:2832
+#: part/part.cpp:2831
 #, kde-format
 msgid "Continue losing changes"
 msgstr "Özgarişlarni yöqotib davom etiş"
 
-#: part/part.cpp:2860
+#: part/part.cpp:2859
 #, kde-format
 msgid "File could not be saved in '%1'. %2"
 msgstr "Faylni '%1' içiga saqlab bölmadi. %2"
 
-#: part/part.cpp:2899
+#: part/part.cpp:2898
 #, kde-format
 msgid ""
 "Okular cannot copy %1 to the specified location.\n"
@@ -5065,7 +5065,7 @@ msgstr ""
 "\n"
 "Hujjat endi mavjud emas."
 
-#: part/part.cpp:2935
+#: part/part.cpp:2934
 #, kde-format
 msgid ""
 "File could not be saved in '%1'. Error: '%2'. Try to save it to another "
@@ -5074,49 +5074,49 @@ msgstr ""
 "Faylni '%1' içiga saqlab bölmadi. Xatolik: '%2'. Uni boşqa joyga saqlab "
 "köring."
 
-#: part/part.cpp:3206
+#: part/part.cpp:3205
 #, kde-format
 msgid "Expand Whole Section"
 msgstr "Butun bölimni yoyiş"
 
-#: part/part.cpp:3207
+#: part/part.cpp:3206
 #, kde-format
 msgid "Collapse Whole Section"
 msgstr "Butun bölimni yiğib qöyiş"
 
-#: part/part.cpp:3223
+#: part/part.cpp:3222
 #, kde-format
 msgid "Sync Thumbnail with Page"
 msgstr "Miniatyurani sahifa bilan sinxronlaş"
 
-#: part/part.cpp:3255
+#: part/part.cpp:3254
 #, kde-format
 msgid "Tools"
 msgstr "Asboblar"
 
-#: part/part.cpp:3443
+#: part/part.cpp:3442
 #, kde-format
 msgctxt "@action:inmenu menu that contains actions to control text to speach"
 msgid "Speak"
 msgstr "Ovoz çiqarib öqiş"
 
-#: part/part.cpp:3598
+#: part/part.cpp:3597
 #, kde-format
 msgid "Invalid options have been received."
 msgstr "Yaroqsiz parametrlar qabul qilindi."
 
-#: part/part.cpp:3672
+#: part/part.cpp:3671
 #, kde-format
 msgctxt "@title:window"
 msgid "Print"
 msgstr "Bosib çiqariş"
 
-#: part/part.cpp:3729
+#: part/part.cpp:3728
 #, kde-format
 msgid "Printing this document is not allowed."
 msgstr "Uşbu hujjatni çop etişga ruxsat berilmagan."
 
-#: part/part.cpp:3742
+#: part/part.cpp:3741
 #, kde-format
 msgid ""
 "Could not print the document. Unknown error. Please report to bugs.kde.org"
@@ -5124,7 +5124,7 @@ msgstr ""
 "Hujjatni çop etib bölmadi. Nomaʼlum xatolik. Iltimos, bugs.kde.org saytiga "
 "xabar bering"
 
-#: part/part.cpp:3744
+#: part/part.cpp:3743
 #, kde-format
 msgid ""
 "Could not print the document. Detailed error is \"%1\". Please report to "
@@ -5133,17 +5133,17 @@ msgstr ""
 "Hujjatni çop etib bölmadi. Batafsil xatolik: \"%1\". Iltimos, bugs.kde.org "
 "saytiga xabar bering"
 
-#: part/part.cpp:3834
+#: part/part.cpp:3833
 #, kde-format
 msgid "Go to the place you were before"
 msgstr "Avvalgi joyga qaytiş"
 
-#: part/part.cpp:3838
+#: part/part.cpp:3837
 #, kde-format
 msgid "Go to the place you were after"
 msgstr "Keyingi joyga ötiş"
 
-#: part/part.cpp:3863
+#: part/part.cpp:3862
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not create temporary file "
@@ -5152,7 +5152,7 @@ msgstr ""
 "<qt><strong>Fayl xatoligi!</strong> <nobr><strong>%1</strong></nobr> "
 "vaqtinçalik faylini yaratib bölmadi.</qt>"
 
-#: part/part.cpp:3875
+#: part/part.cpp:3874
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not open the file <nobr><strong>%1</"
@@ -5161,7 +5161,7 @@ msgstr ""
 "<qt><strong>Fayl xatoligi!</strong> Arxivdan çiqariş uçun <nobr><strong>%1</"
 "strong></nobr> faylini oçib bölmadi. Fayl yuklanmaydi.</qt>"
 
-#: part/part.cpp:3879
+#: part/part.cpp:3878
 #, kde-format
 msgid ""
 "<qt>This error typically occurs if you do not have enough permissions to "
@@ -5174,7 +5174,7 @@ msgstr ""
 "tugmasini bosib, 'Xossalar' bandini tanlab va oçilgan oynada 'Ruxsatlar' "
 "varaqasiga ötib egalik huquqi va ruxsatlarni tekşirişingiz mumkin.</qt>"
 
-#: part/part.cpp:3901
+#: part/part.cpp:3900
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not uncompress the file <nobr><strong>"
@@ -5183,7 +5183,7 @@ msgstr ""
 "<qt><strong>Fayl xatoligi!</strong> <nobr><strong>%1</strong></nobr> faylini "
 "arxivdan çiqarib bölmadi. Fayl yuklanmaydi.</qt>"
 
-#: part/part.cpp:3905
+#: part/part.cpp:3904
 #, kde-format
 msgid ""
 "<qt>This error typically occurs if the file is corrupt. If you want to be "
@@ -5193,27 +5193,27 @@ msgstr ""
 "uçun buyruq satri vositalari yordamida faylni qölda arxivdan çiqarib köring."
 "</qt>"
 
-#: part/part.cpp:3931
+#: part/part.cpp:3930
 #, kde-format
 msgid "No Bookmarks"
 msgstr "Xatçöplar yöq"
 
-#: part/part.cpp:4002
+#: part/part.cpp:4001
 #, kde-format
 msgid "There was a problem sharing the document: %1"
 msgstr "Hujjatni ulaşişda muammo yuz berdi: %1"
 
-#: part/part.cpp:4002 part/part.cpp:4008
+#: part/part.cpp:4001 part/part.cpp:4007
 #, kde-format
 msgid "Share"
 msgstr "Ulaşiş"
 
-#: part/part.cpp:4006
+#: part/part.cpp:4005
 #, kde-format
 msgid "Document shared successfully"
 msgstr "Hujjat muvaffaqiyatli ulaşildi"
 
-#: part/part.cpp:4008
+#: part/part.cpp:4007
 #, kde-format
 msgid "You can find the shared document at: <a href=\"%1\">%1</a>"
 msgstr "Ulaşilgan hujjatni bu yerdan topişingiz mumkin: <a href=\"%1\">%1</a>"

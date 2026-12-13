@@ -461,6 +461,7 @@
           <li xml:lang="nl">Ondersteuning voor het aanmaken van eIDAS CAdES-B digitale handtekeningen in pdf-documenten.</li>
           <li xml:lang="pt-BR">Suporte para a criação de assinaturas digitais CAdES-B (conforme o padrão eIDAS) em documentos PDF.</li>
           <li xml:lang="ru">Создание цифровых подписей eIDAS CAdES-B в документах PDF.</li>
+          <li xml:lang="sk">Podpora vytvárania digitálnych podpisov eIDAS CAdES-B v dokumentoch PDF.</li>
           <li xml:lang="sl">Podpora za ustvarjanje digitalnih podpisov eIDAS CAdES-B v dokumentih PDF.</li>
           <li xml:lang="sr">Подршка за прављење eIDAS CAdES-B дигиталних потписа у ПДФ документима.</li>
           <li xml:lang="sr-Latn">Podrška za pravljenje eIDAS CAdES-B digitalnih potpisa u PDF dokumentima.</li>
@@ -469,6 +470,7 @@
           <li xml:lang="tr">PDF belgelerinde eIDAS CAdES-B sayısal imzaları desteği eklendi.</li>
           <li xml:lang="uk">Підтримка створення цифрових підписів eIDAS CAdES-B у документах PDF.</li>
           <li xml:lang="uz">PDF hujjatlarida eIDAS CAdES-B raqamli imzolarini yaratişni qöllab-quvvatlaş.</li>
+          <li xml:lang="zh-CN">支持在 PDF 文档中创建 eIDAS CAdES-B 数字签名。</li>
           <li>Export document pages as images.</li>
           <li xml:lang="ar">صدّر صفحات المستند كصور.</li>
           <li xml:lang="bg">Експорт на страниците на документа като изображения.</li>
@@ -481,6 +483,7 @@
           <li xml:lang="nl">Exporteer documentpagina's als afbeeldingen.</li>
           <li xml:lang="pt-BR">Exportar as páginas do documento como imagens.</li>
           <li xml:lang="ru">Экспорт страниц документа в виде изображений.</li>
+          <li xml:lang="sk">Export strán dokumentu ako obrázkov.</li>
           <li xml:lang="sl">Izvoz strani dokumenta kot slike.</li>
           <li xml:lang="sr">Извоз страница документа као слика.</li>
           <li xml:lang="sr-Latn">Izvoz stranica dokumenta kao slika.</li>
@@ -489,6 +492,7 @@
           <li xml:lang="tr">Belge sayfalarını görsel olarak dışa aktarma desteği eklendi.</li>
           <li xml:lang="uk">Підтримка сторінок документа як зображень.</li>
           <li xml:lang="uz">Hujjat sahifalarini tasvir sifatida eksport qiliş.</li>
+          <li xml:lang="zh-CN">支持将文档页面导出为图像。</li>
           <li>Support for PDF files using Brotli compression.</li>
           <li xml:lang="ar">دعم ملفات PDF التي تستخدم ضغط Brotli.</li>
           <li xml:lang="bg">Поддръжка на PDF файлове с компресия Brotli.</li>
@@ -501,6 +505,7 @@
           <li xml:lang="nl">Ondersteuning voor PDF-bestanden die gebruikmaken van Brotli-compressie.</li>
           <li xml:lang="pt-BR">Suporte a arquivos PDF que utilizam compressão Brotli.</li>
           <li xml:lang="ru">Поддержка файлов PDF со сжатием Brotli.</li>
+          <li xml:lang="sk">Podpora súborov PDF s kompresiou Brotli.</li>
           <li xml:lang="sl">Podpora za datoteke PDF z uporabo stiskanja Brotli.</li>
           <li xml:lang="sr">Подршка за ПДФ фајлове са компресијом Brotli.</li>
           <li xml:lang="sr-Latn">Podrška za PDF fajlove sa kompresijom Brotli.</li>
@@ -509,6 +514,7 @@
           <li xml:lang="tr">Brotli sıkıştırmalı PDF dosyaları desteği eklendi.</li>
           <li xml:lang="uk">Підтримка файлів PDF із використанням стиснення Brotli.</li>
           <li xml:lang="uz">Brotli siqişidan foydalanadigan PDF fayllarini qöllab-quvvatlaş.</li>
+          <li xml:lang="zh-CN">支持使用 Brotli 压缩的 PDF 文件。</li>
           <li>Improved digital signing workflow, including password prompts and saving signed documents.</li>
           <li xml:lang="ar">تحسين سير عمل التوقيع الرقمي، بما في ذلك مطالبات كلمة السر وحفظ المستندات الموقعة.</li>
           <li xml:lang="bg">Подобрен работен процес за цифрово подписване, включително заявки за парола и запазване на подписани документи.</li>
@@ -521,6 +527,7 @@
           <li xml:lang="nl">Verbeterde werkmethode voor digitaal ondertekenen, inclusief wachtwoordvragen en het opslaan van ondertekende documenten.</li>
           <li xml:lang="pt-BR">Fluxo de assinatura digital aprimorado, incluindo solicitações de senha e salvamento de documentos assinados.</li>
           <li xml:lang="ru">Улучшенная процедура подписания цифровой подписью, включая запрос пароля и сохранение подписанных документов.</li>
+          <li xml:lang="sk">Vylepšený postup digitálneho podpisovania vrátane výziev na heslo a ukladania podpísaných dokumentov.</li>
           <li xml:lang="sl">Izboljšan potek dela digitalnega podpisovanja, vključno s pozivi za geslo in shranjevanjem podpisanih dokumentov.</li>
           <li xml:lang="sr">Побољшан ток дигиталног потписивања, укључујући упите за лозинку и уписивање потписаних докумената.</li>
           <li xml:lang="sr-Latn">Poboljšan tok digitalnog potpisivanja, uključujući upite za lozinku i upisivanje potpisanih dokumenata.</li>
@@ -529,6 +536,7 @@
           <li xml:lang="tr">İyileştirilmiş sayısal imza iş akışı; parola istemleri ve imzalı belgeleri kaydetme desteği eklendi.</li>
           <li xml:lang="uk">Удосконалений процес цифрового підписування, зокрема запити щодо пароля та збереження підписаних документів.</li>
           <li xml:lang="uz">Parol sörövlari va imzolangan hujjatlarni saqlaşni öz içiga olgan raqamli imzolaş jarayoni yaxşilangan.</li>
+          <li xml:lang="zh-CN">改进了数字签名工作流程，包括密码提示和保存已签名文档。</li>
           <li>More reliable links to headings within Markdown documents.</li>
           <li xml:lang="ar">روابط أكثر موثوقية إلى العناوين داخل مستندات Markdown.</li>
           <li xml:lang="bg">По-надеждни връзки към заглавията в Markdown документи.</li>
@@ -541,6 +549,7 @@
           <li xml:lang="nl">Betrouwbaardere koppelingen naar koppen binnen Markdown-documenten.</li>
           <li xml:lang="pt-BR">Links mais confiáveis ​​para cabeçalhos dentro de documentos Markdown.</li>
           <li xml:lang="ru">Более надёжные ссылки на заголовки в документах Markdown.</li>
+          <li xml:lang="sk">Spoľahlivejšie odkazy na nadpisy v dokumentoch Markdown.</li>
           <li xml:lang="sl">Zanesljivejše povezave do naslovov v dokumentih Markdown.</li>
           <li xml:lang="sr">Поузданије везе ка насловима унутар маркдаун докумената.</li>
           <li xml:lang="sr-Latn">Pouzdanije veze ka naslovima unutar Markdown dokumenata.</li>
@@ -549,6 +558,7 @@
           <li xml:lang="tr">Markdown belgelerinde başlıklara daha iyi bağlantı desteği eklendi.</li>
           <li xml:lang="uk">Надійніші посилання на заголовки в документах Markdown.</li>
           <li xml:lang="uz">Markdown hujjatlari içidagi sarlavhalarga yanada işonçli havolalar.</li>
+          <li xml:lang="zh-CN">更可靠的 Markdown 文档内标题链接。</li>
           <li>Configurable spacing between pages in continuous mode, including seamless viewing with no gaps.</li>
           <li xml:lang="ar">تباعد قابل للضبط بين الصفحات في الوضع المتواصل، بما في ذلك عرض سلس بلا فجوات.</li>
           <li xml:lang="bg">Възможност за настройване на разстоянието между страниците в непрекъснат режим, включително  преглеждане без прекъсване на страниците.</li>
@@ -561,6 +571,7 @@
           <li xml:lang="nl">Instelbare afstand tussen pagina's in de doorlopende modus, inclusief naadloze weergave zonder tussenruimtes.</li>
           <li xml:lang="pt-BR">Espaçamento configurável entre páginas no modo contínuo, incluindo visualização ininterrupta, sem lacunas.</li>
           <li xml:lang="ru">Настраиваемый промежуток между страницами при просмотре рулоном, в том числе просмотр совсем без промежутков.</li>
+          <li xml:lang="sk">Nastaviteľné medzery medzi stranami v súvislom režime vrátane plynulého zobrazenia bez medzier.</li>
           <li xml:lang="sl">Nastavljiv razmik med stranmi v neprekinjenem načinu, vključno z nemotenim ogledom brez presledkov.</li>
           <li xml:lang="sr">Подесив размак између страница у режиму без прекида, укључујући неприметан приказ без празнина.</li>
           <li xml:lang="sr-Latn">Podesiv razmak između stranica u režimu bez prekida, uključujući neprimetan prikaz bez praznina.</li>
@@ -569,6 +580,7 @@
           <li xml:lang="tr">Süren kipte sayfalar arasındaki boşluğu yapılandırma desteği eklendi; buna, boşluksuz olarak görüntüleme de dâhildir.</li>
           <li xml:lang="uk">Можливість налаштовування відступів між сторінками у режимі безперервного перегляду, зокрема перегляд без жодних проміжків.</li>
           <li xml:lang="uz">Uzluksiz rejimda sahifalar orasidagi moslanadigan masofa, jumladan böşliqlarsiz uzviy köriş.</li>
+          <li xml:lang="zh-CN">连续模式下可配置页面间距，也可配置为无缝。</li>
           <li>Improved embedded audio and video playback with a new backend.</li>
           <li xml:lang="ar">تحسين تشغيل الصوت والفيديو المضمّنين بواجهة خلفية جديدة.</li>
           <li xml:lang="bg">Подобрено възпроизвеждане на вградено аудио и видео с нов бекенд.</li>
@@ -581,6 +593,7 @@
           <li xml:lang="nl">Verbeterde weergave van ingesloten audio en video dankzij een nieuwe backend.</li>
           <li xml:lang="pt-BR">Reprodução de áudio e vídeo incorporados aprimorada, com um novo backend.</li>
           <li xml:lang="ru">Улучшенное воспроизведение встроенного звука и видео с новым модулем.</li>
+          <li xml:lang="sk">Vylepšené prehrávanie vloženého zvuku a videa s novým backendom.</li>
           <li xml:lang="sl">Izboljšano predvajanje vdelanega zvoka in videa z novim zaledjem.</li>
           <li xml:lang="sr">Побољшано пуштање угнежђеног звука и видеа помоћу нове позадине.</li>
           <li xml:lang="sr-Latn">Poboljšano puštanje ugnežđenog zvuka i videa pomoću nove pozadine.</li>
@@ -589,6 +602,7 @@
           <li xml:lang="tr">Yeni bir arka uç sayesinde, daha iyi gömülü ses ve video desteği sunuluyor.</li>
           <li xml:lang="uk">Удосконалене відтворення вбудованих звукових даних та відео завдяки новому модулю обробки.</li>
           <li xml:lang="uz">Yangi tizim yordamida örnatilgan audio va videoni ijro etiş yaxşilandi.</li>
+          <li xml:lang="zh-CN">通过新的后端程序改进了嵌入式音频和视频播放。</li>
         </ul>
       </description>
     </release>

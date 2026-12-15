@@ -5,13 +5,14 @@
 # Maris Nartiss <maris.kde@gmail.com>, 2007.
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2010.
 # SPDX-FileCopyrightText: 2023 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: okular_kimgio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-03 00:43+0000\n"
-"PO-Revision-Date: 2023-12-29 16:14+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -42,8 +43,8 @@ msgid ""
 "This document appears malformed. Here is a best approximation of the "
 "document's intended appearance."
 msgstr ""
-"Iespējams, dokuments ir nepareizi formatēts. Programma sniedz labāko "
-"iespējamo versiju par dokumenta oriģinālo izskatu."
+"Šķiet, ka dokuments ir bojāts. Šeit ir tuvākais iespējamais dokumenta "
+"paredzētā izskata atveidojums."
 
 #~ msgid "Image Backend"
 #~ msgstr "Attēlu aizmugure"

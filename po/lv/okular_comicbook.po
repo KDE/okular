@@ -4,13 +4,14 @@
 #
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # SPDX-FileCopyrightText: 2023 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: okular_comicbook\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-10 00:55+0000\n"
-"PO-Revision-Date: 2023-12-28 22:47+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -41,7 +42,7 @@ msgstr ""
 #, kde-format
 msgid ""
 "The version of unrar on your system is not suitable for opening comicbooks."
-msgstr "Jūsu sistēmā esošā „unrar“ versija nav derīga „comicbook“ atvēršanai."
+msgstr "Jūsu sistēmā esošā „unrar“ versija nav piemērota komiksu atvēršanai."
 
 #: document.cpp:132
 #, kde-format

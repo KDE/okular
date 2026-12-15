@@ -3,13 +3,14 @@
 #
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2023 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:50+0000\n"
-"PO-Revision-Date: 2023-12-29 16:17+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -32,15 +33,14 @@ msgstr "viesturs.zarins@mii.lu.lv, toms.trasuns@posteo.net"
 #: converter.cpp:59
 #, kde-format
 msgid "Error while opening the Mobipocket document."
-msgstr "Kļūda atverot „Mobipocket“ dokumentu."
+msgstr "Kļūda, atverot „Mobipocket“ dokumentu."
 
 #: converter.cpp:64
 #, kde-format
 msgid ""
 "This book is protected by DRM and can be displayed only on designated device"
 msgstr ""
-"Šī grāmata ir aizsargāta ar DRM un to var atvērt tikai ar tam paredzētu "
-"ierīci."
+"Šī grāmata ir aizsargāta ar DRM, un to var parādīt tikai tam paredzētā ierīcē"
 
 #: generator_mobi.cpp:25
 #, kde-format

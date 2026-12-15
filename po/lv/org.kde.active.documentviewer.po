@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the okular package.
 #
 # SPDX-FileCopyrightText: 2023, 2025 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: okular\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:50+0000\n"
-"PO-Revision-Date: 2025-08-21 15:02+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -44,7 +45,7 @@ msgstr "Organizācija:"
 
 #: ui/CertificateViewerPage.qml:51
 msgid "Issued To"
-msgstr "Izdots:"
+msgstr "Saņēmējs"
 
 #: ui/CertificateViewerPage.qml:76
 msgid "Validity"
@@ -164,7 +165,7 @@ msgstr "Atrašanās vieta:"
 
 #: ui/SignaturePropertiesPage.qml:96
 msgid "Document Version"
-msgstr "Dokumenta versija:"
+msgstr "Dokumenta versija"
 
 #: ui/SignaturePropertiesPage.qml:104
 msgctxt "Document Revision <current> of <total>"

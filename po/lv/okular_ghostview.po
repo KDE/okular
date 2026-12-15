@@ -6,13 +6,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2023 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: okular_ghostview\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:50+0000\n"
-"PO-Revision-Date: 2023-12-29 16:13+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -45,7 +46,7 @@ msgid ""
 "Determines whether Ghostscript should be allowed to use platform fonts, if "
 "false only usage of fonts embedded in the document will be allowed."
 msgstr ""
-"Nosaka vai Ghostscript atļaut izmantot platformas fontus, ja nē, tiks "
+"Nosaka, vai „Ghostscript“ drīkst izmantot platformas fontus. Ja nē, tiks "
 "izmantoti tikai dokumentā iegultie fonti."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
@@ -68,7 +69,7 @@ msgstr "Ghostscript"
 #: generator_ghostview.cpp:82
 #, kde-format
 msgid "Ghostscript Backend Configuration"
-msgstr "Ghostscript aizmugursistēmas konfigurēšana"
+msgstr "„Ghostscript“ aizmugursistēmas konfigurācija"
 
 #: generator_ghostview.cpp:253
 #, kde-format

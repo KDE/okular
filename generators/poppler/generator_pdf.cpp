@@ -66,10 +66,35 @@
 #include "popplerembeddedfile.h"
 #include "popplerversion.h"
 
+#ifdef Q_OS_MACOS
+#include <QCoreApplication>
+#include <QGlobalStatic>
+#endif
+
 #include <functional>
 
 Q_DECLARE_METATYPE(Poppler::Annotation *)
 Q_DECLARE_METATYPE(Poppler::FontInfo)
+
+#ifdef Q_OS_MACOS
+#if POPPLER_VERSION_MACRO >= QT_VERSION_CHECK(27, 1, 0)
+class PopplerDataDirInitializer
+{
+public:
+    PopplerDataDirInitializer()
+    {
+        // Poppler's build-time data directory is not valid in a relocated app bundle.
+        // Set the bundled directory before any Poppler call can initialize its globals.
+        const QDir popplerDataDir(QCoreApplication::applicationDirPath() + QStringLiteral("/../Resources/poppler"));
+        if (popplerDataDir.exists(QStringLiteral("cMap")) && popplerDataDir.exists(QStringLiteral("cidToUnicode"))) {
+            Poppler::setDataDir(popplerDataDir.absolutePath());
+        }
+    }
+};
+
+Q_GLOBAL_STATIC(PopplerDataDirInitializer, popplerDataDirInitializer)
+#endif
+#endif
 
 static const int defaultPageWidth = 595;
 static const int defaultPageHeight = 842;
@@ -694,6 +719,12 @@ PDFGenerator::PDFGenerator(QObject *parent, const QVariantList &args)
     setFeature(TiledRendering);
     setFeature(SwapBackingFile);
     setFeature(SupportsCancelling);
+
+#ifdef Q_OS_MACOS
+#if POPPLER_VERSION_MACRO >= QT_VERSION_CHECK(27, 1, 0)
+    popplerDataDirInitializer();
+#endif
+#endif
 
     // You only need to do it once not for each of the documents but it is cheap enough
     // so doing it all the time won't hurt either

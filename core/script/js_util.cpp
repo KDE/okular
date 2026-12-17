@@ -246,4 +246,36 @@ QStringList JSUtil::getMonths() const
     return monthNames;
 }
 
+QString JSUtil::AFNumber_Format(const QString &value, int nDec, int sepStyle, int negStyle, int currStyle, const QString &strCurrency, bool bCurrencyPrepend)
+{
+    Q_UNUSED(negStyle)
+    Q_UNUSED(currStyle);
+
+    // First, check with the program's native locale'
+    QLocale l;
+    bool ok;
+    double v = l.toDouble(value, &ok);
+
+    if (!ok) {
+        // if that doesn't produce a valid result, try english-style
+        v = QLocale::c().toDouble(value, &ok);
+
+        // if that doesn't work try a locale with other decimal separator
+        if (!ok) {
+            v = QLocale(u"de").toDouble(value, &ok);
+        }
+    }
+
+    QString result = numberToString(v, 1, nDec, sepStyle);
+
+    if (!strCurrency.isEmpty()) {
+        if (bCurrencyPrepend) {
+            result = strCurrency + result;
+        } else {
+            result = result + strCurrency;
+        }
+    }
+    return result;
+}
+
 #include "moc_js_util_p.cpp"

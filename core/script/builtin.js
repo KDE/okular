@@ -122,22 +122,7 @@ function AFNumber_Format( nDec, sepStyle, negStyle, currStyle, strCurrency, bCur
         return;
     }
 
-    var localized = AFMakeNumber( event.value );
-    var ret = util.numberToString( localized, 1 /* fixed format */, nDec, sepStyle );
-
-    if ( strCurrency )
-    {
-        if ( bCurrencyPrepend )
-        {
-            ret = strCurrency + ret;
-        }
-        else
-        {
-            ret = ret + strCurrency;
-        }
-    }
-
-    event.value = ret;
+    event.value = util.AFNumber_Format(event.value, nDec, sepStyle, negStyle, currStyle, strCurrency, bCurrencyPrepend);
 }
 
 function AFNumber_Keystroke(nDec, sepStyle, negStyle, currStyle, strCurrency, bCurrencyPrepend)

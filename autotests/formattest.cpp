@@ -14,6 +14,7 @@
 #include <core/document.h>
 #include <core/form.h>
 #include <core/page.h>
+#include <core/script/js_util_p.h>
 
 class FormatTest : public QObject
 {
@@ -36,6 +37,8 @@ private Q_SLOTS:
     void testPercentFormat_data();
     void testDateFormat();
     void testDateFormat_data();
+    void testAFNumber_Format_data();
+    void testAFNumber_Format();
 
 private:
     Okular::Document *m_document;
@@ -292,6 +295,48 @@ void FormatTest::testDateFormat_data()
     QTest::newRow("d/m/yy h:MM tt with complete datetime as input2") << QStringLiteral("data20") << QStringLiteral("15/3/2018 5:10 am") << QStringLiteral("15/3/18 5:10 am");
     QTest::newRow("d/m/yy HH:MM with datetime including seconds") << QStringLiteral("data22") << QStringLiteral("25/02/2020 13:13:13") << QStringLiteral("25/2/20 13:13");
     QTest::newRow("d/m/yyyy HH:MM with datetime including seconds") << QStringLiteral("data24") << QStringLiteral("13/10/1966 13:13:13") << QStringLiteral("13/10/1966 13:13");
+}
+
+void FormatTest::testAFNumber_Format_data()
+{
+    QTest::addColumn<QString>("input");
+    QTest::addColumn<int>("nDec");
+    QTest::addColumn<int>("sepStyle");
+    QTest::addColumn<QString>("expectedOutput");
+
+    QTest::addRow("one") << "1" << 0 << 0 << "1";
+    QTest::addRow("one_2_1") << "1" << 2  << 0 << "1.00";
+    QTest::addRow("one_2_2") << "1" << 2 << 2 << "1,00";
+
+    QTest::addRow("thousand_en") << "1000" << 0 << 0 << "1,000";
+    QTest::addRow("thousand_de") << "1000" << 0 << 2 << "1.000";
+    QTest::addRow("thousand_2_0") << "1000" << 2  << 0 << "1,000.00";
+    QTest::addRow("thousand_2_1") << "1000" << 2  << 1 << "1000.00";
+    QTest::addRow("thousand_2_2") << "1000" << 2  << 2 << "1.000,00";
+    QTest::addRow("thousand_2_3") << "1000" << 2  << 3 << "1000,00";
+
+    QTest::addRow("one_two_en_0") << "1.2" << 1 << 0 << "1.2";
+    QTest::addRow("one_two_de_0") << "1,2" << 1 << 0 << "1.2";
+    QTest::addRow("one_two_en_1") << "1.2" << 1 << 1 << "1.2";
+    QTest::addRow("one_two_de_1") << "1,2" << 1 << 1 << "1.2";
+    QTest::addRow("one_two_en_2") << "1.2" << 1 << 2 << "1,2";
+    QTest::addRow("one_two_de_2") << "1,2" << 1 << 2 << "1,2";
+    QTest::addRow("one_two_en_3") << "1.2" << 1 << 3 << "1,2";
+    QTest::addRow("one_two_de_3") << "1,2" << 1 << 3 << "1,2";
+
+    QTest::addRow("minus") << "-100,2" << 2 << 3 << "-100,20";
+}
+
+void FormatTest::testAFNumber_Format()
+{
+    QFETCH(QString, input);
+    QFETCH(int, nDec);
+    QFETCH(int, sepStyle);
+    QFETCH(QString, expectedOutput);
+
+    Okular::JSUtil util;
+
+    QCOMPARE(util.AFNumber_Format(input, nDec, sepStyle, 0, 0, QString(), false), expectedOutput);
 }
 
 void FormatTest::cleanupTestCase()

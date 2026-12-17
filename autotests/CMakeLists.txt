@@ -45,7 +45,7 @@ if(Poppler_Qt6_FOUND)
 
     ecm_add_test(formattest.cpp
         TEST_NAME "formattest"
-        LINK_LIBRARIES Qt6::Widgets Qt6::Test okularcore
+        LINK_LIBRARIES Qt6::Widgets Qt6::Qml Qt6::Test okularcore
     )
 
     ecm_add_test(keystroketest.cpp

@@ -2555,6 +2555,8 @@ Document::OpenResult Document::openDocument(const QString &docFile, const QUrl &
         }
     }
 
+    recalculateForms();
+
     return OpenSuccess;
 }
 

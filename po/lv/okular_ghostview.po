@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: okular_ghostview\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:50+0000\n"
-"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -53,7 +53,7 @@ msgstr ""
 #: conf/gssettingswidget.ui:28
 #, kde-format
 msgid "General Settings"
-msgstr "Pamata iestatījumi"
+msgstr "Vispārīgie iestatījumi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_PlatformFonts)
 #: conf/gssettingswidget.ui:37

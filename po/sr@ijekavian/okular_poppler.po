@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: okular_poppler\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-11 00:59+0000\n"
+"POT-Creation-Date: 2026-12-18 01:00+0000\n"
 "PO-Revision-Date: 2026-11-15 17:30+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -33,13 +33,13 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "olujicz@gmail.com,nemhirsl@gmail.com"
 
-#: annots.cpp:588 formfields.cpp:533 generator_pdf.cpp:2225
-#: generator_pdf.cpp:2253
+#: annots.cpp:588 formfields.cpp:533 generator_pdf.cpp:2256
+#: generator_pdf.cpp:2284
 #, kde-format
 msgid "Failed writing temporary file"
 msgstr "Не могу да упишем привремени фајл"
 
-#: annots.cpp:604 formfields.cpp:555 generator_pdf.cpp:2276
+#: annots.cpp:604 formfields.cpp:555 generator_pdf.cpp:2307
 #, kde-format
 msgid "Failed removing file"
 msgstr "Не могу да уклоним фајл"
@@ -81,7 +81,7 @@ msgid "Enhance thin lines:"
 msgstr "Појачај танке линије:"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, kcfg_EnhanceThinLines)
-#: conf/pdfsettingswidget.ui:73 generator_pdf.cpp:1032
+#: conf/pdfsettingswidget.ui:73 generator_pdf.cpp:1063
 #, kde-format
 msgid "No"
 msgstr "не"
@@ -107,19 +107,19 @@ msgid "Default scaling mode when printing:"
 msgstr "Подразумијевани режим скалирања при штампању:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_PrintScaleMode)
-#: conf/pdfsettingswidget.ui:116 generator_pdf.cpp:104
+#: conf/pdfsettingswidget.ui:116 generator_pdf.cpp:129
 #, kde-format
 msgid "Fit to printable area"
 msgstr "уклапање у област за штампу"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_PrintScaleMode)
-#: conf/pdfsettingswidget.ui:121 generator_pdf.cpp:105
+#: conf/pdfsettingswidget.ui:121 generator_pdf.cpp:130
 #, kde-format
 msgid "Fit to full page"
 msgstr "уклапање у цијелу страницу"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_PrintScaleMode)
-#: conf/pdfsettingswidget.ui:126 generator_pdf.cpp:106
+#: conf/pdfsettingswidget.ui:126 generator_pdf.cpp:131
 #, kde-format
 msgid "None; print original size"
 msgstr "без скалирања; штампање у изворној величини"
@@ -199,28 +199,28 @@ msgstr "Доступни сертификати"
 msgid "&Load Signatures"
 msgstr "&Учитај потписе"
 
-#: formfields.cpp:559 generator_pdf.cpp:2280
+#: formfields.cpp:559 generator_pdf.cpp:2311
 #, kde-format
 msgctxt "%1 is an error message"
 msgid "Failed renaming temporary file: %1"
 msgstr "Не могу да преименујем привремени фајл: %1"
 
-#: generator_pdf.cpp:89
+#: generator_pdf.cpp:114
 #, kde-format
 msgid "PDF Options"
 msgstr "Опције ПДФ‑а"
 
-#: generator_pdf.cpp:91
+#: generator_pdf.cpp:116
 #, kde-format
 msgid "Print annotations"
 msgstr "Штампај тумачења"
 
-#: generator_pdf.cpp:92
+#: generator_pdf.cpp:117
 #, kde-format
 msgid "Include annotations in the printed document"
 msgstr "Укључи тумачења у одштампани документ"
 
-#: generator_pdf.cpp:93
+#: generator_pdf.cpp:118
 #, kde-format
 msgid ""
 "Includes annotations in the printed document. You can disable this if you "
@@ -229,17 +229,17 @@ msgstr ""
 "Укључује тумачења у одштампани документ. Ово можете искључити ако желите да "
 "одштампате изворни документ без тумачења."
 
-#: generator_pdf.cpp:95
+#: generator_pdf.cpp:120
 #, kde-format
 msgid "Force rasterization"
 msgstr "Наметни растеризацију"
 
-#: generator_pdf.cpp:96
+#: generator_pdf.cpp:121
 #, kde-format
 msgid "Rasterize into an image before printing"
 msgstr "Растеризује у слику прије штампања"
 
-#: generator_pdf.cpp:97
+#: generator_pdf.cpp:122
 #, kde-format
 msgid ""
 "Forces the rasterization of each page into an image before printing it. This "
@@ -250,53 +250,53 @@ msgstr ""
 "обично даје нешто лошије резултате, али је корисно за штампање докумената "
 "који иначе изгледају неисправно одштампани."
 
-#: generator_pdf.cpp:107
+#: generator_pdf.cpp:132
 #, kde-format
 msgid "Scaling mode for the printed pages"
 msgstr "Режим скалирања одштампаних страница"
 
-#: generator_pdf.cpp:108
+#: generator_pdf.cpp:133
 #, kde-format
 msgid "Scale mode:"
 msgstr "Режим скалирања:"
 
-#: generator_pdf.cpp:1030
+#: generator_pdf.cpp:1061
 #, kde-format
 msgctxt "PDF v. <version>"
 msgid "PDF v. %1.%2"
 msgstr "ПДФ вер. %1.%2"
 
-#: generator_pdf.cpp:1030
+#: generator_pdf.cpp:1061
 #, kde-format
 msgid "Format"
 msgstr "Формат"
 
-#: generator_pdf.cpp:1031
+#: generator_pdf.cpp:1062
 #, kde-format
 msgid "Encrypted"
 msgstr "Шифрован"
 
-#: generator_pdf.cpp:1031
+#: generator_pdf.cpp:1062
 #, kde-format
 msgid "Unencrypted"
 msgstr "Нешифрован"
 
-#: generator_pdf.cpp:1031
+#: generator_pdf.cpp:1062
 #, kde-format
 msgid "Security"
 msgstr "Безбједност"
 
-#: generator_pdf.cpp:1032
+#: generator_pdf.cpp:1063
 #, kde-format
 msgid "Yes"
 msgstr "да"
 
-#: generator_pdf.cpp:1032
+#: generator_pdf.cpp:1063
 #, kde-format
 msgid "Optimized"
 msgstr "Оптимизација"
 
-#: generator_pdf.cpp:1521
+#: generator_pdf.cpp:1552
 #, kde-format
 msgid ""
 "Signed by: %1\n"
@@ -307,12 +307,12 @@ msgstr ""
 "\n"
 "Датум: %2"
 
-#: generator_pdf.cpp:1744
+#: generator_pdf.cpp:1775
 #, kde-format
 msgid "Using Poppler %1"
 msgstr "Користи се Поплер %1"
 
-#: generator_pdf.cpp:1746
+#: generator_pdf.cpp:1777
 #, kde-format
 msgid ""
 "Using Poppler %1\n"
@@ -323,17 +323,17 @@ msgstr ""
 "\n"
 "Изграђено према Поплеру %2"
 
-#: generator_pdf.cpp:1781
+#: generator_pdf.cpp:1812
 #, kde-format
 msgid "PDF"
 msgstr "ПДФ"
 
-#: generator_pdf.cpp:1781
+#: generator_pdf.cpp:1812
 #, kde-format
 msgid "PDF Backend Configuration"
 msgstr "Подешавање позадине за ПДФ"
 
-#: generator_pdf.cpp:2300
+#: generator_pdf.cpp:2331
 #, kde-format
 msgid ""
 "Some errors were found in the document, Okular might not be able to show the "

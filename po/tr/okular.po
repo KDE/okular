@@ -21,7 +21,7 @@ msgstr ""
 "Project-Id-Version: kdegraphics-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 01:02+0000\n"
-"PO-Revision-Date: 2026-12-07 17:31+0300\n"
+"PO-Revision-Date: 2026-12-20 13:39+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -29,7 +29,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -3202,7 +3202,8 @@ msgid ""
 "boost searches. (For systems with 2GB of memory, typically.)"
 msgstr ""
 "Bellek kullanımı ile hız kazancı arasında iyi bir uzlaşma sağlar. Sonraki "
-"sayfayı önyükler ve aramaları hızlandırır. (2 GB bellekli sistemler için.)"
+"sayfayı önden yükler ve aramaları hızlandırır. (2 GB bellekli sistemler "
+"için.)"
 
 #: part/dlgperformance.cpp:83
 #, kde-format
@@ -3210,8 +3211,8 @@ msgid ""
 "Keeps everything in memory. Preload next pages. Boost searches. (For systems "
 "with more than 4GB of memory.)"
 msgstr ""
-"Her şeyi bellekte tutar. Sonraki sayfaları önyükler. Aramaları hızlandırır "
-"(4 GB’dan çok bellekli sistemler için)"
+"Her şeyi bellekte tutar. Sonraki sayfaları önden yükler. Aramaları "
+"hızlandırır (4 GB’dan çok bellekli sistemler için)"
 
 #: part/dlgperformance.cpp:87
 #, no-c-format, kde-format
@@ -3219,8 +3220,8 @@ msgid ""
 "Loads and keeps everything in memory. Preload all pages. (Will use at "
 "maximum 50% of your total memory or your free memory, whatever is bigger.)"
 msgstr ""
-"Her şeyi yükleyerek bellekte tutar. Tüm sayfaları yükler (Toplam "
-"belleğinizin veya boş belleğinizin en çok %​50’sini kullanır.)."
+"Her şeyi yükleyerek bellekte tutar. Tüm sayfaları önden yükler (toplam "
+"belleğinizin veya boş belleğinizin en çok %​50’sini kullanır)."
 
 #: part/dlgpresentation.cpp:38
 #, kde-format

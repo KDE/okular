@@ -54,6 +54,7 @@
   <name xml:lang="tr">DVI Belgeleri</name>
   <name xml:lang="ug">DVI پۈتۈكى</name>
   <name xml:lang="uk">документи DVI</name>
+  <name xml:lang="uz">DVI hujjatlari</name>
   <name xml:lang="vi">Tài liệu DVI</name>
   <name xml:lang="zh-CN">DVI 文档</name>
   <name xml:lang="zh-TW">DVI 文件</name>
@@ -107,6 +108,7 @@
   <summary xml:lang="tr">DVI belgelerini okuma desteği ekler</summary>
   <summary xml:lang="ug">DVI پۈتۈك ئوقۇشنى قوللاش ئىقتىدارىنى قوشىدۇ</summary>
   <summary xml:lang="uk">Додає підтримку читання документів DVI</summary>
+  <summary xml:lang="uz">DVI hujjatlarini öqişni qöllab-quvvatlaydi</summary>
   <summary xml:lang="vi">Thêm hỗ trợ đọc tài liệu DVI</summary>
   <summary xml:lang="zh-CN">增加对 DVI 文档的阅读支持</summary>
   <summary xml:lang="zh-TW">加入讀取 DVI 文件的支援</summary>

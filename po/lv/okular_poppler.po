@@ -6,13 +6,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008, 2010.
 # Einars Sprugis <einars8@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2023, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: okular_poppler\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-18 01:00+0000\n"
-"PO-Revision-Date: 2025-08-21 15:00+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -39,10 +40,9 @@ msgid "Failed writing temporary file"
 msgstr "Neizdevās rakstīt pagaidu datni"
 
 #: annots.cpp:604 formfields.cpp:555 generator_pdf.cpp:2307
-#, fuzzy, kde-format
-#| msgid "Failed renaming temporary file"
+#, kde-format
 msgid "Failed removing file"
-msgstr "Neizdevās pārdēvēt pagaidu datni"
+msgstr "Neizdevās izdzēst datni"
 
 #: annots.cpp:608
 #, kde-format
@@ -101,7 +101,7 @@ msgstr "Forma"
 #: conf/pdfsettingswidget.ui:108
 #, kde-format
 msgid "Default scaling mode when printing:"
-msgstr "Drukājamo lapu mērogošanas metode:"
+msgstr "Noklusējuma mērogošanas režīms drukājot:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_PrintScaleMode)
 #: conf/pdfsettingswidget.ui:116 generator_pdf.cpp:129
@@ -140,7 +140,7 @@ msgid ""
 "Check revocation of digital signatures' certificates using 3rd-party servers"
 msgstr ""
 "Pārbaudīt digitālo parakstu sertifikātu atsaukšanas statusu, izmantojot "
-"trešo pušu serverus."
+"trešo pušu serverus"
 
 #. i18n: ectx: property (text), widget (QLabel, label_signature_backend)
 #: conf/pdfsettingswidget.ui:174
@@ -197,11 +197,10 @@ msgid "&Load Signatures"
 msgstr "&Ielādēt parakstus"
 
 #: formfields.cpp:559 generator_pdf.cpp:2311
-#, fuzzy, kde-format
-#| msgid "Failed renaming temporary file"
+#, kde-format
 msgctxt "%1 is an error message"
 msgid "Failed renaming temporary file: %1"
-msgstr "Neizdevās pārdēvēt pagaidu datni"
+msgstr "Neizdevās pārdēvēt pagaidu datni: %1"
 
 #: generator_pdf.cpp:114
 #, kde-format
@@ -235,7 +234,7 @@ msgstr "Piespiedu pārvēršana par rastru"
 #: generator_pdf.cpp:121
 #, kde-format
 msgid "Rasterize into an image before printing"
-msgstr "Pirms drukāšanas pārvērst par rastru piespiedu kārtā"
+msgstr "Pirms drukāšanas pārvērst par rastra attēlu"
 
 #: generator_pdf.cpp:122
 #, kde-format
@@ -347,7 +346,7 @@ msgid ""
 "These signatures only work between modern versions of Okular with the GnuPG "
 "based backend activated"
 msgstr ""
-"Šie paraksti darbojas tikai starp modernam „Okular“ versijām ar ieslēgtu "
+"Šie paraksti darbojas tikai starp modernām „Okular“ versijām ar ieslēgtu "
 "„GnuPG“ balstītu aizmugursistēmu"
 
 #: pdfsettingswidget.cpp:110
@@ -360,7 +359,7 @@ msgstr "Ieslēgt PGP parakstus"
 #, kde-format
 msgctxt "Name of the person to whom the cerficate was issued"
 msgid "Issued to"
-msgstr "Izdots"
+msgstr "Izdots kam"
 
 #: pdfsettingswidget.cpp:137
 #, kde-format
@@ -374,11 +373,10 @@ msgid "Expiration date"
 msgstr "Derīgs līdz"
 
 #: pdfsettingswidget.cpp:142
-#, fuzzy, kde-format
-#| msgid "Available Certificates"
+#, kde-format
 msgctxt "@button"
 msgid "List certificates"
-msgstr "Pieejamie sertifikāti"
+msgstr "Rādīt sertifikātu sarakstu"
 
 #: pdfsettingswidget.cpp:164
 #, kde-format
@@ -386,7 +384,7 @@ msgid ""
 "You are using a Poppler library built without NSS support.\n"
 "Adding Digital Signatures isn't available for that reason"
 msgstr ""
-"Jūs izmantojat „Poppler“ bibliotēka, kas ir būvēta bez NSS atbalsta.\n"
+"Jūs izmantojat „Poppler“ bibliotēku, kas ir būvēta bez NSS atbalsta.\n"
 "Šī iemesla dēļ digitālo parakstu pievienošana nav pieejama"
 
 #: pdfsettingswidget.cpp:188
@@ -403,15 +401,14 @@ msgstr "Nepieciešams pārstartēt"
 #: pdfsettingswidget.cpp:212
 #, kde-format
 msgid "You need to restart Okular after changing the NSS directory settings"
-msgstr "„Okular“ ir jāpārstartē pēc NSS direktorija iestatījumu izmaiņām"
+msgstr "„Okular“ ir jāpārstartē pēc NSS mapes iestatījumu izmaiņām"
 
 #: pdfsignatureutils.cpp:268 pdfsignatureutils.cpp:308
-#, fuzzy, kde-format
-#| msgid "Enter password to open %1:"
+#, kde-format
 msgctxt ""
 "%1 is the thing to open (hardware or software token, certificate DB,...)"
 msgid "Enter password to open: %1"
-msgstr "Ievadiet paroli, lai atvērtu %1:"
+msgstr "Ievadiet paroli, lai atvērtu: %1"
 
 #~ msgid "Enter Password"
 #~ msgstr "Ievadiet paroli"

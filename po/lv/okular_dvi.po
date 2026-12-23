@@ -6,13 +6,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2007, 2008.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Māris Nartišs <maris.kde@gmail.com>, 2024.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: okular_dvi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-22 15:58+0000\n"
-"PO-Revision-Date: 2025-08-21 15:00+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -55,7 +56,7 @@ msgid ""
 "when looking for programs.</p></qt>"
 msgstr ""
 "<qt><p>„Okular“ neizdevās jūsu datorā atrast <em>dvips</em> programmu. Šī "
-"programma ir nepieciešama lai strādātu eksporta funkcija.</p><p>Padoms "
+"programma ir nepieciešama, lai strādātu eksporta funkcija.</p><p>Padoms "
 "apjukušajam sistēmas administratoram: „Okular“ programmu meklēšanai izmanto "
 "PATH vides mainīgo.</p></qt>"
 
@@ -67,9 +68,9 @@ msgid ""
 "dialog</strong> which you will find in the File-Menu for a precise error "
 "report.</qt>"
 msgstr ""
-"<qt>Ārējā programma „dvips“, kas tika izmantota lai eksportētu datni, ziņoja "
-"par kļūdu. Precīzāks kļūdas ziņojums atrodams <strong>dokumenta informācijas "
-"dialogā</strong>, kuru var atrast zem „Datne“ izvēlnes.</qt>"
+"<qt>Ārējā programma „dvips“, kas tika izmantota, lai eksportētu datni, "
+"ziņoja par kļūdu. Precīzāks kļūdas ziņojums atrodams <strong>dokumenta "
+"informācijas dialoglodziņā</strong>, kuru var atrast izvēlnē „Datne“.</qt>"
 
 #: dviFile.cpp:91
 #, kde-format
@@ -130,10 +131,9 @@ msgstr ""
 "vai to nevar atrast norādītajā meklēšanas ceļā.</p><p><b>Ko jūs varat darīt:"
 "</b> Programma <strong>pdf2ps</strong> parasti tiek iekļauta "
 "„ghostscript“ „PostScript“ interpretatora pakotnē. Ja „ghostscript“ nav "
-"instalēts, varat to instalēt. Ja esat pārliecināts ka „ghostscript“ ir "
-"instalēts, mēģiniet palaist <strong>pdf2ps</strong> programmu no "
-"komandrindas, lai pārbaudītu, ka tā tiešām strādā.</p><p><b>PATH:</b> %2</"
-"p></qt>"
+"instalēts, varat to instalēt. Ja „ghostscript“ noteikti ir instalēts, "
+"mēģiniet palaist <strong>pdf2ps</strong> programmu no komandrindas, lai "
+"pārbaudītu, vai tā tiešām strādā.</p><p><em>PATH:</em> %2</p></qt>"
 
 #: dviFile.cpp:415
 #, kde-format
@@ -177,9 +177,9 @@ msgid ""
 "to line %1 in the TeX-file %2. It seems, however, that the DVI file does not "
 "contain the necessary source file information. "
 msgstr ""
-"Jūs lūdzāt „Okular“ atrast vietu DVI datnē, kas atbilst „%1“ rindiņai "
-"„%2“ „TeX“ datnē. Diemžēl DVI datne acīmredzot nesatur nepieciešamo avota "
-"datnes informāciju. "
+"Jūs lūdzāt „Okular“ atrast vietu DVI datnē, kas atbilst TeX datnes „%2“ %1. "
+"rindiņai. Diemžēl DVI datne acīmredzot nesatur nepieciešamo avota datnes "
+"informāciju. "
 
 #: dviRenderer.cpp:604
 #, kde-format
@@ -187,8 +187,8 @@ msgid ""
 "Okular was not able to locate the place in the DVI file which corresponds to "
 "line %1 in the TeX-file %2."
 msgstr ""
-"„Okular“ nespēja atrast vietu DVi datnē, kas atbilst „%1“ rindiņa „%2“ „TeX“ "
-"datnē."
+"„Okular“ nespēja atrast vietu DVI datnē, kas atbilst TeX datnes „%2“ %1. "
+"rindiņai."
 
 #: dviRenderer_draw.cpp:241
 #, kde-format
@@ -218,7 +218,7 @@ msgstr "DVI komanda atsaucās uz fontu, kas iepriekš nav definēts."
 #: dviRenderer_draw.cpp:514 dviRenderer_prescan.cpp:802
 #, kde-format
 msgid "The DVI file contains an invalid special command."
-msgstr ""
+msgstr "DVI datne satur nederīgu speciālo komandu."
 
 #: dviRenderer_draw.cpp:542
 #, kde-format
@@ -233,7 +233,7 @@ msgstr "Sastapts nezināms komandas kods „%1“."
 #: dviRenderer_prescan.cpp:89
 #, kde-format
 msgid "Embedding %1"
-msgstr "Ieguldina %1"
+msgstr "Iegulst %1"
 
 #: dviRenderer_prescan.cpp:107
 #, kde-format
@@ -275,9 +275,9 @@ msgid ""
 "your system, or it cannot be found in the current search path.</"
 "p><p><small><b>PATH:</b> %1</small></p><p><small>%2</small></p></qt>"
 msgstr ""
-"<qt><p>Radās problēma darbinot <em>kpsewhich</em>. Tā rezultātā neizdevās "
+"<qt><p>Radās problēma, darbinot <em>kpsewhich</em>. Tā rezultātā neizdevās "
 "atrast dažas fontu datnes, tāpēc jūsu dokuments varētu būt nelasāms.<br/"
-">Iespējamie iemesli: iespējams, programma <em>kpsewich</em> nav instalēta "
+">Iespējamie iemesli: iespējams, programma <em>kpsewhich</em> nav instalēta "
 "jūsu ierīcē vai to nav iespējams atrast meklēšanas ceļā.</"
 "p><p><small><b>CEĻŠ:</b> %1</small></p><p><small>%2</small></p></qt>"
 
@@ -315,7 +315,7 @@ msgid ""
 "support has therefore been turned off in Okular."
 msgstr ""
 "Jūsu datorā instalētā „Ghostview“ versija nesatur nevienu „Okular“ pazīstamu "
-"„Ghostview“ ierīces dzini. Tāpēc „Okluar“ „PostScript“ atbalsts ir izslēgts."
+"„Ghostview“ ierīces dzini. Tāpēc „Okular“ „PostScript“ atbalsts ir izslēgts."
 
 #: special.cpp:36
 #, kde-format
@@ -328,8 +328,8 @@ msgid ""
 "Error in DVIfile '%1', page %2. Color pop command issued when the color "
 "stack is empty."
 msgstr ""
-"Kļūda DVI datnes „%1“ %2. lapā. Izsaukta krāsas izņemšanas komanda kad krāsu "
-"steks ir tukšs."
+"Kļūda DVI datnes „%1“ %2. lapā. Izsaukta krāsas izņemšanas komanda, kad "
+"krāsu steks ir tukšs."
 
 #: special.cpp:318
 #, kde-format
@@ -337,8 +337,8 @@ msgid ""
 "Malformed parameter in the epsf special command.\n"
 "Expected a float to follow %1 in %2"
 msgstr ""
-"Nederīgs parametrs „epsf“ speciālajai komandai.\n"
-"Prasīts lai %2 pēc „%1“ sekotu „float“"
+"Nederīgs parametrs „epsf“ speciālajā komandā.\n"
+"Gaidīts, ka %2 pēc „%1“ sekos peldošā komata skaitlis"
 
 #: special.cpp:446
 #, kde-format
@@ -369,7 +369,7 @@ msgid ""
 "The font file %1 could be opened and read, but its font format is "
 "unsupported."
 msgstr ""
-"Fonta datni „%1“ izdevās atvērt no nolasīt, bet tās formāts nav atbalstīts."
+"Fonta datni „%1“ izdevās atvērt un nolasīt, bet tās formāts nav atbalstīts."
 
 #: TeXFont_PFB.cpp:48
 #, kde-format
@@ -381,7 +381,7 @@ msgstr "Fonta datne „%1“ ir bojāta, vai arī to neizdevās atvērt vai nola
 msgid ""
 "FreeType reported an error when setting the character size for font file %1."
 msgstr ""
-"„FreeType“ ziņoja par kļūdu uzstādot rakstzīmes izmēru fonta datnei %1."
+"„FreeType“ ziņoja par kļūdu, iestatot rakstzīmes izmēru fonta datnei %1."
 
 #: TeXFont_PFB.cpp:185
 #, kde-format
@@ -416,7 +416,7 @@ msgstr "Nevar atvērt fonta datni %1."
 #: TeXFont_PK.cpp:116
 #, kde-format
 msgid "TexFont_PK::operator[]: Character %1 not defined in font %2"
-msgstr "TexFont_PK::operator[]: Rakstzīme „%1“ fontam „%2“ nav definēta."
+msgstr "TexFont_PK::operator[]: Rakstzīme „%1“ fontam „%2“ nav definēta"
 
 #: TeXFont_PK.cpp:419
 #, kde-format
@@ -426,7 +426,7 @@ msgstr "Negaidīts %1 PK datnē %2"
 #: TeXFont_PK.cpp:485
 #, kde-format
 msgid "The character %1 is too large in file %2"
-msgstr "Rakstzīme  %1 ir par lielu datnē %2"
+msgstr "Rakstzīme %1 ir par lielu datnē %2"
 
 #: TeXFont_PK.cpp:590 TeXFont_PK.cpp:680
 #, kde-format
@@ -441,7 +441,7 @@ msgstr "Bojāta pk datne (%1), par daudz bitu"
 #: TeXFont_PK.cpp:714
 #, kde-format
 msgid "Font has non-square aspect ratio "
-msgstr "Fonta platuma/augstuma attiecība nav kvadrāts "
+msgstr "Fonta malu attiecība nav 1:1 "
 
 #: TeXFontDefinition.cpp:106
 #, kde-format
@@ -482,11 +482,11 @@ msgstr ""
 "\n"
 "\n"
 "Tas droši vien nozīmē, ka vai nu jūs atradāt kļūdu programmā „Okular“,\n"
-"vai ka DVI datne vai papildus datnes (piemēram, fontu datnes, \n"
+"vai ka DVI datne vai papildu datnes (piemēram, fontu datnes \n"
 "vai virtuālo fontu datnes) ir stipri bojātas.\n"
 "Pēc šī paziņojuma „Okular“ izslēgsies. Ja uzskatāt,\n"
-"ka atradāt kļūdu vai ka Okular šajā situācijā vajadzētu\n"
-"uzvesties savādāk, ziņojiet par to."
+"ka atradāt kļūdu vai ka „Okular“ šajā situācijā vajadzētu\n"
+"uzvesties citādi, ziņojiet par to."
 
 #: vf.cpp:165
 #, kde-format

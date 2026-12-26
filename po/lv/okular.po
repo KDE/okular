@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: okular\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 01:02+0000\n"
-"PO-Revision-Date: 2026-12-20 12:41+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.08.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -329,13 +329,13 @@ msgid ""
 "The document is trying to execute an external application and, for your "
 "safety, Okular does not allow that."
 msgstr ""
-"Dokuments mēģina palaist ārēju programmu, bet jūsu drošībai „Okular“ to "
+"Dokuments mēģina palaist ārēju lietotni, bet jūsu drošībai „Okular“ to "
 "neatļauj."
 
 #: core/document.cpp:4176
 #, kde-format
 msgid "No application found for opening file of mimetype %1."
-msgstr "Nav atrasta neviena programma datnes ar %1 mime tipu atvēršanai."
+msgstr "Nav atrasta neviena lietotne datnes ar %1 mime tipu atvēršanai."
 
 #: core/document.cpp:4802
 #, kde-format
@@ -522,25 +522,25 @@ msgstr "rediģēt anotācijas saturu"
 #, kde-format
 msgctxt "Edit an form's text contents"
 msgid "edit form contents"
-msgstr "rediģēt formas saturu"
+msgstr "rediģēt veidlapas saturu"
 
 #: core/documentcommands.cpp:494
 #, kde-format
 msgctxt "Edit a list form's choices"
 msgid "edit list form choices"
-msgstr "rediģēt formas saraksta izvēles"
+msgstr "rediģēt veidlapas saraksta izvēles"
 
 #: core/documentcommands.cpp:528
 #, kde-format
 msgctxt "Edit a combo form's selection"
 msgid "edit combo form selection"
-msgstr "rediģēt formas kombinētā lodziņa izvēlnes"
+msgstr "rediģēt veidlapas kombinētā lodziņa izvēli"
 
 #: core/documentcommands.cpp:598
 #, kde-format
 msgctxt "Edit the state of a group of form buttons"
 msgid "edit form button states"
-msgstr "rediģēt formas pogas stāvokļus"
+msgstr "rediģēt veidlapas pogu stāvokļus"
 
 #: core/generator.cpp:785
 #, kde-format
@@ -2912,7 +2912,7 @@ msgstr "Rādīt padomus un informācijas ziņojumus"
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Notify about embedded files, forms, or signatures"
-msgstr "Informēt par iegultām datnēm, formām un parakstiem"
+msgstr "Informēt par iegultām datnēm, veidlapām un parakstiem"
 
 #: part/dlggeneral.cpp:124
 #, kde-format
@@ -2978,7 +2978,7 @@ msgstr "Pārlādēt dokumentu, ja datne mainās"
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Show backend selection dialog"
-msgstr "Rādīt aizmugursistēmas izvēles lodziņu"
+msgstr "Rādīt aizmugursistēmas izvēles dialoglodziņu"
 
 #: part/dlggeneral.cpp:218
 #, kde-format
@@ -4019,7 +4019,7 @@ msgstr "Ritināt lapu lejup"
 #: part/pageview.cpp:995
 #, kde-format
 msgid "Show Forms"
-msgstr "Rādīt formas"
+msgstr "Rādīt veidlapas"
 
 #: part/pageview.cpp:1512
 #, kde-format
@@ -4160,8 +4160,7 @@ msgstr "Laipni lūdzam"
 #, kde-format
 msgid "Select zooming area. Right-click to zoom out."
 msgstr ""
-"Izvēlieties tālummaiņas apgabalu. Ar peles labās pogas klikšķi varat "
-"attālināt (samazināt)."
+"Izvēlieties tālummaiņas apgabalu. Ar peles labās pogas klikšķi varat tālināt."
 
 #: part/pageview.cpp:5586
 #, kde-format
@@ -4429,7 +4428,7 @@ msgid ""
 "<br/>Please save to a file in order to move them if you want to continue to "
 "edit the document."
 msgstr ""
-"Šis dokuments satur anotācijas vai formas lauku datus, kas ir saglabāti "
+"Šis dokuments satur anotācijas vai veidlapas lauku datus, kas ir saglabāti "
 "iekšēji ar iepriekšējo „Okular“ versiju. Iekšējā saglabāšana <b>vairs netiek "
 "atbalstīta</b>.<br/>Ja vēlaties turpināt rediģēt šo dokumentu, saglabājiet "
 "to datnē, lai šo informāciju pārvietotu."
@@ -4733,7 +4732,8 @@ msgstr "Dokumenta parole"
 #: part/part.cpp:1598
 #, kde-format
 msgid "This document has XFA forms, which are currently <b>unsupported</b>."
-msgstr "Šim dokumentam ir XFA formas, kas pašlaik <b>netiek atbalstītas</b>."
+msgstr ""
+"Šim dokumentam ir XFA veidlapas, kas pašlaik <b>netiek atbalstītas</b>."
 
 #: part/part.cpp:1605
 #, kde-format
@@ -4741,8 +4741,8 @@ msgid ""
 "This document has forms. Click on the button to interact with them, or use "
 "View -> Show Forms."
 msgstr ""
-"Šis dokuments satur formas. Lai ar tām darbotos, nospiediet uz pogas vai "
-"izmantojiet „Skats —> Rādīt formas“."
+"Šis dokuments satur veidlapas. Lai ar tām darbotos, nospiediet uz pogas vai "
+"izmantojiet „Skats —> Rādīt veidlapas“."
 
 #: part/part.cpp:1622
 #, kde-format
@@ -4860,7 +4860,7 @@ msgid ""
 "This link points to a quit application action that does not work when using "
 "the embedded viewer."
 msgstr ""
-"Šī saite rāda uz programmas aizvēršanas darbību un tas nestrādā, izmantojot "
+"Šī saite rāda uz lietotnes aizvēršanas darbību un tas nestrādā, izmantojot "
 "iegulto skatītāju."
 
 #: part/part.cpp:2134 part/part.cpp:2154
@@ -5001,7 +5001,7 @@ msgstr "Neizdevās saglabāt datni mapē „%1“. Mēģiniet saglabāt citā vi
 #: part/part.cpp:2801
 #, kde-format
 msgid "Filled form contents"
-msgstr "Aizpildīto formu saturs"
+msgstr "Aizpildīto veidlapu saturs"
 
 #: part/part.cpp:2804
 #, kde-format
@@ -6031,12 +6031,12 @@ msgstr "Atvērt dokumentu prezentācijas režīmā"
 #: shell/main.cpp:116
 #, kde-format
 msgid "Start with print dialog"
-msgstr "Atvērt ar drukāšanas lodziņu"
+msgstr "Atvērt ar drukāšanas dialoglodziņu"
 
 #: shell/main.cpp:117
 #, kde-format
 msgid "Start with print dialog and exit after printing"
-msgstr "Atvērt ar drukāšanas lodziņu un iziet pēc drukāšanas"
+msgstr "Atvērt ar drukāšanas dialoglodziņu un iziet pēc drukāšanas"
 
 #: shell/main.cpp:118
 #, kde-format
@@ -6230,7 +6230,7 @@ msgstr "Nav neseno dokumentu"
 #: shell/welcomescreen.ui:153
 #, kde-format
 msgid "Welcome to Okular"
-msgstr "Laipni lūgti programmā „Okular“"
+msgstr "Laipni lūdzam lietotnē „Okular“"
 
 #. i18n: ectx: property (text), widget (QPushButton, openButton)
 #: shell/welcomescreen.ui:232
@@ -6348,9 +6348,6 @@ msgstr "Paslēpt sveiciena ekrānu"
 #~ "datnē „%1“"
 
 #, fuzzy
-#~| msgid ""
-#~| "All your signing certificates are either not valid yet or are past their "
-#~| "validity date."
 #~ msgid "All your signing certificates are invalid"
 #~ msgstr ""
 #~ "Atļaut parakstīt sertifikātus, kas vai nu nav derīgi, vai arī ar "
@@ -6399,7 +6396,6 @@ msgstr "Paslēpt sveiciena ekrānu"
 #~ msgstr "*|Visi faili"
 
 #, fuzzy
-#~| msgid "Show S&idebar"
 #~ msgid "Show Sidebar"
 #~ msgstr "Rādīt &sānjoslu"
 
@@ -6411,155 +6407,125 @@ msgstr "Paslēpt sveiciena ekrānu"
 #~ msgstr "Izņemt grāmatzīmes"
 
 #, fuzzy
-#~| msgid "&Annotations"
 #~ msgctxt "verb"
 #~ msgid "&Annotate"
 #~ msgstr "&Anotācijas"
 
 #, fuzzy
-#~| msgid "Highlight"
 #~ msgctxt "@action:intoolbar Annotation tool, verb"
 #~ msgid "Highlight"
 #~ msgstr "Izcelts"
 
 #, fuzzy
-#~| msgid "Underline"
 #~ msgctxt "@action:intoolbar Annotation tool, verb"
 #~ msgid "Underline"
 #~ msgstr "Pasvītrots"
 
 #, fuzzy
-#~| msgid "Squiggly"
 #~ msgctxt "@action:intoolbar Annotation tool, verb"
 #~ msgid "Squiggle"
 #~ msgstr "Vilnītis"
 
 #, fuzzy
-#~| msgid "Strike out"
 #~ msgctxt "@action:intoolbar Annotation tool, verb"
 #~ msgid "Strike Out"
 #~ msgstr "Pārsvīrtots"
 
 #, fuzzy
-#~| msgid "Insert"
 #~ msgctxt "@action:intoolbar Annotation tool, verb"
 #~ msgid "Insert Text"
 #~ msgstr "Ievietot"
 
 #, fuzzy
-#~| msgid "Inline Note"
 #~ msgctxt "@action:intoolbar Annotation tool, verb"
 #~ msgid "Insert Inline Note"
 #~ msgstr "Iegulta piezīme"
 
 #, fuzzy
-#~| msgctxt "@action:intoolbar Annotation tool"
-#~| msgid "Popup Note"
 #~ msgctxt "@action:intoolbar Annotation tool, verb"
 #~ msgid "Insert Popup Note"
 #~ msgstr "Izlecoša piezīme"
 
 #, fuzzy
-#~| msgid "Green Freehand Line"
 #~ msgctxt "@action:intoolbar Annotation tool, verb"
 #~ msgid "Draw Freehand Line"
 #~ msgstr "Zaļa brīvas formas līija"
 
 #, fuzzy
-#~| msgid "Straight Yellow Line"
 #~ msgctxt "@action:intoolbar Annotation tool, verb"
 #~ msgid "Draw Straight line"
 #~ msgstr "Taisna dzeltena līnija"
 
 #, fuzzy
-#~| msgctxt "@action:intoolbar Annotation tool"
-#~| msgid "Arrow"
 #~ msgctxt "@action:intoolbar Annotation tool, verb"
 #~ msgid "Draw Arrow"
 #~ msgstr "Bulta"
 
 #, fuzzy
-#~| msgid "Rectangle"
 #~ msgctxt "@action:intoolbar Annotation tool, verb"
 #~ msgid "Draw Rectangle"
 #~ msgstr "Taisnstūris"
 
 #, fuzzy
-#~| msgid "Cyan Ellipse"
 #~ msgctxt "@action:intoolbar Annotation tool, verb"
 #~ msgid "Draw Ellipse"
 #~ msgstr "Ciāna krāsas elipse"
 
 #, fuzzy
-#~| msgid "Polygon"
 #~ msgctxt "@action:intoolbar Annotation tool, verb"
 #~ msgid "Draw Polygon"
 #~ msgstr "Daudzstūris"
 
 #, fuzzy
-#~| msgid "Highlighter"
 #~ msgid "Highlight in Yellow"
 #~ msgstr "Izgaismotājs"
 
 #, fuzzy
-#~| msgid "Highlight"
 #~ msgid "Highlight in Green"
 #~ msgstr "Izcelts"
 
 #, fuzzy
-#~| msgid "Inline Note"
 #~ msgid "Insert Inline Note"
 #~ msgstr "Iegulta piezīme"
 
 #, fuzzy
-#~| msgctxt "@action:intoolbar Annotation tool"
-#~| msgid "Popup Note"
 #~ msgid "Insert Popup Note"
 #~ msgstr "Izlecoša piezīme"
 
 #, fuzzy
-#~| msgid "Select text"
 #~ msgctxt "verb"
 #~ msgid "&Select Area"
 #~ msgstr "Iezīmēt tekstu"
 
 #, fuzzy
-#~| msgid "Select text"
 #~ msgctxt "verb"
 #~ msgid "Select &Text"
 #~ msgstr "Iezīmēt tekstu"
 
 #, fuzzy
-#~| msgid "Select text"
 #~ msgctxt "verb"
 #~ msgid "Select T&able"
 #~ msgstr "Iezīmēt tekstu"
 
 #, fuzzy
-#~| msgid "Annotation"
-#~| msgid_plural "%1 Annotations"
 #~ msgid "Bookmark annotation"
 #~ msgstr "%1 anotācija"
 
 #, fuzzy
-#~| msgid "Change &colors"
 #~ msgid "&Toggle Change Colors"
 #~ msgstr "Mainīt &krāsas"
 
 #, fuzzy
-#~| msgid "Enable transitions"
 #~ msgctxt "@option:check Config dialog, presentation page, transitions"
 #~ msgid "Enable transitions"
 #~ msgstr "Ieslēgt pārejas"
 
 #, fuzzy
-#~| msgid "Advance every:"
 #~ msgctxt "@label:spinbox Config dialog, presentation page"
 #~ msgid "Advance every:"
 #~ msgstr "Iet uz nākamo ik pēc:"
 
 #, fuzzy
-#~| msgid "Background color:"
 #~ msgctxt "@label:listbox Config dialog, general page"
 #~ msgid "Custom background color:"
 #~ msgstr "Fona krāsa:"
@@ -6639,9 +6605,6 @@ msgstr "Paslēpt sveiciena ekrānu"
 #~ msgstr "Lielas ikonas"
 
 #, fuzzy
-#~| msgid ""
-#~| "Click to use the current selection tool\n"
-#~| "Click and hold to choose another selection tool"
 #~ msgid ""
 #~ "Click to use the current selection tool\n"
 #~ "Click on the arrow to choose another selection tool"
@@ -6688,8 +6651,6 @@ msgstr "Paslēpt sveiciena ekrānu"
 #~ msgstr "T&abulu iezīmēšanas rīks"
 
 #, fuzzy
-#~| msgctxt "Symbol for caret annotations"
-#~| msgid "None"
 #~ msgid " None"
 #~ msgstr "Nav"
 
@@ -6734,10 +6695,6 @@ msgstr "Paslēpt sveiciena ekrānu"
 #~ msgstr "Saglabāt &kopiju kā..."
 
 #, fuzzy
-#~| msgid ""
-#~| "Your annotations are saved internally by Okular.\n"
-#~| "You can export the annotated document using File -> Export As -> "
-#~| "Document Archive"
 #~ msgid ""
 #~ "Your annotations will not be exported.\n"
 #~ "You can export the annotated document using File -> Export As -> Document "

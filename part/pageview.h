@@ -23,6 +23,7 @@
 #include "core/document.h"
 #include "core/observer.h"
 #include "core/view.h"
+#include "okularpart_export.h"
 #include "pageviewutils.h"
 #include <QAbstractScrollArea>
 #include <QList>
@@ -57,7 +58,7 @@ class QNativeGestureEvent;
  * @short display of course :-)
  * ...
  */
-class PageView : public QAbstractScrollArea, public Okular::DocumentObserver, public Okular::View
+class OKULARPART_EXPORT PageView : public QAbstractScrollArea, public Okular::DocumentObserver, public Okular::View
 {
     Q_OBJECT
 

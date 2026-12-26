@@ -10,6 +10,7 @@
 #include "core/area.h"
 #include "core/observer.h"
 #include "core/pagetransition.h"
+#include "okularpart_export.h"
 #include <QDomElement>
 #include <QList>
 #include <QPixmap>
@@ -42,7 +43,7 @@ class RenditionAction;
  *
  * This is a fullscreen widget that displays
  */
-class PresentationWidget : public QWidget, public Okular::DocumentObserver
+class OKULARPART_EXPORT PresentationWidget : public QWidget, public Okular::DocumentObserver
 {
     Q_OBJECT
 public:

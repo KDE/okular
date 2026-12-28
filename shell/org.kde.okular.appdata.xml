@@ -350,7 +350,7 @@
       <li xml:lang="tr">Ek açıklamalar desteği</li>
       <li xml:lang="ug">ئىزاھ قوللاش</li>
       <li xml:lang="uk">Підтримка анотування.</li>
-      <li xml:lang="uz">Izohlar (annotsiyalar) kiritişni qöllab-quvvatlaş</li>
+      <li xml:lang="uz">Izohlar (annotatsiyalar) kiritişni qöllab-quvvatlaş</li>
       <li xml:lang="vi">Hỗ trợ chú dẫn</li>
       <li xml:lang="zh-CN">支持批注功能</li>
       <li xml:lang="zh-TW">支援註記</li>
@@ -547,7 +547,7 @@
           <li xml:lang="sr-ijekavianlatin">Poboljšan tok digitalnog potpisivanja, uključujući upite za lozinku i upisivanje potpisanih dokumenata.</li>
           <li xml:lang="tr">İyileştirilmiş sayısal imza iş akışı; parola istemleri ve imzalı belgeleri kaydetme desteği eklendi.</li>
           <li xml:lang="uk">Удосконалений процес цифрового підписування, зокрема запити щодо пароля та збереження підписаних документів.</li>
-          <li xml:lang="uz">Parol sörövlari va imzolangan hujjatlarni saqlaşni öz içiga olgan raqamli imzolaş jarayoni yaxşilangan.</li>
+          <li xml:lang="uz">Parol sörovlari va imzolangan hujjatlarni saqlaşni öz içiga olgan raqamli imzolaş jarayoni yaxşilangan.</li>
           <li xml:lang="zh-CN">改进了数字签名工作流程，包括密码提示和保存已签名文档。</li>
           <li xml:lang="zh-TW">改善數位簽署流程，像是密碼對話框與簽署後文件的儲存。</li>
           <li>More reliable links to headings within Markdown documents.</li>

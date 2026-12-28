@@ -396,7 +396,7 @@ msgstr "Sarlavha"
 #: core/document.cpp:5971
 #, kde-format
 msgid "Subject"
-msgstr "Subyekt"
+msgstr "Mavzu"
 
 #: core/document.cpp:5974
 #, kde-format
@@ -436,7 +436,7 @@ msgstr "Yaratilgan"
 #: core/document.cpp:5995
 #, kde-format
 msgid "Modified"
-msgstr "Özgargan:"
+msgstr "Özgargan"
 
 #: core/document.cpp:5998
 #, kde-format
@@ -456,7 +456,7 @@ msgstr "Kalit sözlar"
 #: core/document.cpp:6007
 #, kde-format
 msgid "File Path"
-msgstr "Fayl"
+msgstr "Fayl yöli"
 
 #: core/document.cpp:6010
 #, kde-format
@@ -1495,7 +1495,7 @@ msgstr "&Izohlar"
 #, kde-format
 msgctxt "@action:intoolbar Hide the toolbar"
 msgid "Hide"
-msgstr "Yarişiriş"
+msgstr "Yaşiriş"
 
 #: part/annotationactionhandler.cpp:553
 #, kde-format
@@ -1923,7 +1923,7 @@ msgstr "Yordam"
 #: part/annotationwidgets.cpp:366
 #, kde-format
 msgid "Insert"
-msgstr "Insert"
+msgstr "Kiritiş"
 
 #: part/annotationwidgets.cpp:367
 #, kde-format
@@ -2571,7 +2571,7 @@ msgstr "Sariq"
 #: part/data/drawingtools.xml:31
 #, kde-format
 msgid "Black"
-msgstr "Qora (Black)"
+msgstr "Qora"
 
 #. i18n: tag tool attribute name
 #: part/data/drawingtools.xml:36
@@ -2893,7 +2893,7 @@ msgstr "Maslahatlar va maʼlumot xabarlarini körsatiş"
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Notify about embedded files, forms, or signatures"
-msgstr "Içiga joylangan fayllar, şakllar yoki imzolar haqida xabar beriş"
+msgstr "Içiga joylangan fayllar, formalar yoki imzolar haqida xabar beriş"
 
 #: part/dlggeneral.cpp:124
 #, kde-format
@@ -3546,7 +3546,7 @@ msgstr "Içiga joylangan fayllar"
 #, kde-format
 msgctxt "@action:button"
 msgid "View"
-msgstr "Köriniş"
+msgstr "Köriş"
 
 #: part/embeddedfilesdialog.cpp:66
 #, kde-format
@@ -3582,7 +3582,7 @@ msgstr "Yaratilgan"
 #, kde-format
 msgctxt "@title:column"
 msgid "Modified"
-msgstr "Özgargan:"
+msgstr "Özgargan"
 
 #: part/embeddedfilesdialog.cpp:169
 #, kde-format
@@ -3644,7 +3644,7 @@ msgstr "Sahifalar:"
 #: part/exportimagedialog.cpp:60
 #, kde-format
 msgid "to"
-msgstr "dan"
+msgstr "gaça"
 
 #: part/exportimagedialog.cpp:111
 #, kde-format
@@ -3801,7 +3801,7 @@ msgstr "/"
 #: part/pageview.cpp:729
 #, kde-format
 msgid "Zoom"
-msgstr "Massştab"
+msgstr "Masştab"
 
 #: part/pageview.cpp:741
 #, kde-format
@@ -3885,13 +3885,13 @@ msgstr "&Bitta sahifa"
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "&Facing Pages"
-msgstr "&Yondama-yon sahifalar"
+msgstr "&Yonma-yon sahifalar"
 
 #: part/pageview.cpp:818
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Facing Pages (&Center First Page)"
-msgstr "Yondama-yon sahifalar (&Birinçi sahifa markazda)"
+msgstr "Yonma-yon sahifalar (&Birinçi sahifa markazda)"
 
 #: part/pageview.cpp:821
 #, kde-format
@@ -5278,7 +5278,7 @@ msgstr "Öqiş uçun maxsus imkoniyatlar"
 #: part/preferencesdialog.cpp:43
 #, kde-format
 msgid "Performance"
-msgstr "Yuqori unumdorlik"
+msgstr "Unumdorlik"
 
 #: part/preferencesdialog.cpp:43
 #, kde-format
@@ -5621,7 +5621,7 @@ msgstr "Tahrirni körib bölmadi."
 #: part/searchwidget.cpp:39
 #, kde-format
 msgid "Enter at least 3 letters to filter pages"
-msgstr "Sahifalarni saralaş uçun kamida 3 ta harf kiriting"
+msgstr "Sahifalarni filtrlaş uçun kamida 3 ta harf kiriting"
 
 #: part/searchwidget.cpp:49
 #, kde-format
@@ -5646,7 +5646,7 @@ msgstr "Istalgan sözni moslaştiriş"
 #: part/searchwidget.cpp:72
 #, kde-format
 msgid "Filter Options"
-msgstr "Saralaş parametrlari"
+msgstr "Filtrlaş parametrlari"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, SelectCertificateDialog)
 #: part/selectcertificatedialog.ui:14

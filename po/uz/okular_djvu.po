@@ -41,7 +41,7 @@ msgstr "Naşriyotçi"
 #: generator_djvu.cpp:139
 #, kde-format
 msgid "Volume"
-msgstr "Tovuş"
+msgstr "Jild"
 
 #: generator_djvu.cpp:140
 #, kde-format

@@ -250,7 +250,7 @@ msgstr "Çop etiladigan sahifalar uçun masştablaş rejimi"
 #: generator_pdf.cpp:133
 #, kde-format
 msgid "Scale mode:"
-msgstr "Maştablaş rejimi:"
+msgstr "Masştablaş rejimi:"
 
 #: generator_pdf.cpp:1061
 #, kde-format
@@ -261,7 +261,7 @@ msgstr "PDF v. %1.%2"
 #: generator_pdf.cpp:1061
 #, kde-format
 msgid "Format"
-msgstr "Format qiliş"
+msgstr "Formati"
 
 #: generator_pdf.cpp:1062
 #, kde-format

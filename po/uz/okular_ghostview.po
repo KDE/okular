@@ -41,8 +41,9 @@ msgid ""
 "Determines whether Ghostscript should be allowed to use platform fonts, if "
 "false only usage of fonts embedded in the document will be allowed."
 msgstr ""
-"Ghostscript platforma şriftlaridan foydalanişiga ruxsat beriş-bermasligini "
-"belgilaydi."
+"Ghostscript-ga platforma şriftlaridan foydalanişga ruxsat beriş-bermasligini "
+"belgilaydi; agar yolğon (false) bölsa, faqat hujjatga örnatilgan şriftlardan "
+"foydalanişga ruxsat beriladi."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: conf/gssettingswidget.ui:28
@@ -59,7 +60,7 @@ msgstr "&Platforma şriftlaridan foydalaniş"
 #: generator_ghostview.cpp:82
 #, kde-format
 msgid "Ghostscript"
-msgstr "PostScript haqida maʼlumot"
+msgstr "Ghostscript"
 
 #: generator_ghostview.cpp:82
 #, kde-format

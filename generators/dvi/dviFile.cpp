@@ -327,7 +327,12 @@ void dvifile::renumber()
     bool bigEndian = (QSysInfo::ByteOrder == QSysInfo::BigEndian);
 
     for (int i = 1; i <= total_pages; i++) {
-        quint8 *ptr = dviData.data() + page_offset[i - 1] + 1;
+        const quint32 pageOffset = page_offset[i - 1];
+        if (static_cast<quint64>(pageOffset) + 17 > static_cast<quint64>(dviData.size())) {
+            qCWarning(OkularDviDebug) << "dvifile::renumber: page offset out of bounds" << pageOffset;
+            return;
+        }
+        quint8 *ptr = dviData.data() + pageOffset + 1;
         const quint8 *num = reinterpret_cast<quint8 *>(&i);
         for (quint8 j = 0; j < 4; j++) {
             if (bigEndian) {

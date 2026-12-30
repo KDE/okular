@@ -3091,14 +3091,14 @@ msgid ""
 "Defines the default zoom mode for files which were never opened before. For "
 "files which were opened before the previous zoom is applied."
 msgstr ""
-"Avval heç qaçon oçilmagan fayllar uçun standart maştab rejimini belgilaydi. "
-"Avval oçilgan fayllar uçun oldingi maştab qöllaniladi."
+"Avval heç qaçon oçilmagan fayllar uçun standart masştab rejimini belgilaydi. "
+"Avval oçilgan fayllar uçun oldingi masştab qöllaniladi."
 
 #: part/dlggeneral.cpp:313
 #, kde-format
 msgctxt "label:listbox Config dialog, general page, default zoom"
 msgid "Default zoom:"
-msgstr "Standart maştab:"
+msgstr "Standart masştab:"
 
 #: part/dlgperformance.cpp:26
 #, kde-format
@@ -3258,7 +3258,7 @@ msgstr "Orqa fon rangi:"
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, presentation page, cursor visibility"
 msgid "Hidden after delay"
-msgstr "Keçiğişdan söng bekitiladi"
+msgstr "Keçikişdan söng bekitiladi"
 
 #: part/dlgpresentation.cpp:77
 #, kde-format
@@ -3615,7 +3615,7 @@ msgstr "Çiqiş yöli:"
 #: part/exportimagedialog.cpp:48
 #, kde-format
 msgid "..."
-msgstr "Tanlaş"
+msgstr "..."
 
 #: part/exportimagedialog.cpp:50
 #, kde-format
@@ -3806,7 +3806,7 @@ msgstr "Masştab"
 #: part/pageview.cpp:741
 #, kde-format
 msgid "Zoom to 100%"
-msgstr "100% maştab"
+msgstr "100% masştab"
 
 #: part/pageview.cpp:752
 #, kde-format
@@ -3918,7 +3918,7 @@ msgstr "&Köriş"
 #: part/pageview.cpp:857
 #, kde-format
 msgid "&Zoom"
-msgstr "&Maştab"
+msgstr "&Masştab"
 
 #: part/pageview.cpp:877
 #, kde-format
